@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 27 Joumada Ethania 1424 correspondant au 26 août 2003 la commission de recours compétente à l’égard des fonctionnaires de l’administration centrale du ministère des finances, instituée par l’arrêté du 24 août 2003, et dont le ministre ou son représentant assure la présidence, est composée comme suit :
+Représentants des fonctionnaires Terdjemane Rabah Lamzaouda Abd-Allah Terki Djamel Bouaraba Youcef Benhafed Bakir Bennadja Aïssa Azib Ali Représentants de l’administration Bellache Salim Bouchemla Zouhir Benmouma Cherif Houanti Madjid Bettache Mourad Benfadel Mokrane Djebouri Chabane ARRETES, DECISIONS ET AVIS MINISTERE DE L’EMPLOI ET DE LA SOLIDARITE NATIONALE
