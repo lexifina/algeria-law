@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 22 Joumada El Oula 1424 correspondant au 22 juillet 2003.
+Ahmed OUYAHIA.
+ANNEXE TAXE SUR LA VALEUR AJOUTEE DEMANDE DE RESTITUTION DE LA TAXE SUR LA VALEUR AJOUTEE (TVA) AYANT GREVE LES OPERATIONS DE PRESERVATION ET DE CONSTRUCTION DE BIENS WAKFS (Art 37 de la loi n° 10-21 du 23 décembre 2001 portant loi de finances pour 2002)
