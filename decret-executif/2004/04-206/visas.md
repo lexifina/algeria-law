@@ -1,0 +1,11 @@
+# Visas
+Le Chef du Gouvernement,
+Sur le rapport du ministre de la formation et de l’enseignement professionnels,
+Vu la Constitution, notamment ses articles 85-4° et 125 (alinéa 2);
+Vu la loi n° 81-07 du 27 juin 1981, modifiée et complétée, relative à l’apprentissage ;
+Vu la loi n° 84-05 du 7 janvier 1984 portant planification des effectifs du système éducatif ;
+Vu le décret présidentiel n° 04-136 du 29 Safar 1425 correspondant au 19 avril 2004 portant nomination du Chef du Gouvernement ;
+Vu le décret présidentiel n° 04-138 du 6 Rabie El Aouel 1425 correspondant au 26 avril 2004 portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 90-235 du 28 juillet 1990 portant statut-type des institus nationaux spécialisés de formation professionnelle ;
+Vu le décret exécutif n° 91-64 du 2 mars 1991, modifié et complété, fixant la liste des centres de formation professionnelle et de l’apprentissage ;
+Décrète :
