@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 24 Chaoual 1424 correspondant au 18 décembre 2003 et en application des dispositions de l’article 11 (alinéa 2) du décret exécutif n° 02-117 du 20 Moharram 1423 correspondant au 3 avril 2002 portant création du centre international de presse ainsi que les modalités de son organisation et de son fonctionnement, M. Abdelkader Lalmi est nommé au conseil d’administration du centre international de presse, représentant du ministre de la communication et de la culture, président, en remplacement de Mme Samira Hadj-Djilani.
