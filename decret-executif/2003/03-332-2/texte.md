@@ -1,0 +1,6 @@
+# Texte
+JO n° 61 du 16 Chaâbane 1424 correspondant au 12 octobre 2003 Page 4, 1ère colonne, article 1er, 3ème ligne ;
+Au lieu de :.... par abréviation : “C.O.N.A.D”......
+Lire :.............. par abréviation “ C.N.A.D”...........
+(Le reste sans changement).
+Décret présidentiel du 7 Ramadhan 1424 correspondant au 2 novembre 2003 mettant fin aux fonctions du directeur de la réglementation et de la coopération au ministère de l’enseignement supérieur et de la recherche scientifique. ———— Par décret présidentiel du 7 Ramadhan 1424 correspondant au 2 novembre 2003, il est mis fin aux fonctions de directeur de la réglementation et de la coopération au ministère de l’enseignement supérieur et de la recherche scientifique, exercées par M. Emir Kassem Daoudi, appelé à exercer une autre fonction. ————#————
