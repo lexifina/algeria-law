@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 17 Joumada Ethania 1423 correspondant au 26 août 2002.
+Abdelaziz BOUTEFLIKA.
+ARRETES, DECISIONS ET AVIS MINISTERE DE L’INTERIEUR ET DES COLLECTIVITES LOCALES
