@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 25 Ramadhan 1422 correspondant au 10 décembre 2001, la composition de la commission de recours compétente à l'égard des corps des fonctionnaires de la direction générale du domaine national est fixée suivant le tableau ci-après :
+REPRESENTANTS DE L'ADMINISTRATION REPRESENTANTS DU PERSONNEL Ali Ghazli Mohamed Himour Allaoua Bentchakar Djamel Kheznadji Chérif Benmouma Djamel Terki Soraya Berrahal Slimane Mekhloufi Belahcen Choual Nora Ben Ali Le directeur de l'administration des moyens est désigné président de la commission de recours, en cas d'empêchement, il sera remplacé par le sous-directeur du personnel et de la formation. ————#————
