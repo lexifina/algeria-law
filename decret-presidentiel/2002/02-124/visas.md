@@ -1,0 +1,6 @@
+# Visas
+Le Président de la République,
+Sur le rapport du ministre d'Etat, ministre des affaires étrangères,
+Vu la Constitution, notamment son article 77-9° ;
+Considérant l'accord entre la République algérienne démocratique et populaire et la République tchèque, sur la promotion et la protection réciproques des investissements, signé à Prague, le 22 septembre 2000 ;
+Décrète :
