@@ -1,0 +1,16 @@
+# Visas
+Le Chef du Gouvernement,
+Sur le rapport du ministre des finances,
+Vu la Constitution, notamment ses articles 85-4° et 125 (alinéa 2) ;
+Vu la loi n° 84-17 du 7 juillet 1984, modifiée et complétée, relative aux lois de finances ;
+Vu la loi n° 02-11 du 20 Chaoual 1423 correspondant au 24 décembre 2002 portant loi de finances pour 2003 ;
+Vu la loi n° 03-05 du 13 Rabie Ethani 1424 correspondant au 14 juin 2003 portant loi de finances complémentaire pour 2003 ;
+Vu le décret exécutif n° 98-227 du 19 Rabie El Aouel 1419 correspondant au 13 juillet 1998, modifié et complété, relatif aux dépenses d’équipement de l’Etat ;
+Tableau “B” — Concours définitifs (En milliers de DA) ANNEXE Tableau “A” — Concours définitifs (En milliers de DA) SECTEURS ANNULES A.P Dépenses en capital Dont :
+— Comptes de gestion des opérations du programme spécial de reconstruction.
+— Autres dépenses en capital..............................
+— Provision pour dépenses imprévues........................
+Total... 11 000 000 2 000 000 9 000 000 1 200 000 12 200 000 MONTANTS C.P 2 000 000 2 000 000 — — 2 000 000 SECTEURS OUVERTS A.P Infrastructures économiques et administratives................
+— PCD..................................
+— Divers...............................
+Total.... 9 000 000 2 000 000 1 200 000 12 200 000 MONTANTS C.P — 2 000 000 — 2 000 000 Décrète :
