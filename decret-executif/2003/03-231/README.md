@@ -1,0 +1,8 @@
+# Décret exécutif n° 03-231 du 21 Rabie Ethani 1424 correspondant au 22 juin 2003 complétant la liste annexée au décret n° 80-82 du 15 mars 1980 portant création, organisation et fonctionnement des foyers pour personnes âgées ou handicapées
+
+Liste annexée au décret n° 80-82 du 15 · as enacted, Journal officiel n° 38 of 2003-06-25 · 2 articles · <https://www.joradp.dz/FTP/jo-francais/2003/F2003038.pdf>
+
+| Provision | File |
+| --- | --- |
+| Art. 1 | [art-001.md](art-001.md) |
+| Art. 2 | [art-002.md](art-002.md) |
