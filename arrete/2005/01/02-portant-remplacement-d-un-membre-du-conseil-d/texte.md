@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 21 Dhou El Kaada 1425 correspondant au 2 janvier 2005, M. Abdelkrim Béha, représentant du ministre des affaires étrangères, est nommé, en application des dispositions de l’article 11 du décret exécutif n° 02-117 du 20 Moharram 1423 correspondant au 3 avril 2002 portant création du centre international de presse, ainsi que les modalités de son organisation et de son fonctionnement, membre du conseil d’administration du centre international de presse pour la durée restante du mandat, en remplacement de M. Hadj Chaïb ADDA.
