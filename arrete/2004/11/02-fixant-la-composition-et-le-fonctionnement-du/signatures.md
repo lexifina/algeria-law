@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 19 Ramadhan 1425 correspondant au 2 novembre 2004.
+Boudjemaa HAICHOUR.
+MINISTERE DE LA POSTE ET DES TECHNOLOGIES DE L’INFORMATION ET DE LA COMMUNICATION
