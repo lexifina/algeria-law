@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 10 Dhou El Kaada 1423 correspondant au 12 janvier 2003 la composition de la commission paritaire des ingénieurs en chef et des architectes en chef est fixée conformément au tableau ci-après :
+Grades Représentants des personnels Représentants de l’administration Titulaires Suppléants Titulaires Suppléants Ingénieurs en chef Architectes en chef Ahmed NASRI Badreddine DEFFOUS Mabrouk BENOUARETH Ali AKIF Ali BENAISSA Mohamed Houari BENATTOU Fadéla LADJEL Makhlouf NAIT-SAADA Mohamed Tahar BOUKHARI Mohamed KADDOURI Boualem DAHMOUCHE Abdelkader MEGUENI CONSEIL NATIONAL ECONOMIQUE ET SOCIAL
