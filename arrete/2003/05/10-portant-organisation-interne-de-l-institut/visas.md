@@ -1,0 +1,5 @@
+# Visas
+Le Chef du Gouvernement, Le ministre des finances, Le ministre de l’agriculture et du développement rural,
+Vu le décret n° 87-235 du 3 novembre 1987, modifié et complété, portant statut-type des instituts techniques de l’agriculture, notamment son article 31 ;
+Vu le décret n° 87-236 du 3 novembre 1987 portant changement de dénomination de l’institut de développement des grandes cultures (IDGC) en institut technique des grandes cultures (ITGC) et réaménagement de ses statuts ;
+N° 3 N°4 Secrétaires de direction Comptables administratifs Adjoints administratifs Agents administratifs Agents de bureau Aides-comptables Agents techniques en informatique Agents de contrôle Secrétaires dactylographes Agents dactylographes Ouvriers professionnels hors catégorie Ouvriers professionnels de 1ère catégorie Ouvriers professionnels de 2ème catégorie Ouvriers professionnels de 3ème catégorie Conducteurs auto 1ère catégorie Conducteurs auto 2ème catégorie Appariteurs REPRESENTANTS DU PERSONNEL REPRESENTANTS DE L’ADMINISTRATION 3 3 3 3 3 3 3 3 TABLEAU (suite)
