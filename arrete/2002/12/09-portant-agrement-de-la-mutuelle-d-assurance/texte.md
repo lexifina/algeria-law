@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 5 Chaoual 1423 correspondant au 9 décembre 2002 et en application des dispositions de l’ordonnance n° 95-07 du 23 Chaâbane 1415 correspondant au 25 janvier 1995 et du décret exécutif n° 96-267 du 18 Rabie Aouel 1416 correspondant au 3 août 1996 la “Mutuelle d’assurance algérienne des travailleurs de l’éducation et de la culture” par abréviation (MAATEC) est agréée pour une période transitoire d’une année.
+Le ministre de l’agriculture et du développement rural Saïd BARKAT Le ministre des transports Abdelmalek SELLAL Le ministre des finances Mohamed TERBECHE MINISTERE DES FINANCES
