@@ -1,0 +1,17 @@
+# Visas
+Le ministre des finances,
+Vu la loi n° 86-14 du 19 août 1986, modifiée et complétée, relative aux activités de prospection, de recherche, d'exploitation et de transport par canalisation des hydrocarbures ;
+Vu le décret n° 87-157 du 21 juillet 1987 relatif à la classification des zones de recherche et d'exploitation des hydrocarbures ;
+Vu le décret présidentiel n° 04-138 du 6 Rabie El Aouel 1425 correspondant au 26 avril 2004 portant nomination des membres du Gouvernement;
+Vu le décret exécutif n° 95-417 du 23 Rajab 1416 correspondant au 16 décembre 1995 relatif aux critères d’abattement du taux de la redevance et de l’impôt sur le résultat en matière de prospection, de recherche, d’exploitation et de transport par canalisation des hydrocarbures ;
+Vu le décret exécutif n° 96-228 du 13 Safar 1417 correspondant au 29 juin 1996 portant approbation du contrat d’association pour la recherche, l’exploitation et la commercialisation de gaz naturel, conclu à Hassi-Messaoud le 23 décembre 1995 entre l’entreprise nationale “ SONATRACH ” et la société “ BRITISH PETROLEUM (B.P) EXPLORATION ” (In-Salah) LIMITED” ;
+Vu le décret exécutif n° 01-61 du 25 Dhou El Hidja 1421 correspondant au 20 mars 2001 portant attribution à la société nationale “ SONATRACH ” d’un permis d’exploitation du gisement d’hydrocarbures de “In Salah” situé dans le périmètre de recherche “ In Salah ” (bloc : 342) ;
+Vu le décret exécutif n° 01-62 du 25 Dhou El Hidja 1421 correspondant au 20 mars 2001 portant attribution à la société nationale “ SONATRACH” d’un permis d’exploitation du gisement d’hydrocarbures de “ Gour Mahmoud ” situé dans le périmètre de recherche “ In Salah ” (bloc : 342) ;
+Vu le décret exécutif n° 01-63 du 25 Dhou El Hidja 1421 correspondant au 20 mars 2001 portant attribution à la société nationale “ SONATRACH ” d’un permis d’exploitation du gisement d’hydrocarbures de “ Garet El Befinat ” situé dans le périmètre de recherche “ In Salah ” (bloc : 343) ;
+Vu le décret exécutif n° 01-64 du 25 Dhou El Hidja 1421 correspondant au 20 mars 2001 portant attribution à la société nationale “SONATRACH” d’un permis d’exploitation du gisement d’hydrocarbures de “Hassi Moumène” situé dans le périmètre de recherche “In Salah” (bloc : 343) ;
+Vu le décret exécutif n° 01-65 du 25 Dhou El Hidja 1421 correspondant au 20 mars 2001 portant attribution à la société nationale “SONATRACH” d’un permis d’exploitation du gisement d’hydrocarbures de “Khrechba” situé dans le périmètre de recherche “In Salah” (bloc : 345) ;
+Vu le décret exécutif n° 01-66 du 25 Dhou El Hidja 1421 correspondant au 20 mars 2001 portant attribution à la société nationale “SONATRACH” d’un permis d’exploitation du gisement d’hydrocarbures de “Reg” situé dans le périmètre de recherche “Reg-Teguentour” (bloc : 344) ;
+Vu le décret exécutif n° 01-67 du 25 Dhou El Hidja 1421 correspondant au 20 mars 2001 portant attribution à la société nationale “SONATRACH” d’un permis d’exploitation du gisement d’hydrocarbures de “Teguentour” situé dans le périmètre de recherche Reg-Teguentour (bloc : 344) ;
+Vu la demande de la société nationale “SONATRACH” en date du 20 mai 2004 relative à l’octroi des réductions du taux de la redevance et de l’impôt sur le résultat sur la production de gaz naturel issue des gisements objets des permis d’exploitation susvisés situés dans la région de “In Salah” ;
+Vu l’avis favorable de Monsieur le ministre de l’énergie et des mines du 14 avril 2004 ;
+Arrête :
