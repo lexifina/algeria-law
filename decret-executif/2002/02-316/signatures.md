@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 7 Chaâbane 1423 correspondant au 14 octobre 2002.
+Ali BENFLIS.
+ANNEXE I LISTE DES ECOLES FONDAMENTALES (3EME CYCLE) CREEES ANNEE SCOLAIRE 2001/2002 CODE DE
