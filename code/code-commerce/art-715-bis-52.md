@@ -1,0 +1,7 @@
+# Art. 715 bis 52
+L'action de numéraire est nominative jusqu'à son entière libération.
+Art. 715. bis 53. — (Modifié) Les actions demeurent négociables après la dissolution de la société et jusqu' à la clôture de la liquidation.
+Art. 715. bis 54. — (Modifié) L'annulation de la société ou d'une émission d'action n’entraîne pas la nullité des négociations intervenues antérieurement à la décision d'annulation si les titres sont réguliers en la forme. Toutefois, l'acquéreur peut exercer un recours en garantie contre son vendeur.
+Art. 715. bis 55. — (Modifié) Sauf en cas de succession, ou de cession, soit à un conjoint, soit à un ascendant ou à un descendant, la cession d'actions à un tiers, à quelque titre que se soit, peut être soumise à l'agrément de la société par une clause des statuts et ce, quelque soit le mode de transmission.
+Une telle clause ne peut être stipulée que si les actions revêtent exclusivement la forme nominative, en vertu de la loi ou des statuts.
+Art. 715. bis 56. — (Modifié) Si une clause d'agrément est stipulée dans les statuts de la société, la demande d'agrément indiquant les nom, prénom et adresse du cessionnaire, le nombre des actions dont la cession est envisagée et le prix offert, est notifiée par l'actionnaire, par lettre recommandée avec demande d'avis de réception à la société. L'agrément résulte d'une notification de la demande d'agrément ou à défaut de cette dernière du silence gardé durant un délai de deux mois à compter de la demande.
