@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 21 Dhou El Kaada 1425 correspondant au 2 janvier 2005, M. Saïd Chaabani, représentant du ministre chargé de la communication, est nommé, en application des dispositions de l’article 14 du décret exécutif n° 91-104 du 20 avril 1991 érigeant l’agence nationale télégraphique de presse “Algérie presse service” en établissement public à caractère industriel et commercial, membre du conseil d’administration de l’agence Algérie presse service pour la durée restante du mandat, en remplacement de Mlle. Fatiha Akeb. ————#————
