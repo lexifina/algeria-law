@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 17 Ramadhan 1425 correspondant au 31 octobre 2004, l’agrément est retiré à la société de courtage et d’intermédiation en assurance, par abréviation «SCIA» gérée par M. Tibah El Mahdi, en application des dispositions du décret exécutif n° 95-340 du 6 Joumada Ethania 1416 correspondant au 30 octobre 1995 fixant les conditions d’octroi et de retrait d’agrément de capacités professionnelles, de rétributions et de contrôle des intermédiaires d’assurance.
