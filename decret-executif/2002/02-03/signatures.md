@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le.................................................................
+Le bénéficiaire de l'autorisation ————#————
