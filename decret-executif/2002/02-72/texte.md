@@ -1,0 +1,7 @@
+# Texte
+Le Chef du Gouvernement,
+Sur le rapport du ministre de l'éducation nationale,
+Vu la Constitution, notamment ses articles 85-4° et 125 (alinéa 2) ;
+Vu l'ordonnance n° 76-35 du 16 avril 1976 portant organisation de l'éducation nationale et de la formation ;
+Vu la loi n° 84-05 du 7 janvier 1984 portant planification des effectifs du système éducatif ;
+Vu le décret n° 76-71 du 16 avril 1976, modifié et complété, portant organisation et fonctionnement de l'école fondamentale ;
