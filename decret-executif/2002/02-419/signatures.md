@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 23 Ramadhan 1423 correspondant au 28 novembre 2002.
+Ali BENFLIS.
+ARRETES, DECISIONS ET AVIS MINISTERE DES AFFAIRES RELIGIEUSES ET DES WAKFS
