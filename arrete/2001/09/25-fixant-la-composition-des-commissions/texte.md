@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 8 Rajab 1422 correspondant au 25 septembre 2001, la composition des commissions paritaires compétentes à l'égard des corps des fonctionnaires de l'école nationale des greffes est fixée conformément au tableau ci-après :
+COMMISSIONS REPRESENTANTS DE L'ADMINISTRATION REPRESENTANTS DES PERSONNELS Membres permanents Membres suppléants Commission n° 1 Commission n° 2 Mokhtar Belouahri Meriem Larbi Mokhtar Belouahri Hania Belaifa Mériem Larbi Hania Belaifa Salima Boubekri Salima Boubekri Mohamed Selmani Mouloud Boullelou Membres permanents Membres suppléants Zaâra Belhocine Mohamed Saïd Kasdi Mahfoud Bouhala Mohamed Abzouzi Ali Zoheir Ahmed Souad Omari Fairouz Aït Benali Lamri Amrous Mohamed Ben Hamed Miloud Boutrig
