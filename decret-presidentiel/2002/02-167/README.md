@@ -1,0 +1,10 @@
+# Décret présidentiel n° 02-167 du 3 Rabie El Aouel 1423 correspondant au 16 mai 2002 portant création d'un chapitre et transfert de crédits au budget de fonctionnement du ministère du commerce
+
+Création d'un chapitre et transfert · as enacted, Journal officiel n° 36 of 2002-05-19 · 4 articles · <https://www.joradp.dz/FTP/jo-francais/2002/F2002036.pdf>
+
+| Provision | File |
+| --- | --- |
+| Art. 1 | [art-001.md](art-001.md) |
+| Art. 2 | [art-002.md](art-002.md) |
+| Art. 3 | [art-003.md](art-003.md) |
+| Art. 4 | [art-004.md](art-004.md) |
