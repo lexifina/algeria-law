@@ -1,0 +1,2 @@
+# Signatures
+Fait à Alger, le lu et approuvé M. ou Mme signature REPUBLIQUE ALGERIENNE DEMOCRATIQUE ET POPULAIRE —————— MINISTERE DE LA FORMATION ET DE L’ENSEIGNEMENT PROFESSIONNELS —————— Wilaya de :
