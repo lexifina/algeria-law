@@ -1,0 +1,13 @@
+# Visas
+Le Chef du Gouvernement,
+Vu le décret n° 66-145 du 2 juin 1966, modifié et complété, relatif à l’élaboration et à la publication de certains actes à caractère réglementaire ou individuel concernant la situation des fonctionnaires ;
+Vu le décret n° 66-146 du 2 juin 1966, modifié et complété, relatif à l’accès aux emplois publics et au reclassement des membres de l’ALN et de l’OCFLN ;
+Vu le décret n° 85-59 du 23 mars 1985 portant statut-type des travailleurs des institutions et administrations publiques ;
+Vu le décret exécutif n° 92-28 du 20 janvier 1992, modifié et complété, portant statut particulier du personnel appartenant aux corps spécifiques de la direction générale de la fonction publique ;
+Vu le décret exécutif n° 94-61 du 25 Ramadhan 1414 correspondant au 7 mars 1994 portant application de l’article 36 de la loi n° 91-16 du 14 septembre 1991 relative au moudjahid et au chahid ;
+Vu le décret exécutif n° 95-293 du 5 Joumada El Oula 1416 correspondant au 30 septembre 1995 relatif aux modalités d’organisation des concours, examens et tests professionnels au sein des institutions et administrations publiques ;
+Vu le décret exécutif n° 96-92 du 14 Chaoual 1416 correspondant au 3 mars 1996 relatif à la formation, au perfectionnement et au recyclage des fonctionnaires ;
+Vu le décret exécutif n° 03-176 du 13 Safar 1424 correspondant au 15 avril 2003 portant missions et organisation des services du Chef du Gouvernement ;
+Vu le décret exécutif n° 03-190 du 26 Safar 1424 correspondant au 28 avril 2003 fixant les attributions du directeur général de la fonction publique ;
+Vu l’arrêté du Aouel Rabie El Aouel 1420 correspondant au 15 juin 1999 fixant le cadre d’organisation des concours et examens professionnels pour l’accès aux différents corps spécifiques de la direction générale de la fonction publique ;
+Arrête :
