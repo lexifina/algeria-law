@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 5 Chaoual 1423 correspondant au 9 décembre 2002, il est procédé, sur sa demande, au retrait d’agrément de M. Allilat Abdelkrim en qualité de courtier d’assurance, en application des dispositions de l’ordonnance n° 95-07 du 23 Chaâbane 1415 correspondant au 25 janvier 1995 et du décret exécutif n° 95-340 du 6 Joumada Ethania 1416 correspondant au 30 octobre 1995. 27 Dhou El Kaada 1423 29 janvier 2003 JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 06 20
