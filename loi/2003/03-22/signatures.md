@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 4 Dhou El Kaada 1424 correspondant au 28 décembre 2003.
+Abdelaziz BOUTEFLIKA.
+ANNEXES ETAT "A" RECETTES DEFINITIVES APPLIQUEES AU BUDGET DE L'ETAT POUR 2004 RECETTES BUDGETAIRES MONTANT (En milliers de DA)
