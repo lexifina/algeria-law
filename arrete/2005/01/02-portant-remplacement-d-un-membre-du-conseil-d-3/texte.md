@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 21 Dhou El Kaada 1425 correspondant au 2 janvier 2005, M. Nadjib Mahdi, représentant du ministre des affaires étrangères, est nommé, en application des dispositions de l’article 22 du décret exécutif n° 91-98 du 20 avril 1991, modifié et complété, érigeant l’entreprise nationale de télédiffusion en établissement public de télédiffusion d’Algérie (T.D.A), membre du conseil d’administration de l’établissement public de télédiffusion d’Algérie pour la durée restante du mandat, en remplacement de M. Abdelkrim Béha. ————#————
