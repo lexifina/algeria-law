@@ -1,0 +1,7 @@
+# Texte
+Le ministre du travail et de la sécurité sociale,
+Vu la loi n° 90-14 du 2 juin 1990, modifiée et complétée, relative aux modalités d'exercice du droit syndical ;
+Vu le décret législatif n° 93-02 du 6 février 1993 portant prorogation de la durée de l'état d'urgence ;
+Vu le décret présidentiel n° 01-139 du 8 Rabie El Ouel 1422 correspondant au 31 mai 2001 portant nomination des membres du Gouvernement ;
+REPRESENTANTS DE L'ADMINISTRATION REPRESENTANTS DU PERSONNEL Membres titulaires Membres suppléants CORPS Administrateurs principaux Administrateurs Ingénieurs d'Etat en informatique Traducteurs - Interprètes Documentalistes archivistes Assistants administratifs principaux Techniciens supérieurs en informatique Comptables administratifs principaux Assistants administratifs Assistants documentalistes Techniciens en informatique Comptables administratifs Adjoints administratifs Secrétaires de direction principaux Secrétaires de direction Agents administratifs Agents comptables Agents de bureaux Agents techniques en informatique Secrétaires dactylographes Agents dactylographes Ouvriers professionnels toutes catégories Conducteurs automobiles toutes catégories Appariteurs Djaffar Touti Ahmed Mezhoud Djamila Ameur Karim Saïd Soumaya Boutrik El Hadj Zaaf Lynda Belghith née Saad Bouzid Akli Gater Djamel Tirsatine Farida Tali Maamar Mohamed Slimani Abdelkader Ben Habri 8 Safar 1423 21 avril 2002 JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 28 20 Imprimerie officielle, 7, 9 et 13 Avenue Abdelkader Benbarek - Alger.
+Membres titulaires Membres suppléants
