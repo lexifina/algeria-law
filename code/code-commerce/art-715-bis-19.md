@@ -1,0 +1,2 @@
+# Art. 715 bis 19
+Le tribunal peut, à la demande de tout intéressé, prononcer la dissolution de la société, si le nombre des actionnaires est réduit à un nombre inférieur au minimum légal, depuis plus d'un (01) an. Il peut accorder à la société un délai maximal de (06) mois pour régulariser la situation; il ne peut prononcer la dissolution si le jour où il statue sur le fond, cette régularisation a eu lieu.

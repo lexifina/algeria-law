@@ -1,0 +1,3 @@
+# Art. 715 bis 70
+En cas d'augmentation de capital en numéraire, il est émis de nouveaux certificats d'investissement en nombre tel que la proportion, qui existait avant l'augmentation entre actions ordinaires et certificats d'investissement, soit maintenue après l'augmentation en considérant que celle-ci sera entièrement réalisée.
+Les propriétaires de certificats d'investissement ont, proportionnellement au nombre de titres qu'ils possèdent, un droit de préférence à la souscription à titre irréductible des nouveaux certificats d'investissement. Les propriétaires de certificats d'investissement peuvent renoncer à ce droit.

@@ -1,0 +1,4 @@
+# Art. 715 bis 11
+Le commissaire aux comptes peut demander des explications au président du conseil d'administration ou au directoire qui est tenu de répondre sur tous faits, de nature à compromettre la continuité de l'exploitation, qu'il a relevés à l'occasion de l'exercice de sa mission.
+A défaut de réponse ou si celle-ci n'est pas satisfaisante, le commissaire aux comptes invite le président ou le directoire à faire délibérer le conseil d'administration ou le conseil de surveillance sur les faits relevés; le commissaire aux comptes est convoqué à cette séance.
+En cas d'inobservation de ces dispositions ou si en dépit des décisions prises, il constate que la continuité de l'exploitation demeure compromise, le commissaire aux comptes établit un rapport spécial qui est présenté à la plus prochaine assemblée générale ou en cas d'urgence à une assemblée générale extraordinaire qu'il convoque lui-même pour lui soumettre ses conclusions.
