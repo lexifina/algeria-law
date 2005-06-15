@@ -1,0 +1,6 @@
+# Texte
+Journal officiel n° 30 du 18 Rabie El Aouel 1426 correspondant au 27 avril 2005.
+Page 13 - 2ème colonne - article 21 - ligne 5.
+Au lieu de :.....................”31 août 2005"............................
+Lire :..............................” 31 décembre 2005"..................
+(Le reste sans changement) MINISTERE DE LA DEFENSE NATIONALE
