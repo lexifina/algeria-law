@@ -1,0 +1,3 @@
+# Texte
+Par arrêté interministériel du 21 Rabie Ethani 1426 correspondant au 30 mai 2005, le détachement de M. Mohamed Saïdi auprès du ministère de la défense nationale en qualité de président du tribunal militaire permanent de Béchar, 3ème région militaire, est renouvelé pour une durée d’une (1) année, à compter du 1er juin 2005. ———————— Par arrêté interministériel du 21 Rabie Ethani 1426 correspondant au 30 mai 2005, le détachement de M. Aïssa Hadj-M’Hamed auprès du ministère de la défense nationale en qualité de président du tribunal militaire permanent de Ouargla, 4ème région militaire, est renouvelé, pour une durée d’une (1) année, à compter du 1er mai 2005.
+MINISTERE DU COMMERCE
