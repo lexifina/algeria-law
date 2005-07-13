@@ -1,0 +1,30 @@
+# Visas
+Le Chef du Gouvernement,
+Sur le rapport du ministre de l’énergie et des mines;
+Vu la Constitution, notamment ses articles 85-4° et 125 (alinéa 2) ;
+Vu la loi n° 86-14 du 19 août 1986, modifiée et complétée, relative aux activités de prospection, de recherche, d’exploitation et de transport par canalisation des hydrocarbures ;
+Vu la loi n° 90 - 30 du 1er décembre 1990 portant loi domaniale ;
+Vu le décret n° 87-157 du 21 juillet 1987 relatif à la classification des zones de recherche et d’exploitation des hydrocarbures;
+Vu le décret n° 87-158 du 21 juillet 1987, modifié et complété, relatif aux modalités d’identification et de contrôle des sociétés étrangères candidates à l’association pour la prospection, la recherche et l’exploitation des hydrocarbures liquides;
+Vu le décret n° 87-159 du 21 juillet 1987, modifié et complété, relatif à l’intervention des sociétés étrangères dans les activités de prospection, de recherche et d’exploitation d’hydrocarbures liquides;
+Vu le décret n° 88-34 du 16 février 1988, modifié et complété, relatif aux conditions d’octroi, de renonciation et de retrait des titres miniers pour la prospection, la recherche et l’exploitation des hydrocarbures;
+Vu le décret n° 88-35 du 16 février 1988 définissant la nature des canalisations et ouvrages annexes relatifs à la production et au transport d’hydrocarbures ainsi que les procédures applicables à leur réalisation;
+Vu le décret présidentiel n° 95-102 du 8 Dhou El Kaada 1415 correspondant au 8 avril 1995 portant création du conseil national de l’énergie;
+Vu le décret présidentiel n° 98-48 du 14 Chaoual 1418 correspondant au 11 février 1998, modifié et complété, portant statuts de la société nationale pour la recherche, la production, le transport, la transformation et la commercialisation des hydrocarbures " SONATRACH ";
+Vu le décret présidentiel n ° 2000-353 du 15 Chaâbane 1421 correspondant au 11 novembre 2000 portant approbation du contrat pour la recherche et l’exploitation d’hydrocarbures sur le périmètre dénommé " Rhourde Yacoub " (bloc : 406 a), conclu à Alger le 25 juin 2000 entre la société nationale " SONATRACH " et la société " FIRST CALGARY PETROLEUMS LTD " ;
+Vu le décret présidentiel n°01-155 du 2 Rabie Ethani 1422 correspondant au 24 juin 2001 portant approbation de l’avenant n°2 au contrat du 23 octobre 1989 pour la recherche et l’exploitation d’hydrocarbures liquides sur les périmètres dénommés " Berkine" (bloc : 404 a), " El Merk" (bloc : 208) et " Sidi Yeda" (bloc : 211), conclu à Alger le 21 mars 2001, entre la société nationale “SONATRACH” d’une part et les sociétés “ANADARKO ALGERIA COMPANY LLC, LASMO OIL (Algeria) LIMITED” et “MAERSK OLIE ALGERIET AS”, d’autre part ;
+Vu le décret présidentiel n° 04-136 du 29 Safar 1425 correspondant au 19 avril 2004 portant nomination du Chef du Gouvernement ;
+Vu le décret présidentiel n° 04-138 du 6 Rabie El Aouel 1425 correspondant au 26 avril 2004 portant nomination des membres du Gouvernement ;
+Vu le décret présidentiel n° 04-293 du 28 Rajab 1425 correspondant au 13 septembre 2004 portant approbation du contrat pour la recherche, le développement et l’exploitation d’hydrocarbures sur le périmètre dénommé " Tliouanet " (Blocs : 102 a et 112) conclu à Alger le 22 décembre 2003 entre la société nationale " SONATRACH " et la société " CNPC INTERNATIONAL LIMITED " ;
+Vu le décret présidentiel n° 04-295 du 28 Rajab 1425 correspondant au 13 septembre 2004 portant approbation du contrat pour la recherche, le développement et l’exploitation d’hydrocarbures sur le périmètre dénommé " M’Sari - Akabli " (Blocs : 332 a, 341 a3, 339 a1 et 337 a1) conclu à Alger le 22 décembre 2003 entre la société nationale " SONATRACH " et les sociétés " REPSOL EXPLORACION ARGELIA S.A ", " RWE-DEA AG " et " EDISON INTERNATIONA " ;
+Vu le décret présidentiel n°05-25 du 3 Dhou El Hidja 1425 correspondant au 13 janvier 2005 portant approbation du contrat pour la recherche, le développement et l’exploitation d’hydrocarbures sur le périmètre dénommé " El-Hadjira " (Blocs : 416 a et 417) conclu à Alger le 26 septembre 2004 entre la société nationale " SONATRACH " et la société " SINOPEC INTERNATIONAL PETROLEUM EXPLORATION and PRODUCTION CORPORATION " ;
+Vu le décret exécutif n° 94-43 du 18 Chaâbane 1414 correspondant au 30 janvier 1994 fixant les règles de conservation des gisements d’hydrocarbures et de protection des aquifères associés ;
+Vu le décret exécutif n° 96-214 du 28 Moharram 1417 correspondant au 15 juin 1996 fixant les attributions du ministre de l’énergie et des mines ;
+Vu le décret exécutif n° 02-153 du 26 Safar 1423 correspondant au 9 mai 2002 portant attribution à la société nationale " SONATRACH" d’un permis de recherche d’hydrocarbures sur le périmètre dénommé " Hassi Ba Hamou " (blocs : 347 b, 348 et 349 b) ;
+Vu le décret exécutif n° 04- 422 du 10 Dhou El Kaada 1425 correspondant au 22 décembre 2004 portant attribution à la société nationale " SONATRACH’" d’un permis de recherche d’hydrocarbures sur le périmètre dénommé " Oudoumé" (blocs : 223 b et 244 b) ;
+Vu le décret exécutif n° 05-148 du 17 Rabie El Aouel 1426 correspondant au 26 avril 2005 portant attribution à la société nationale " SONATRACH " d’un permis de recherche d’hydrocarbures sur le périmètre dénommé " Hassi D’Zabat " (blocs : 427 et 439 a) ;
+Vu les demandes n°557/DG du 8 décembre 2004 et n° 304/DG du 11 avril 2005 par lesquelles la société nationale ’’SONATRACH’’ sollicite le renouvellement des permis de recherche d’hydrocarbures sur les périmètres dénommés " El Haiad ", " Berkine ", " Akabli", " El Hadjira ", " Cheliff ", " Oued El Meraa " et " Rhourde Yacoub " ;
+Vu les demandes n°s 341,339 et 248/DG du 11 avril 2005 par lesquelles la société nationale " SONATRACH’" sollicite l’adjonction de surfaces au permis de recherche d’hydrocarbures sur les périmètres dénommés " Hassi Ba Hamou", " Oudoumé" et " Hassi D’Zabat" ;
+Vu les résultats de l'enquête réglementaire à laquelle ces demandes ont été soumises;
+Vu les rapports et avis des services compétents du ministère de l'énergie et des mines ;
+Décrète :
