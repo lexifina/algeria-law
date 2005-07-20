@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 12 Joumada Ethania 1426 correspondant au 19 juillet 2005.
+Ahmed OUYAHIA ———————— ANNEXE 1 DES CARACTERISTIQUES DES ETAPES DE LA RECHERCHE ET DES PHASES DE L’EXPLORATION MINIERES
