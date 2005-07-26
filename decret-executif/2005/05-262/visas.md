@@ -1,0 +1,8 @@
+# Visas
+Le Chef du Gouvernement,
+Sur le rapport du ministre des finances,
+Vu la Constitution, notamment ses articles 85-4° et 125 (alinéa 2) ;
+Vu la loi n° 84-17 du 7 juillet 1984, modifiée et complétée, relative aux lois de finances ;
+Vu la loi n° 04-21 du 17 Dhou El Kaada 1425 correspondant au 29 décembre 2004 portant loi de finances pour 2005 ;
+Vu le décret exécutif n° 05-53 du 16 Dhou El Hidja 1425 correspondant au 26 janvier 2005 portant répartition des crédits ouverts, au titre du budget de fonctionnement, par la loi de finances pour 2005, au ministre de la petite et moyenne entreprise et de l’artisanat ;
+Décrète :
