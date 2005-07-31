@@ -1,0 +1,9 @@
+# Visas
+Par arrêté du 11 Moharram 1426 correspondant au 20 février 2005 la composition de la commission de recours compétente à l’égard des corps des fonctionnaires du ministère de la poste et des technologies de l’information et de la communication est fixée comme suit :
+REPRESENTANTS DE L’ADMINISTRATION REPRESENTANTS DU PERSONNNEL Mme Abed Louiza Mlle Zekri Zahia Mlle Benbihi Farida M. Tadount Khaled M. Sayah Abdenacer M. Brahim Mansour M. Ighouba Nacer M. Senouci Salah M. Chott Amar M. Laichaoui Merzak M. Morceli Abdelatif M. Boubekeur Abdelfatah M. Souici Rachid M. Saib Abdelkader Le directeur des ressources humaines et de la formation ou, à défaut, son représentant, assure la présidence de la commission de recours compétente à l’égard de tous les corps représentés.
+MINISTERE DU TRAVAIL ET DE LA SECURITE SOCIALE Arrêté du 10 Safar 1426 correspondant au 19 avril 2005 modifiant l’arrêté du 5 Moharram 1426 correspondant au 15 mars 2005 portant nomination des membres du conseil d’administration de la caisse nationale des retraites. ———— Par arrêté du 10 Safar 1426 correspondant au 19 avril 2005, l’arrêté du 5 Moharram 1426 correspondant au 15 mars 2005 portant nomination des membres du conseil d’administration de la caisse nationale des retraites, est modifié comme suit :
+Au titre des représentants des travailleurs ressortissants de la caisse désignés par les organisations les plus représentatives à l’échelle nationale :
+(... sans changement)...
+Au titre des représentants des employeurs ressortissants de la caisse désignés par les organisations nationales les plus représentatives à l’échelle nationale, MM. :
+— Youcef Hadi, représentant de la confédération générale des opérateurs économiques algériens, — El Mahfoud Megatelli, représentant de la confédération générale des opérateurs économiques algériens,
+— Hocine Aït Ahcène, représentant de la confédération nationale du patronat algérien, (... le reste sans changement)...
