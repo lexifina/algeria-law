@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 19 Dhou El Kaada 1425 correspondant au 31 décembre 2004, la composition de la commission de recours compétente à l’égard des corps des fonctionnaires du ministère de l’emploi et de la solidarité nationale est fixée conformément au tableau ci-après :
+REPRESENTANTS DE L’ADMINISTRATION REPRESENTANTS DES FONCTIONNAIRES Djamel-Eddine Tiaïba Dalila Aliane Abbès Beldjoudi El Hachemi Nouri Naïma Nia Sabiha Djender Nadia Rebbah Naïma Djeffal Naïma Benkourtbi Amar Haddaden Nabil Meghni Mohamed Oudina Farid Makhloufi Mourad Hedroug 20 19 Dhou El Kaada 1426 21 décembre 2005 JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 82 Imprimerie Officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE
