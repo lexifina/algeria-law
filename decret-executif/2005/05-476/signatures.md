@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 18 Dhou El Kaada 1426 correspondant au 20 décembre 2005.
+Ahmed OUYAHIA. ———————— ANNEXE COORDONNEES GEOGRAPHIQUES DU PERIMETRE D’EXPLOITATION DU GISEMENT DE “HASSI-R’MEL”
