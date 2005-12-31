@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 29 Dhou El Kaada 1426 correspondant au 31 décembre 2005.
+Abdelaziz BOUTEFLIKA.
+A N N E X E S ETAT "A" RECETTES DEFINITIVES APPLIQUEES AU BUDGET DE L'ETAT POUR L'ANNEE 2006 RECETTES BUDGETAIRES MONTANT (en milliers de DA)
