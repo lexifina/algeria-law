@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 19 Moharram 1426 correspondant au 18 février 2006, la composition de la commission paritaire des corps des ingénieurs et des architectes en chef est fixée conformément au tableau ci-après :
+REPRESENTANTS DU PERSONNEL REPRESENTANTS DE L’ADMINISTRATION Titulaires Titulaires Suppléants Suppléants CORPS Ingénieur en chef Architecte en chef Mohamed Maachou Abdelhamid Khelladi Boualem Dahmouche Habib Abdelmalek Antar Ouanès Sahraoui Belkacem Demaimia Ali Meddane Makhlouf Naït Saada Mohamed Tahar Boukhari Badr-Eddine Deffous Ahmed Nasri Labed Djamel-Eddine 24 17 Rabie El Aouel 1427 16 avril 2006 JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 24 Imprimerie officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER - GARE
