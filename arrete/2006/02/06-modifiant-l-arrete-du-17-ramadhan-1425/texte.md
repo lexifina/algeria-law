@@ -1,0 +1,4 @@
+# Texte
+Par arrêté du 7 Moharram 1427 correspondant au 6 février 2006, l’arrêté du 17 Ramadhan 1425 correspondant au 31 octobre 2004 portant agrément de la société à responsabilité limitée “ALINAS” est modifié comme suit : “L’entreprise unipersonnelle à responsabilité limitée dénommée “ALINAS”, gérée par M. Tayar Mustapha, est agréée en qualité de société de courtage d’assurance”.
+En application des dispositions de l’ordonnance n° 95-07 du 23 Chaâbane 1415 correspondant au 25 janvier 1995 relative aux assurances et du décret exécutif n° 95-340 du 6 Joumada Ethania 1416 correspondant au 30 octobre 1995 fixant les conditions d’octroi et de retrait d’agrément de capacités professionnelles, de rétributions et de contrôle des intermédiaires d’assurance.
+MINISTERE DE LA SANTE, DE LA POPULATION ET DE LA REFORME HOSPITALIERE
