@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 7 Moharram 1427 correspondant au 6 février 2006, l’agrément, accordé par arrêté du 1er avril 1998, est retiré à M. Bourouba Saïfi, en application des dispositions de l’ordonnance n° 95-07 du 23 Chaâbane 1415 correspondant au 25 janvier 1995 relative aux assurances et du décret exécutif n° 95-340 du 6 Joumada Ethania 1416 correspondant au 30 octobre 1995 fixant les conditions d’octroi et de retrait d’agrément de capacités professionnelles, de rétributions et de contrôle des intermédiaires d’assurance.
