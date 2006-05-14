@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le..................................................................
+MINISTERE DE LA CULTURE
