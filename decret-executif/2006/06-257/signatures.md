@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 4 Rajab 1427 correspondant au 30 juillet 2006.
+Abdelaziz BELKHADEM. ———————— ANNEXE I LISTE DES BIENS D’EQUIPEMENTS SPECIFIQUES EXEMPTES DE LA TVA N° DE LA POSITION TARIFAIRE
