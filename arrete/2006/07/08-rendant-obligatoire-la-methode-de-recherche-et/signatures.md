@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 12 Joumada Ethania 1427 correspondant au 8 juillet 2006.
+Lachemi DJAABOUBE. ———————— ANNEXE METHODE DE RECHERCHE ET D’IDENTIFICATION DES SUBSTANCES ANABOLISANTES DANS LA VIANDE
