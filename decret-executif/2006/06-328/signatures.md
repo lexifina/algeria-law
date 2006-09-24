@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 25 Chaâbane 1427 correspondant au 18 septembre 2006.
+Abdelaziz BELKHADEM.
+ANNEXE I LISTE DES ECOLES FONDAMENTALES (3EME CYCLE) CREEES (ANNEE SCOLAIRE 2005 / 2006) CODE DE WILAYA
