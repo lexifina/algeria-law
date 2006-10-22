@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le..................................correspondant au.........................
+Le ministre de la pêche et des ressources halieutiques ———————— ANNEXE MODELE-TYPE DU PERMIS DE PECHE COMMERCIALE DES GRANDS MIGRATEURS HALIEUTIQUES REPUBLIQUE ALGERIENNE DEMOCRATIQUE ET POPULAIRE
