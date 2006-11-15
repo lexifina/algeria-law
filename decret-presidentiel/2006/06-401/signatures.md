@@ -1,0 +1,2 @@
+# Signatures
+Fait à Rome, le 26 octobre 1961, en un seul exemplaire en français, en anglais et en espagnol. Des copies certifiées conformes seront remises par le secrétaire général de l’Organisation des Nations Unies à tous les Etats invités à la conférence désignée à l’article 23 et à tout Etat membre de l’Organisation des Nations Unies, ainsi qu’au directeur général du Bureau international du travail, au directeur général de l’Organisation des Nations
