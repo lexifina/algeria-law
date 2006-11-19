@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 14 Joumada Ethania 1427 correspondant au 10 juillet 2006, la composition de la commission de recours compétente à l’égard des corps des fonctionnaires est renouvelée, au sein du ministère de la pêche et des ressources halieutiques, conformément au tableau ci-après :
+REPRESENTANTS DE L’ADMINISTRATION REPRESENTANTS DU PERSONNEL Ahmed Kaci Abdallah Mustapha Lagha Farid Naït Djoudi Mohamed Boulal Mouloud Zoubir Rachid Sellidj Djamel Radji Omar Kaddour Leila Lounaci Ahmed Nadjar Mustapha Bouguerra Ahmed Mokadem Nadjiba Aït Daoud Mourad Benidir CONSEIL NATIONAL ECONOMIQUE ET SOCIAL
