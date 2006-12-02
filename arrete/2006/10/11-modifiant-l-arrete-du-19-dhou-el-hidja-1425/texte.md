@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 18 Ramadhan 1427 correspondant au 11 octobre 2006, l’arrêté du 19 Dhou El Hidja 1425 correspondant au 29 janvier 2005 portant agrément de la SARL “ASGEN” est modifié comme suit : “La société à responsabilité limitée “ASGEN”, gérée par M. Lammali Saïd est agréée en qualité de société de courtage d’assurance, en application des dispositions de l’ordonnance n° 95-07 du 23 Chaâbane 1415 correspondant au 25 janvier 1995, modifiée et complétée, relative aux assurances et du décret exécutif n° 95-340 du 6 Joumada Ethania 1416 correspondant au 30 octobre 1995 fixant les conditions d’octroi et de retrait d’agrément de capacités professionnelles, de rétributions et de contrôle des intermédiaires d’assurance.
+(........ Le reste sans changement........).
