@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 6 Dhou El Hidja 1427 correspondant au 26 décembre 2006.
+Abdelaziz BOUTEFLIKA.
+A N N E X E S ETAT "A" RECETTES DEFINITIVES APPLIQUEES AU BUDGET DE L'ETAT POUR L'ANNEE 2007 RECETTES BUDGETAIRES MONTANT (en milliers de DA)
