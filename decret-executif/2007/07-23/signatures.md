@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le................................................
+Pour l’agence nationale Pour l’acquéreur du développement du tourisme Lu et approuvé Lu et approuvé ———————— ANNEXE II MODELE-TYPE DU CAHIER DES CHARGES RELATIF A LA CONCESSION DES TERRAINS
