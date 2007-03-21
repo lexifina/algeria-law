@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 8 Moharram 1428 correspondant au 27 janvier 2007, est retiré à la société “Al Rayan Insurance CO - SPA” en application des dispositions de l’ordonnance n° 95-07 du 23 Chaâbane 1415 correspondant au 25 janvier 1995, modifiée et complétée, relative aux assurances, l’agrément accordé par l’arrêté du 13 Chaâbane 1422 correspondant au 30 octobre 2001, modifié, portant agrément de la société “Al Rayan Insurance CO - SPA”.
+Tous les contrats souscrits par “Al Rayan Insurance CO - SPA” cessent de plein droit d’avoir effet au plus tard le dixième jour à midi, à compter de la publication du présent arrêté au Journal officiel.
