@@ -1,0 +1,4 @@
+# Décret exécutif n° 04-415 du 20 décembre 2004 fixant les conditions de délivrance des autorisations d’exercice des activités de transport routier de personnes et de marchandises (article 15) Nom et prénom ou raison sociale : ................................ ......................................................................................... Adresse ou siège social : ................................................. ......................................................................................... N° d’inscription au registre des transporteurs publics de personnes : ............................ Date : .............................. Fait à ...................... le........................... Le directeur des transports
+
+Conditions de délivrance · as enacted, Journal officiel n° 26 of 2007-04-22 · 0 articles · <https://www.joradp.dz/FTP/jo-francais/2007/F2007026.pdf>
+
