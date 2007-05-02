@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 6 Rabie Ethani 1428 correspondant au 24 avril 2007.
+Abdelaziz BELKHADEM. ———————— CAHIER DES CHARGES-TYPE RELATIF A L’EXERCICE DU SERVICE PUBLIC DE PLACEMENT DES TRAVAILLEURS
