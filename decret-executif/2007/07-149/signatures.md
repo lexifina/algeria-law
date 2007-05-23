@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 3 Joumada El Oula 1428 correspondant au 20 mai 2007.
+Abdelaziz BELKHADEM. ———————— ANNEXE CAHIER DES CHARGES-TYPE RELATIF A L’UTILISATION DES EAUX USEES EPUREES A DES FINS D’IRRIGATION
