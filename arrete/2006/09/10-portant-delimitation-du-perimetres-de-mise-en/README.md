@@ -1,0 +1,10 @@
+# Arrêté interministériel du 17 Chaâbane 1427 correspondant au 10 septembre 2006 portant délimitation du périmètres de mise en valeur des terres agricoles de N’Jil dans la wilaya de Aïn Témouchent
+
+Délimitation du périmètres de mise · as enacted, Journal officiel n° 37 of 2007-06-07 · 4 articles · <https://www.joradp.dz/FTP/jo-francais/2007/F2007037.pdf>
+
+| Provision | File |
+| --- | --- |
+| Art. 1 | [art-001.md](art-001.md) |
+| Art. 2 | [art-002.md](art-002.md) |
+| Art. 3 | [art-003.md](art-003.md) |
+| Art. 4 | [art-004.md](art-004.md) |
