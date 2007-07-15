@@ -1,0 +1,2 @@
+# Art. 3 bis 7
+Les services de la direction de wilaya du commerce et de la commune sont chargés de mettre à la disposition des opérateurs économiques assurant la fonction d’approvisionnement et/ou de distribution et des industriels concernés les imprimés relatifs aux demandes de remboursement des frais de transport des produits pour l’approvisionnement des wilayas et la distribution intra-wilaya, dont le modèle figure en annexe VI du présent décret.

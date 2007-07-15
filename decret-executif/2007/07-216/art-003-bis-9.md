@@ -1,0 +1,2 @@
+# Art. 3 bis 9
+Le directeur de wilaya du commerce, les services des communes, de la gendarmerie nationale et de la sûreté nationale habilités à dresser les procès-verbaux de constat de réception des produits, après vérification de la régularité des informations figurant sur les demandes de remboursement dûment signées par les opérateurs économiques concernés, apposent leur visa attestant la réalisation de l’opération d’approvisionnement et/ou de distribution.
