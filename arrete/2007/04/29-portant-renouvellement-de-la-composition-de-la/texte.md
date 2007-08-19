@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 11 Rabie Ethani 1428 correspondant au 29 avril 2007, le renouvellement de la composition de la commission du personnel compétente à l’égard des corps des fonctionnaires des services du délégué à la planification, est fixé conformément au tableau ci-après :
+REPRESENTANTS DE L’ADMINISTRATION CORPS REPRESENTANTS DU PERSONNEL Membres titulaires Membres suppléants Membres titulaires Membres suppléants Communs Ouvriers professionnels, conducteurs d’automobiles et appariteurs 1 - Mokrani Hammadi 2 - Amri Mohamed 3 - Aït Ouazou Mohand 4 - Aït Oubelli Hamadi 5 - Boutarène Elamine Khaled 6 - Chebibe Nadir 1 - Dahmani Khaled 2 - Hamma Leila 3 - Saadi M’Hamed 4 - Hazem Sofiane 5 - Youdjou Abdelghani 6 - Harbi Amina MINISTERE DE LA JUSTICE
