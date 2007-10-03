@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 23 Chaâbane 1428 correspondant au 5 septembre 2007 est retiré l’agrément de M. Kedir Abdelghani, agent de contrôle de la sécurité sociale à l’agence régionale de la caisse nationale d’assurance chômage de Sidi Bel Abbès. 23 JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 62 21 Ramadhan 1428 3 octobre 2007 Imprimerie officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE
