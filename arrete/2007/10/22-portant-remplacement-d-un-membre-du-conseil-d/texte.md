@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 10 Chaoual 1428 correspondant au 22 octobre 2007, M. Abdelhalim Seray est nommé président du conseil d’administration de l’office national de gestion et d’exploitation des biens culturels protégés en remplacement de M. Mourad Betrouni, en application des dispositions de l’article 7 du décret exécutif n° 05-488 du 20 Dhou El Kaada 1426 correspondant au 22 décembre 2005 portant transformation de la nature juridique de l’agence nationale d’archéologie et de protection des sites et monuments historiques et changement de sa dénomination.
