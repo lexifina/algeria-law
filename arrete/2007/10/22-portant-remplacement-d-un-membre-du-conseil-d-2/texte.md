@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 10 Chaoual 1428 correspondant au 22 octobre 2007, Mme Zahia Bencheikh El Hocine est nommée présidente du conseil d’orientation du centre des arts de la culture du Palais des Raïs en remplacement de Mme Rachida Zadem, en application des dispositions de l’article 9 du décret exécutif n° 93-282 du 23 novembre 1993, modifié, portant création du centre des arts de la culture du Palais des Raïs.
