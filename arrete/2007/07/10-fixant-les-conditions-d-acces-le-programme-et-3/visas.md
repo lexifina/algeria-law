@@ -1,0 +1,5 @@
+# Visas
+Le ministre de la pêche et des ressources halieutiques,
+Vu le décret présidentiel n° 07-173 du 18 Joumada El Oula 1428 correspondant au 4 juin 2007 portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 2000-123 du 7 Rabie El Aouel 1421 correspondant au 10 juin 2000 fixant les attributions du ministre de la pêche et des ressources halieutiques ;
+Vu le décret exécutif n° 05-87 du 24 Moharram 1426 correspondant au 5 mars 2005, complété, fixant l’organisation et le fonctionnement des écoles de formation technique de pêche et d’aquaculture ;
