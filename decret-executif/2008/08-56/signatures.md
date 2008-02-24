@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le..............................................
+Le concessionnaire L'autorité concédante ———————— ANNEXE II CAHIER DES CHARGES-TYPE RELATIF A LA CONCESSION D'EXPLOITATION DES SERVICES DE TRANSPORT MARITIME Article 1er. — Le présent cahier des charges a pour
