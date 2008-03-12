@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 23 Moharram 1429 correspondant au 31 janvier 2008, en application des dispositions de l’article 7 du décret exécutif n° 05-488 du 20 Dhou El Kaada 1426 correspondant au 22 décembre 2005 portant transformation de la nature juridique de l’agence nationale d’archéologie et de protection des sites et monuments historiques et changement de sa dénomination, M.
+Athmane Ouadhi est désigné représentant du ministre chargé des moudjahidine au conseil d’administration de l’office national de gestion et d’exploitation des biens culturels protégés pour la période restante du mandat en remplacement de M. Zoubir Bouchelaghem.
