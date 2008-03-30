@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du Aouel Rabie El Aouel 1429 correspondant au 9 mars 2008 et en application des dispositions de l’article 10 du décret exécutif n° 95-47 du 5 Ramadhan 1415 correspondant au 5 février 1995 portant réaménagement des statuts de l’office Riadh El Feth, M. Fouaz Bouguendoura est désigné représentant du ministre chargé de l’intérieur et des collectivités locales au conseil d’administration de l’office Riadh El Feth pour la période restante du mandat en remplacement de M. Hamed Oussama Salhi. ————————
