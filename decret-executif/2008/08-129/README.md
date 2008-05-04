@@ -1,0 +1,69 @@
+# Décret exécutif n° 08-129 du 27 Rabie Ethani 1429 correspondant au 3 mai 2008 portant statut particulier de l’enseignant chercheur hospitalo-universitaire
+
+Statut particulier de l’enseignant · as enacted, Journal officiel n° 23 of 2008-05-04 · 63 articles · <https://www.joradp.dz/FTP/jo-francais/2008/F2008023.pdf>
+
+| Provision | File |
+| --- | --- |
+| Art. 1 | [art-001.md](art-001.md) |
+| Art. 8 | [art-008.md](art-008.md) |
+| Art. 14 | [art-014.md](art-014.md) |
+| Art. 15 | [art-015.md](art-015.md) |
+| Art. 17 | [art-017.md](art-017.md) |
+| Art. 18 | [art-018.md](art-018.md) |
+| Art. 19 | [art-019.md](art-019.md) |
+| Art. 20 | [art-020.md](art-020.md) |
+| Art. 22 | [art-022.md](art-022.md) |
+| Art. 23 | [art-023.md](art-023.md) |
+| Art. 26 | [art-026.md](art-026.md) |
+| Art. 28 | [art-028.md](art-028.md) |
+| Art. 29 | [art-029.md](art-029.md) |
+| Art. 30 | [art-030.md](art-030.md) |
+| Art. 31 | [art-031.md](art-031.md) |
+| Art. 32 | [art-032.md](art-032.md) |
+| Art. 33 | [art-033.md](art-033.md) |
+| Art. 34 | [art-034.md](art-034.md) |
+| Art. 36 | [art-036.md](art-036.md) |
+| Art. 38 | [art-038.md](art-038.md) |
+| Art. 39 | [art-039.md](art-039.md) |
+| Art. 40 | [art-040.md](art-040.md) |
+| Art. 42 | [art-042.md](art-042.md) |
+| Art. 43 | [art-043.md](art-043.md) |
+| Art. 44 | [art-044.md](art-044.md) |
+| Art. 45 | [art-045.md](art-045.md) |
+| Art. 47 | [art-047.md](art-047.md) |
+| Art. 48 | [art-048.md](art-048.md) |
+| Art. 50 | [art-050.md](art-050.md) |
+| Art. 51 | [art-051.md](art-051.md) |
+| Art. 52 | [art-052.md](art-052.md) |
+| Art. 53 | [art-053.md](art-053.md) |
+| Art. 54 | [art-054.md](art-054.md) |
+| Art. 55 | [art-055.md](art-055.md) |
+| Art. 56 | [art-056.md](art-056.md) |
+| Art. 57 | [art-057.md](art-057.md) |
+| Art. 58 | [art-058.md](art-058.md) |
+| Art. 59 | [art-059.md](art-059.md) |
+| Art. 60 | [art-060.md](art-060.md) |
+| Art. 61 | [art-061.md](art-061.md) |
+| Art. 62 | [art-062.md](art-062.md) |
+| Art. 63 | [art-063.md](art-063.md) |
+| Art. 64 | [art-064.md](art-064.md) |
+| Art. 65 | [art-065.md](art-065.md) |
+| Art. 66 | [art-066.md](art-066.md) |
+| Art. 67 | [art-067.md](art-067.md) |
+| Art. 68 | [art-068.md](art-068.md) |
+| Art. 69 | [art-069.md](art-069.md) |
+| Art. 70 | [art-070.md](art-070.md) |
+| Art. 71 | [art-071.md](art-071.md) |
+| Art. 72 | [art-072.md](art-072.md) |
+| Art. 73 | [art-073.md](art-073.md) |
+| Art. 74 | [art-074.md](art-074.md) |
+| Art. 75 | [art-075.md](art-075.md) |
+| Art. 76 | [art-076.md](art-076.md) |
+| Art. 77 | [art-077.md](art-077.md) |
+| Art. 79 | [art-079.md](art-079.md) |
+| Art. 81 | [art-081.md](art-081.md) |
+| Art. 82 | [art-082.md](art-082.md) |
+| Art. 83 | [art-083.md](art-083.md) |
+| Art. 84 | [art-084.md](art-084.md) |
+| Art. 85 | [art-085.md](art-085.md) |
+| Art. 86 | [art-086.md](art-086.md) |
