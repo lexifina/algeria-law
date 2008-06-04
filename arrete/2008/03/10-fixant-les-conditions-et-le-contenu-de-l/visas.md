@@ -1,0 +1,7 @@
+# Visas
+Le ministre de la pêche et des ressources halieutiques,
+Vu le décret présidentiel n° 07-173 du 18 Joumada El Oula 1428 correspondant au 4 juin 2007 portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 03-481 du 19 Chaoual 1424 correspondant au 13 décembre 2003 fixant les conditions et les modalités d’exercice de la pêche ;
+Vu le décret exécutif n° 04-82 du 26 Moharram 1425 correspondant au 18 mars 2004 fixant les conditions et modalités d’agrément sanitaire des établissements dont l’activité est liée aux animaux, produits animaux et d’origine animale ainsi que de leur transport ;
+Vu le décret exécutif n° 04-188 du 19 Joumada El Oula 1425 correspondant au 7 juillet 2004 fixant les modalités de capture, de transport, de commercialisation et d’introduction dans les milieux aquatiques des géniteurs, larves, alevins et des naissains ainsi que les modalités de capture, de transport, d’entreposage, d’importation et de commercialisation des produits de la pêche et de l’aquaculture n’ayant pas atteint la taille minimale réglementaire, destinés à l’élevage, à la culture ou à la recherche scientifique ; 2JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 29 29 Joumada El Oula 1429 4 juin 2008 Vu le décret exécutif n° 04-189 du 19 Joumada El Oula 1425 correspondant au 7 juillet 2004 fixant les mesures d’hygiène et de salubrité applicables aux produits de la pêche et de l’aquaculture ;
+Arrête :
