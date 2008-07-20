@@ -1,0 +1,6 @@
+# Texte
+JO n° 28 du 26 Joumada El Oula 1429 correspondant au 1er juin 2008.
+Page 58 - 5ème colonne «conditions particulières de remboursement» - 4ème, 5ème, 6ème et 7ème cases.
+— Au lieu de :.... « douze (12) semaines »........
+— Lire :................ « quatre (4) semaines »........
+(Le reste sans changement).
