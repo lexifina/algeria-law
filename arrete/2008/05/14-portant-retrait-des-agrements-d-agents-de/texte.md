@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 8 Joumada El Oula 1429 correspondant au 14 mai 2008 est retiré l’agrément des agents de contrôle de la sécurité sociale à la caisse nationale des assurances sociales des travailleurs salariés, dont la liste est annexée au présent arrêté.
+Bensaïd Ahmed Laiche Mohamed Djabelkhir Nabil Guermache Imen Amraoui Saïd Benmoussa Ali Douifi Mohamed Dria Hadjira Benmerzouk Abderrahmane Caisse nationale des assurances sociales (CNAS) “ “ “ “ “ “ “ “ Tiaret Tizi Ouzou Alger “ Djelfa Médéa “ Boumerdès Aïn Defla NOM ET PRENOMS ORGANISME EMPLOYEUR WILAYA ———————— ANNEXE Imprimerie officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE
