@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 3 Joumada El Oula 1429 correspondant au 8 mai 2008.
+Lachemi DJAABOUBE.
+MINISTERE DE L’AMENAGEMENT DU TERRITOIRE, DE L’ENVIRONNEMENT ET DU TOURISME
