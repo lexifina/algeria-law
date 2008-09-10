@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 11 Joumada Ethania 1429 correspondant au 15 juin 2008, Mme Zahia Bencheikh est désignée représentante du ministre chargé de la culture, présidente au conseil d’orientation du centre national de la cinématographie et de l’audiovisuel, pour la période restante du mandat en remplacement de M. Noureddine Beloufa, en application des dispositions de l’article 8 du décret exécutif n° 04-236 du 7 Rajab 1425 correspondant au 25 août 2004 portant réorganisation du centre de diffusion cinématographique et changement de sa dénomination. ————————
