@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 25 Chaâbane 1429 correspondant au 27 août 2008 et en application des dispositions de l’article 7 du décret exécutif n° 90-243 du 4 août 1990, modifié et complété, portant création et fixant le statut de la maison de la presse, M. Saïd Doudane, représentant du ministre chargé de la communication, est nommé président du conseil d’administration de la maison de la presse pour la durée restante du mandat en remplacement de M. Abdelkader Draoui.
+ARRETES, DECISIONS ET AVIS 28 12 Chaoual 1429 12 octobre 2008 JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 59 Imprimerie officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE
