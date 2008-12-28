@@ -1,0 +1,6 @@
+# Texte
+J.O. n° 55 du 24 Ramadhan 1429 correspondant au 24 septembre 2008 Pages 5 - Etat annexe - 1ère colonne(n°s des chapitres) :
+Au lieu de : "34-04"...
+Lire : "34-03"...
+(Le reste sans changement) Chapitre 2 Bonification indiciaire des postes supérieurs Art. 77. — En application de l’article 3 du décret présidentiel n° 07-307 du 17 Ramadhan 1428 correspondant au 29 septembre 2007, susvisé, la bonification indiciaire des postes supérieurs de l’administration chargée des affaires religieuses et des wakfs, est fixée conformément au tableau ci-après :
+ARRETES, DECISIONS ET AVIS REPRESENTANTS DE L’ADMINISTRATION REPRESENTANTS DES PERSONNELS Titulaires Suppléants Suppléants CORPS Titulaires Administrateurs conseillers Administrateurs principaux Administrateurs Ingénieurs en chef en informatique Ingénieurs d'Etat en informatique Traducteurs-interprètes Documentalistes - archivistes principaux Architectes Analystes de l'économie principaux Ingénieurs d'Etat en statistiques Ingénieurs d'Etat Ingénieurs d'application en statistiques Documentalistes - archivistes Amokrane Abdelaziz Boutouili Mohamed Bedrane Mohamed Hamdi Slimane MINISTERE DE L’INTERIEUR ET DES COLLECTIVITES LOCALES
