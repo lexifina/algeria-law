@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 2 Moharram 1430 correspondant au 30 décembre 2008.
+Abdelaziz BOUTEFLIKA.
+A N N E X E S ETAT "A" RECETTES DEFINITIVES APPLIQUEES AU BUDGET DE L'ETAT POUR L'ANNEE 2009 RECETTES BUDGETAIRES MONTANTS (en milliers de DA)
