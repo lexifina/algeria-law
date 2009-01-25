@@ -1,0 +1,7 @@
+# Visas
+Le secrétaire général du Gouvernement, Le ministre de la justice, garde des sceaux, Le ministre de la santé, de la population et de la réforme hospitalière,
+Vu le décret présidentiel n° 08-366 du 17 Dhou El Kaada 1429 correspondant au 15 novembre 2008 portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 91-107 du 27 avril 1991, modifié et complété, portant statut particulier des personnels paramédicaux ; 1- Au titre des établissements pénitentiaires et des chantiers extérieurs :
+CORPS GRADES NOMBRE Aides-soignants Infirmiers Assistantes sociales Préparateurs en pharmacie Manipulateurs en radiologie Aides-laborantins Laborantins Aide-soignant Infirmier breveté Infirmier diplômé d’Etat Infirmier principal Assistante sociale brevetée Assistante sociale diplômée d’Etat Assistante sociale principale Préparateur en pharmacie diplômé d’Etat Préparateur en pharmacie principal Manipulateur en radiologie breveté Manipulateur en radiologie diplômé d’Etat Manipulateur en radiologie principal Aide-laborantin Laborantin diplômé d’Etat Laborantin principal 10 50 100 20 10 100 10 50 10 10 50 10 10 50 10 Vu le décret présidentiel du 7 Rabie Ethani 1423 correspondant au 18 juin 2002 portant nomination du secrétaire général du Gouvernement ;
+Vu l’arrêté interministériel du 10 décembre 1991 portant placement en position d’activité auprès du ministère de la justice de certains corps spécifiques du ministère de la santé et des affaires sociales ;
+Arrêtent :
