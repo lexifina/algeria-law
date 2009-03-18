@@ -1,0 +1,2 @@
+# Signatures
+Fait à Alger, le 18 Rabie El Aouel 1430 correspondant au 15 mars 2009 Noureddine ZERHOUNI dit Yazid ———————— ANNEXE CARACTERISTIQUES TECHNIQUES DU BULLETIN DE VOTE POUR L'ELECTION A LA PRESIDENCE DE LA REPUBLIQUE
