@@ -1,0 +1,6 @@
+# Texte
+JO n° 51 du 10 Ramadhan 1429 correspondant au 10 septembre 2008 Page 10 - article 3 - tableau :
+— Au lieu de :..... Biskra.....................
+— Lire :............... Ouled Djellal..........
+(Le reste sans changement).
+PRESIDENCE DE LA REPUBLIQUE
