@@ -1,0 +1,9 @@
+# Décret exécutif n° 09-179 du 17 Joumada El Oula 1430 correspondant au 12 mai 2009 modifiant la répartition par secteur des dépenses d’équipement de l’Etat pour 2009
+
+Répartition par secteur des dépenses · as enacted, Journal officiel n° 30 of 2009-05-20 · 3 articles · <https://www.joradp.dz/FTP/jo-francais/2009/F2009030.pdf>
+
+| Provision | File |
+| --- | --- |
+| Art. 1 | [art-001.md](art-001.md) |
+| Art. 2 | [art-002.md](art-002.md) |
+| Art. 3 | [art-003.md](art-003.md) |
