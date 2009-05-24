@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 4 Rabie Ethani 1430 correspondant au 31 mars 2009, et en application des dispositions de l’article 10 du décret exécutif n° 95-47 du 5 Ramadhan 1415 correspondant au 5 février 1995 portant réaménagement des statuts de l’office Riadh El Feth, M. Mohamed Yahi est nommé membre au conseil d’administration de l’office Riadh El Feth, représentant du ministre chargé des moudjahidine pour la période restante du mandat, en remplacement de monsieur Ezzoubir Bouchelagham.
