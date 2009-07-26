@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 22 Dhou El Hidja 1428 correspondant au 31 décembre 2007 la composition de la commission de recours compétente à l’égard des corps des fonctionnaires de l’administration centrale du ministère de la solidarité nationale est fixée conformément au tableau ci-après : 28 4 Chaâbane 1430 26 juillet 2009 JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 44 Imprimerie officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE
