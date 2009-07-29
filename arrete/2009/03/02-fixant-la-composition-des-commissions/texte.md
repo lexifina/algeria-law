@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 5 Rabie El Aouel 1430 correspondant au 2 mars 2009, les fonctionnaires dont les noms figurent au tableau ci-après sont déclarés représentants de l’administration et du personnel aux commissions administratives paritaires de l’administration centrale de la direction générale des impôts :
+Le directeur de l’administration des moyens et des finances ou, à défaut, son représentant assurera la présidence de ces commissions. 20 7 Chaâbane 1430 29 juillet 2009 JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 45 Imprimerie officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE
