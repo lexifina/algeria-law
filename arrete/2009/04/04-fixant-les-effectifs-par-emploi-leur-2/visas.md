@@ -1,0 +1,8 @@
+# Visas
+Le secrétaire général du Gouvernement, Le ministre des finances, Le ministre de l’enseignement supérieur et de la recherche scientifique,
+Vu le décret présidentiel n° 07-308 du 17 Ramadhan 1428 correspondant au 29 septembre 2007 fixant les modalités de recrutement des agents contractuels, leurs droits et obligations, les éléments constitutifs de leur rémunération, les règles relatives à leur gestion, ainsi que le régime disciplinaire qui leur est applicable, notamment son article 8 ;
+CLASSIFICATION EFFECTIFS SELON LA NATURE DU CONTRAT DE TRAVAIL EMPLOIS Contrat à durée indéterminée (1) Contrat à durée déterminée (2) Effectifs (1 + 2) Catégories Indices à temps plein à temps partiel à temps plein à temps partiel Agent de prévention de niveau 2 Agent de prévention de niveau 1 Ouvrier professionnel de niveau 3 Conducteur d’automobile de niveau 1 Ouvrier professionnel de niveau 1 Gardien TOTAL 6 24 1 — 1 30 62 — — — — 6 — 6 — — — 1 — — 1 — — — — — — — 6 24 1 1 7 30 69 7 5 5 2 1 1 — 348 288 288 219 200 200 — Vu le décret présidentiel n° 08-366 du 17 Dhou El Kaada 1429 correspondant au 15 novembre 2008 portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 95-54 du 15 Ramadhan 1415 correspondant au 15 février 1995 fixant les attributions du ministre des finances ;
+Vu le décret exécutif n° 03-190 du 26 Safar 1424 correspondant au 28 avril 2003 fixant les attributions du directeur général de la fonction publique ;
+Vu le décret présidentiel du 7 Rabie Ethani 1423 correspondant au 18 juin 2002 portant nomination du secrétaire général du Gouvernement ;
+Arrêtent :
