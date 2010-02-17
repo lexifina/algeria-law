@@ -1,0 +1,8 @@
+# Visas
+Le secrétaire général du Gouvernement, Le ministre des finances, Le ministre de la poste et des technologies de l'information et de la communication,
+Vu le décret n° 75-173 du 30 décembre 1975, modifié, portant création de l'institut des télécommunications ;
+POSTE SUPERIEURS NOMBRE Chef de parc Chef d’atelier Chef magasinier Responsable du service intérieur 1 1 1 1 Le ministre des finances Karim DJOUDI Vu le décret présidentiel n° 07-308 du 17 Ramadhan 1428 correspondant au 29 septembre 2007 fixant les modalités de recrutement des agents contractuels, leurs droits et obligations,les éléments constitutifs de leur rémunération, les règles relatives à leur gestion ainsi que le régime disciplinaire qui leur est applicable, notamment son article 8 ;
+Vu le décret présidentiel n° 09-129 du 2 Joumada El Oula 1430 correspondant au 27 avril 2009 portant reconduction dans leurs fonctions de membres du Gouvernement ;
+Vu le décret exécutif n° 95-54 du 15 Ramadhan 1415 correspondant 15 février 1995 fixant les attributions du ministre des finances ;
+Vu le décret exécutif n° 03-57 du 4 Dhou El Hidja 1423 correspondant au 5 février 2003 fixant les attributions du ministre de la poste et des technologies de l'information et de la communication ;
+CLASSIFICATION EFFECTIFS SELON LA NATURE DU CONTRAT DE TRAVAIL EMPLOIS Contrat à durée indéterminée (1) Contrat à durée déterminée (2) EFFECTIF (1 + 2) Catégorie Indice à plein temps à temps partiel à plein temps à temps partiel Ouvrier professionnel de niveau 1 Ouvrier professionnel de niveau 2 Conducteur d'automobile de niveau 2 Gardien Agent de prévention de niveau 1 Agent de prévention de niveau 2 Total 9 1 1 11 4 6 6 1 17 27 1 1 6 6 1 42 1 3 3 1 5 7 200 240 240 200 288 348 14 14
