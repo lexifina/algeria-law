@@ -1,0 +1,6 @@
+# Visas
+Le secrétaire général du Gouvernement, Le ministre des finances, Le ministre de l’enseignement supérieur et de la recherche scientifique,
+Vu le décret présidentiel n° 07-308 du 17 Ramadhan 1428 correspondant au 29 septembre 2007 fixant les modalités de rectrutement des agents contractuels, leurs droits et obligations, les éléments constitutifs de leur rémunération, les règles relatives à leur gestion ainsi que le régime disciplinaire qui leur est applicable, notamment son article 8 ;
+Vu le décret présidentiel n° 09-129 du 2 Joumada El Oula 1430 correspondant au 27 avril 2009 portant reconduction dans leurs fonctions de membres du Gouvernement ;
+Vu le décret exécutif n° 90-149 du 26 mai 1990 portant création, organisation et fonctionnement de l’université de la formation continue ;
+CLASSIFICATION EFFECTIF SELON LA NATURE DU CONTRAT DE TRAVAIL EMPLOIS Contrat à durée indéterminée (1) Contrat à durée déterminée (2) EFFECTIFS (1 + 2) Catégories Indices à plein temps à temps partiel à plein temps à temps partiel Ouvrier professionnel de niveau 1 Gardien Ouvrier professionnel de niveau 2 Agent de prévention de niveau 1 Agent de prévention de niveau 2 Total général 11 13 3 19 4 50 351 637 — — — 988 — — — — — — 401 676 3 19 4 1103 1 3 5 7 — 200 240 288 348 — 39 26 — — — 65
