@@ -1,0 +1,76 @@
+# Décret présidentiel n° 10-132 du 19 Joumada El Oula 1431 correspondant au 4 mai 2010 portant transfert de crédits au budget de fonctionnement du ministère des affaires étrangères
+
+Transfert de crédits au budget · as enacted, Journal officiel n° 31 of 2010-05-09 · 70 articles · <https://www.joradp.dz/FTP/jo-francais/2010/F2010031.pdf>
+
+| Provision | File |
+| --- | --- |
+| Art. 1 | [art-001.md](art-001.md) |
+| Art. 2 | [art-002.md](art-002.md) |
+| Art. 3 | [art-003.md](art-003.md) |
+| Art. 4 | [art-004.md](art-004.md) |
+| Art. 5 | [art-005.md](art-005.md) |
+| Art. 6 | [art-006.md](art-006.md) |
+| Art. 7 | [art-007.md](art-007.md) |
+| Art. 8 | [art-008.md](art-008.md) |
+| Art. 16 | [art-016.md](art-016.md) |
+| Art. 17 | [art-017.md](art-017.md) |
+| Art. 18 | [art-018.md](art-018.md) |
+| Art. 22 | [art-022.md](art-022.md) |
+| Art. 23 | [art-023.md](art-023.md) |
+| Art. 24 | [art-024.md](art-024.md) |
+| Art. 25 | [art-025.md](art-025.md) |
+| Art. 26 | [art-026.md](art-026.md) |
+| Art. 27 | [art-027.md](art-027.md) |
+| Art. 34 | [art-034.md](art-034.md) |
+| Art. 35 | [art-035.md](art-035.md) |
+| Art. 37 | [art-037.md](art-037.md) |
+| Art. 38 | [art-038.md](art-038.md) |
+| Art. 39 | [art-039.md](art-039.md) |
+| Art. 45 | [art-045.md](art-045.md) |
+| Art. 46 | [art-046.md](art-046.md) |
+| Art. 47 | [art-047.md](art-047.md) |
+| Art. 48 | [art-048.md](art-048.md) |
+| Art. 55 | [art-055.md](art-055.md) |
+| Art. 56 | [art-056.md](art-056.md) |
+| Art. 57 | [art-057.md](art-057.md) |
+| Art. 58 | [art-058.md](art-058.md) |
+| Art. 59 | [art-059.md](art-059.md) |
+| Art. 65 | [art-065.md](art-065.md) |
+| Art. 66 | [art-066.md](art-066.md) |
+| Art. 73 | [art-073.md](art-073.md) |
+| Art. 74 | [art-074.md](art-074.md) |
+| Art. 75 | [art-075.md](art-075.md) |
+| Art. 76 | [art-076.md](art-076.md) |
+| Art. 77 | [art-077.md](art-077.md) |
+| Art. 78 | [art-078.md](art-078.md) |
+| Art. 84 | [art-084.md](art-084.md) |
+| Art. 85 | [art-085.md](art-085.md) |
+| Art. 86 | [art-086.md](art-086.md) |
+| Art. 87 | [art-087.md](art-087.md) |
+| Art. 88 | [art-088.md](art-088.md) |
+| Art. 89 | [art-089.md](art-089.md) |
+| Art. 96 | [art-096.md](art-096.md) |
+| Art. 97 | [art-097.md](art-097.md) |
+| Art. 98 | [art-098.md](art-098.md) |
+| Art. 99 | [art-099.md](art-099.md) |
+| Art. 100 | [art-100.md](art-100.md) |
+| Art. 101 | [art-101.md](art-101.md) |
+| Art. 107 | [art-107.md](art-107.md) |
+| Art. 108 | [art-108.md](art-108.md) |
+| Art. 109 | [art-109.md](art-109.md) |
+| Art. 110 | [art-110.md](art-110.md) |
+| Art. 111 | [art-111.md](art-111.md) |
+| Art. 112 | [art-112.md](art-112.md) |
+| Art. 116 | [art-116.md](art-116.md) |
+| Art. 117 | [art-117.md](art-117.md) |
+| Art. 118 | [art-118.md](art-118.md) |
+| Art. 119 | [art-119.md](art-119.md) |
+| Art. 120 | [art-120.md](art-120.md) |
+| Art. 126 | [art-126.md](art-126.md) |
+| Art. 127 | [art-127.md](art-127.md) |
+| Art. 128 | [art-128.md](art-128.md) |
+| Art. 129 | [art-129.md](art-129.md) |
+| Art. 130 | [art-130.md](art-130.md) |
+| Art. 132 | [art-132.md](art-132.md) |
+| Art. 133 | [art-133.md](art-133.md) |
+| Art. 134 | [art-134.md](art-134.md) |
