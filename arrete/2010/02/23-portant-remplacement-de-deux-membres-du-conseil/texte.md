@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 9 Rabie El Aouel 1431 correspondant au 23 février 2010, en application des dispositions de l’article 8 du décret n° 86-139 du 10 juin 1986, complété, portant création du palais de la culture, Mme Houria Khiari est nommée membre au conseil d’orientation du palais de la culture, représentante du ministre chargé des affaires étrangères, en remplacement de Mme Nassima Baghli et M. Mokadem Benyoucef est nommé membre au conseil d’orientation du palais de la culture, représentant du ministre des finances, en remplacement de M. Mohand Arezki Saïdi.
