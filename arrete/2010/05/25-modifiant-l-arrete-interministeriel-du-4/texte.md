@@ -1,0 +1,2 @@
+# Texte
+Le ministre des finances, Le ministre de la poste et des technologies de l’information et de la communication, Le ministre des finances Karim Djoudi Le ministre de la poste et des technologies de l’information et de la communication Hamid Bessalah JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 52 23 3 Chaoual 1431 12 septembre 2010 Imprimerie officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE
