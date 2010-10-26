@@ -1,0 +1,6 @@
+# Texte
+JO n° 62 du 9 Dhou El Kaada 1430 correspondant au 28 octobre 2009 Page 7, 1ère colonne, article 6, 3ème ligne :
+Au lieu de :... Art. 19 bis...
+Lire :... Art. 19 bis 1...
+(Le reste sans changement).
+ARRETES, DECISIONS ET AVIS SERVICES DU PREMIER MINISTRE
