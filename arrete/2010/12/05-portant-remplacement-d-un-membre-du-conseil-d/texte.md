@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 29 Dhou El Hidja 1431 correspondant au 5 décembre 2010, Mr. Benkheda Elhedri, représentant du ministre chargé des finances, est désigné membre au conseil d'administration du théâtre régional de Mascara, en remplacement de M. Naceredine Medaci, en application de l'article 10 du décret exécutif n° 07-18 du 27 Dhou El Hidja 1427 correspondant au 16 janvier 2007 portant statut des théâtres régionaux.
+Le ministre des affaires étrangères Mourad MEDELCI Le ministre des finances Karim DJOUDI Pour le secrétaire général du Gouvernement et par délégation Le directeur général de la fonction publique Djamel KHARCHI MINISTERE DE LA CULTURE
