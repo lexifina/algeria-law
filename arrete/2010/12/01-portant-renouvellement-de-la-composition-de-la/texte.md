@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 25 Dhou El Hidja 1431 correspondant au 1er décembre 2010, la composition de la commission de recours compétente à l’égard des corps des fonctionnaires des services du Premier ministre est renouvelée conformément au tableau ci-après :
+REPRESENTANTS DE L’ADMINISTRATION REPRESENTANTS DES FONCTIONNAIRES Salah Khouchane Lynda Oulmi Nacéra Idir Boumediène Abdou Raouf Meriem Abdelhamid Youcef Chérif Lacheb Rachid Bouazoune Idriss Yalaoui Zouheir Barour Tounsi Zaabat AmeurBoumdjirek Smaïl Maouedj Arezki Drouiche 22 18 Safar 1432 23 janvier 2011 JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 04 Imprimerie Officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE
