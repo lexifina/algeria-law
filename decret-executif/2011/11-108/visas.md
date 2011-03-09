@@ -1,0 +1,12 @@
+# Visas
+Le Premier ministre,
+Sur le rapport du ministre du commerce,
+Vu la Constitution, notamment ses articles 85-3° et 125 (alinéa 2) ;
+Vu la loi n° 79-07 du 21 juillet 1979, modifiée et complétée, portant code des douanes ;
+Vu l'ordonnance n° 03-03 du 19 Joumada El Oula 1424 correspondant au 19 juillet 2003, modifiée et complétée, relative à la concurrence, notamment son article 5 ;
+Vu la loi n° 04-02 du 5 Joumada El Oula 1425 correspondant au 23 juin 2004, modifiée et complétée, fixant les règles applicables aux pratiques commerciales, notamment ses articles 22 bis, 39, 44, 46, et 47 ;
+Vu la loi n° 09-03 du 29 Safar 1430 correspondant au 25 février 2009 relative à la protection du consommateur et à la répression des fraudes ;
+Vu le décret présidentiel n° 10-149 du 14 Joumada Ethania 1431 correspondant au 28 mai 2010 portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 90-367 du 10 novembre 1990, modifié et complété, relatif à l'étiquetage et à la présentation des produits alimentaires ;
+Après approbation du Président de la République ;
+Décrète :
