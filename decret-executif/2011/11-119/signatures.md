@@ -1,0 +1,6 @@
+# Signatures
+Fait à Alger, le 15 Rabie Ethani 1432 correspondant au 20 mars 2011.
+Ahmed OUYAHIA.
+ANNEXE Modèle-type du contrat de location L'an.................................................................................
+Et le.................................................................................
+Entre
