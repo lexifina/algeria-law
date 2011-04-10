@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 25 Rabie El Aouel 1432 correspondant au 28 février 2011 et en application des dispositions de l’article 10 du décret exécutif n° 98-241 du 8 Rabie Ethani 1419 correspondant au 1er août 1998, modifié et complété, portant transformation des centres de culture et d’information en office national de la culture et de l’information, Mme. Zahia Elhoucine Benchikh est désignée présidente au conseil d’administration de l’office national de la culture et de l’information, représentante du ministre chargé de la culture, pour la période restante du mandat, en remplacement de M. Rabah Hamdi.
+MINISTERE DU TOURISME ET DE L’ARTISANAT
