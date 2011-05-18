@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du Aouel Safar 1432 correspondant au 6 janvier 2011, Mme. Roza Kasmi est désignée, en application de l’article 10 du décret exécutif n° 07-18 du 27 Dhou El Hidja 1427 correspondant au 16 janvier 2007 portant statut des théâtres régionaux, membre au conseil d’administration du théâtre régional de Tizi Ouzou, représentante de l’assemblée populaire communale de la commune de Tizi Ouzou, pour la période restante du mandat, en remplacement de M. Ahcène Bechoura.
