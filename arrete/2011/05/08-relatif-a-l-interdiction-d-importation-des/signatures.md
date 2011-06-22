@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 5 Joumada Ethania 1432 correspondant au 8 mai 2011.
+Djamel OULD ABBES. ———————— ANNEXE LISTE DES PRODUITS PHARMACEUTIQUES ET DISPOSITIFS MEDICAUX INTERDITS A L’IMPORTATION CODE
