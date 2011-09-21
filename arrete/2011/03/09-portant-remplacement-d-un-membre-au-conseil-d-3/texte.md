@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 4 Rabie Ethani 1432 correspondant au 9 mars 2011, M. Meshoub Hadj est désigné président, au conseil d’administration du théâtre régional de Mascara, représentant du ministre chargé de la culture, pour la période restante du mandat, en remplacement de Mme Halima Hankour, en application des dispositions de l’article 10 du décret exécutif n° 07-18 du 27 Dhou El Hidja 1427 correspondant au 16 janvier 2007 portant statut des théâtres régionaux.
