@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 4 Rabie Ethani 1432 correspondant au 9 mars 2011, M. Elhadi Ould Ali est désigné président, au conseil d’administration du théâtre régional de Tizi Ouzou, représentant du ministre chargé de la culture, pour la période restante du mandat, en remplacement de Mme Zahia Bencheikh, en application des dispositions de l’article 10 du décret exécutif n° 07-18 du 27 Dhou El Hidja 1427 correspondant au 16 janvier 2007 portant statut des théâtres régionaux.
