@@ -1,0 +1,5 @@
+# Texte
+Par arrêté du 12 Chaâbane 1432 correspondant au 14 juillet 2011, les dispositions de l’arrêté du 5 Rabie Ethani 1420 correspondant au 18 juillet 1999, modifié et complété, portant agrément de de la « Compagnie d’assurance et des hydrocarbures (C.A.S.H.) », sont modifiées et rédigées comme suit :
+Le présent agrément est octroyé à cette société pour pratiquer les opérations d’assurance ci-après : 1 – accidents ;
+1.2- prestations indemnitaires ; 2 – maladies ;
+2.2- prestations indemnitaires ; 3 – corps de véhicules terrestres (autres que ferroviaires) ; 4 – corps de véhicules ferroviaires ; 5 – corps de véhicules aériens ; 6 – corps de véhicules maritimes et lacustres ; 7 – marchandises transportées ; 8 – incendies, explosions et éléments naturels ; 9 – autres dommages aux biens ; 10 – responsabilité civile des véhicules terrestres automoteurs ; 11 – responsabilité civile des véhicules aériens ; 12 – responsabilité civile des véhicules maritimes et lacustres ; 13 – responsabilité civile générale ; 14 – crédits ; 15 – caution ; 16 – pertes pécuniaires diverses ; 17 – protection juridique ; 27 – réassurance.
