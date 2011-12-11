@@ -1,0 +1,4 @@
+# Texte
+Par arrêté du 9 Chaâbane 1432 correspondant au 11 juillet 2011, sont agréés les agents de contrôle de la sécurité sociale cités au tableau ci-après :
+NOMS ET PRENOMS ORGANISMES EMPLOYEURS WILAYAS Abbou Mourad Djab Mohamed Bensnouci Slimane Akacem Mohamed Elkebir Touati Abdelkrim Adouane Mohammed Caisse nationale des assurances sociales des travailleurs salariés (CNAS) ” ” Caisse nationale des retraites (CNR) ” ” Saïda Saïda M’Sila Adrar Bouira Jijel Les agents de contrôle, cités ci-dessus, ne peuvent accomplir leurs missions qu'après avoir prêté le serment prévu à l'article 12 du décret exécutif n° 05-130 du 15 Rabie El Aouel 1426 correspondant au 24 avril 2005 fixant les conditions d'exercice et les modalités d'agrément des agents de contrôle de la sécurité sociale.
+MINISTERE DE LA COMMUNICATION
