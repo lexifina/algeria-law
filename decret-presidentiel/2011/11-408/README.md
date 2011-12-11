@@ -1,0 +1,4 @@
+# Décret présidentiel n° 11-408 du 4 Moharram 1433 correspondant au 29 novembre 2011 portant transfert de crédits au sein du budget de l’Etat
+
+Transfert de crédits au sein du budget · as enacted, Journal officiel n° 67 of 2011-12-11 · 0 articles · <https://www.joradp.dz/FTP/jo-francais/2011/F2011067.pdf>
+
