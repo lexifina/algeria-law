@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 3 Safar 1433 correspondant au 28 décembre 2011.
+Abdelaziz BOUTEFLIKA.
+A N N E X E S ETAT "A" RECETTES DEFINITIVES APPLIQUEES AU BUDGET DE L'ETAT POUR L'ANNEE 2012 RECETTES BUDGETAIRES MONTANTS (en milliers de DA)
