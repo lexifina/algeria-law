@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 4 Rajab 1432 correspondant au 6 juin 2011, Mme Menadjlia El Hedba, représentante du ministre chargé de la culture est désignée présidente du conseil d’administration du théâtre régional de Annaba, pour la période restante du mandat, en remplacement de M. Idris Boudiba, en application des dispositions de l’article 10 du décret exécutif n° 07-18 du 27 Dhou El Hidja 1427 correspondant au 16 janvier 2007 portant statut des théâtres régionaux.
+Le ministre de l’agriculture et du développement rural Rachid BENAISSA Pour le ministre des finances Le secrétaire général Miloud BOUTEBBA Pour le secrétaire général du Gouvernement et par délégation, Le directeur général de la fonction publique Belkacem BOUCHEMAL MINISTERE DE LA CULTURE
