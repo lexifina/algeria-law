@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 22 Joumada Ethania 1432 correspondant au 25 mai 2011, M. Slimane Widan est désigné président du conseil d’orientation de la bibliothèque de lecture publique de la wilaya d’Adrar, représentant du ministre chargé de la culture, en remplacement de M. Laïd Chaiter, pour la période restante du mandat, en application des dispositions de l’article 10 du décret exécutif n° 07-275 du 6 Ramadhan 1428 correspondant au 18 septembre 2007 fixant le statut des bibliothèques de lecture publique.
