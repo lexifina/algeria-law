@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 6 Rajab 1432 correspondant au 8 juin 2011, M. Saïd Larbani, directeur de l’administration et des moyens, est désigné membre de la commission chargée de l’acquisition des biens culturels, en remplacement de M. Rabah Hamdi, conformément aux dispositions de l’article 3 de l’arrêté interministériel du 21 Dhou El Hidja 1422 correspondant au 5 mars 2002, modifié, portant création de la commission chargée de l’acquisition des biens culturels.
