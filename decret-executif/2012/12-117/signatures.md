@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 18 Rabie Ethani 1433 correspondant au 11 mars 2012.
+Ahmed OUYAHIA. ———————— ANNEXE CAHIER DES CHARGES-TYPE APPLICABLE AUX CENTRES DE VACANCES ET DE LOISIRS POUR JEUNES
