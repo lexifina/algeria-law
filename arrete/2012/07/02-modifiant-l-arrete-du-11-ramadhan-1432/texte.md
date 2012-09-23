@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 12 Chaâbane 1433 correspondant au 2 juillet 2012, le tableau prévu par l’arrêté du 11 Ramadhan 1432 correspondant au 11 août 2011 portant renouvellement de la composition de la commission de recours compétente à l’égard des corps des fonctionnaires du ministère des relations avec le Parlement est modifié comme suit :
+REPRESENTANTS DE L’ADMINISTRATION REPRESENTANTS DU PERSONNEL Abdelhamid Zekkour (sans changement) (sans changement) (sans changement) 32 JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 53 7 Dhou El Kaada 1433 23 septembre 2012 Imprimerie officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE
