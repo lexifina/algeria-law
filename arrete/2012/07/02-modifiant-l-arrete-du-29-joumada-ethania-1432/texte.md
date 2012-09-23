@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 12 Chaâbane 1433 correspondant au 2 juillet 2012, le tableau prévu par l’arrêté du 29 Joumada Ethania 1432 correspondant au 1er juin 2011 portant renouvellement de la composition de la commission paritaire compétente à l’égard des corps des fonctionnaires du ministère des relations avec le Parlement est modifié comme suit :
+CORPS REPRESENTANTS DE L’ADMINISTRATION REPRESENTANTS DU PERSONNEL Membres titulaires Membres suppléants (sans changement) Membres titulaires Membres suppléants (sans changement) (sans changement) Abdelhamid Zekkour Saïd Belkacemi (sans changement) (sans changement)
