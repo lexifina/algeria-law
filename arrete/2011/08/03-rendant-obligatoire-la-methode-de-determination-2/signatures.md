@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 3 Ramadhan 1432 correspondant au 3 août 2011.
+Mustapha BENBADA. ———————— ANNEXE METHODE DE DETERMINATION DE LA DENSITE RELATIVE A 20°C DES CORPS GRAS D’ORIGINE ANIMALE ET VEGETALE
