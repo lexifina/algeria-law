@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 27 Moharram 1434 correspondant au 11 décembre 2012.
+Abdelaziz BOUTEFLlKA. ———————— CHARTE AFRICAINE SUR LES VALEURS ET LES PRINCIPES DU SERVICE PUBLIC ET DE L’ADMINISTRATION PRÉAMBULE
