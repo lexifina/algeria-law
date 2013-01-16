@@ -1,0 +1,12 @@
+# Décret exécutif n° 13-11 du 3 Rabie El Aouel 1434 correspondant au 15 janvier 2013 fixant les attributions du secrétaire d'Etat auprès du Premier ministre, chargé de la prospective et des statistiques
+
+Attributions du secrétaire d'Etat auprès · as enacted, Journal officiel n° 3 of 2013-01-16 · 6 articles · <https://www.joradp.dz/FTP/jo-francais/2013/F2013003.pdf>
+
+| Provision | File |
+| --- | --- |
+| Art. 1 | [art-001.md](art-001.md) |
+| Art. 2 | [art-002.md](art-002.md) |
+| Art. 3 | [art-003.md](art-003.md) |
+| Art. 4 | [art-004.md](art-004.md) |
+| Art. 5 | [art-005.md](art-005.md) |
+| Art. 6 | [art-006.md](art-006.md) |
