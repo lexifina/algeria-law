@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 21 Ramadhan 1432 correspondant au 21 août 2011.
+Mustapha BENBADA. ———————— ANNEXE METHODE DE DETERMINAT1ON DE L’INDICE D’IODE DES CORPS GRAS D'ORIGINE ANIMALE ET VEGETALE
