@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 16 Rabie El Aouel 1434 correspondant au 28 janvier 2013.
+Abdelmadjid TEBBOUNE.
+MINISTERE DE L’INDUSTRIE, DE LA PETITE ET MOYENNE ENTREPRISE ET DE LA PROMOTION DE L’INVESTISSEMENT
