@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 13 Rajab 1433 correspondant au 3 juin 2012, et en application des dispositions de l'article 10 du décret n° 85-243 du 1er octobre 1985 portant statut-type des instituts nationaux de formation supérieure et de l'article 2 du décret n° 85-257 du 22 octobre 1985 érigeant l'école nationale des beaux-arts en école supérieure des Beaux-arts, Mme. Zohra Zebra est désignée membre au conseil d'orientation de l'école supérieure des Beaux-arts, représentant l'autorité chargée de la fonction publique, en remplacement de M. Réda Ramdane, pour la période restante du mandat.
+MINISTERE DE L’HABITAT ET DE L’URBANISME
