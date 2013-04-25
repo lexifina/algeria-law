@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 10 Dhou El Kaada 1432 correspondant au 8 octobre 2011, sont agréés les agents de contrôle de la sécurité sociale cités au tableau ci-dessous :
+NOMS ET PRENOMS ORGANISMES EMPLOYEURS WILAYAS Belhouchet Kamel Ghanam Hichem Messaadia Hychem Salhi Radouane Bouguern Karim Bououdine Ayache Caisse nationale des assurances sociales des travailleurs salariés (CNAS) " " Caisse nationale de sécurité sociale des non-salariés (CASNOS) " " Souk Ahras " " Béchar " Constantine 38 14 Joumada Ethania 1434 25 avril 2013 JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 22 Imprimerie officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE
