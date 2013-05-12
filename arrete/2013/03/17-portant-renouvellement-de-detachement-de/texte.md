@@ -1,0 +1,3 @@
+# Texte
+Par arrêté interministériel du 5 Joumada El Oula 1434 correspondant au 17 mars 2013, le détachement, auprès du ministère de la défense nationale, de M. Mohamed Aggouni, est renouvelé pour une durée d’une (1) année, à compter du 1er juin 2013, en qualité de président du tribunal militaire permanent de Béchar / 3ème région militaire. ———————— Par arrêté interministériel du 5 Joumada El Oula 1434 correspondant au 17 mars 2013, le détachement, auprès du ministère de la défense nationale, de M. El-Hachemi Djeblahi, est renouvelé pour une durée d’une (1) année, à compter du 1er mai 2013, en qualité de président du tribunal militaire permanent de Ouargla / 4ème région militaire.
+MINISTERE DES FINANCES
