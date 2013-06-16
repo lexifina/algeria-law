@@ -1,0 +1,3 @@
+# Texte
+Par Arrêté du 10 Rabie El Aouel 1434 correspondant au 22 janvier 2013, Mme Chahinez Zouaghi est nommée au conseil d’administration du centre international de presse, représentante du ministre de l’intérieur et des collectivités locales, en remplacement de M. Aliouat Didani, en application des dispositions de l’article 11 du décret exécutif n° 02-117 du 20 Moharram 1423 correspondant au 3 avril 2002, modifié, portant création du centre international de presse ainsi que les modalités de son organisation et de son fonctionnement.
+ORGANE NATIONAL DE PREVENTION ET DE LUTTE CONTRE LA CORRUPTION
