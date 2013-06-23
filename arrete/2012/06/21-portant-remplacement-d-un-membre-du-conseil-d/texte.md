@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du Aouel Chaâbane 1433 correspondant au 21 juin 2012, M. Djilani Zebda, est désigné président au conseil d’orientation de la bibliothèque de lecture publique de la wilaya de Tipaza, en remplacement de M. Hocine Ambes, pour la période restante du mandat, en application des dispositions de l’article 10 du décret exécutif n° 07-275 du 6 Ramadhan 1428 correspondant au 18 septembre 2007 fixant le statut des bibliothèques de lecture publique.
+La ministre de la culture Khalida TOUMI Le ministre des finances Karim DJOUDI Pour le secrétaire général du Gouvernement et par délégation Le directeur général de la fonction publique Belkacem BOUCHEMAL
