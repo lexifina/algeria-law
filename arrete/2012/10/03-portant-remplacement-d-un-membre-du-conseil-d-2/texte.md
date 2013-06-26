@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 17 Dhou El Kaâda 1433 correspondant au 3 octobre 2012, Mme Lynda Hamraoui est désignée membre au conseil d’orientation du centre algérien de la cinématographie, représentante du ministre chargé de l’intérieur et des collectivités locales, en remplacement de Cherif Ali, pour la période restante du mandat, en application des dispositions de l’article 9 du décret exécutif n° 10-74 du 21 Safar 1431 correspondant au 6 février 2010 portant statut du centre algérien de la cinématographie.
