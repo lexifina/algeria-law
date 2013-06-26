@@ -1,0 +1,5 @@
+# Texte
+Par arrêté du 23 Rabie El Aouel 1434 correspondant au 4 février 2013, les dispositions de l’arrêté du 6 Joumada El Oula 1426 correspondant au 13 juin 2005, sont modifiées, comme suit :
+La société à responsabilité limitée dénommée « B & K conseil, placement et courtage », gérée par M. Mounir Kocheida, est agréée en qualité de société de courtage d’assurance, en application des dispositions de l’ordonnance n° 95-07 du 23 Chaâbane 1415 correspondant au 25 janvier 1995 relative aux assurances, et du décret exécutif n° 95-340 du 6 Joumada Ethania 1416 correspondant au 30 octobre 1995 fixant les conditions d’octroi et de retrait d’agrément de capacités professionnelles de rétributions et de contrôle des intermédiaires d’assurance.
+Toute modification de l’un des éléments constitutifs du dossier portant demande d’agrément doit être soumise à l’accord préalable de l’administration de contrôle des assurances.
+En outre, tout élément nouveau affectant le fonctionnement normal du cabinet de courtage doit être porté à la connaissance de l’administration de contrôle au plus tard dans un délai de quinze (15) jours.
