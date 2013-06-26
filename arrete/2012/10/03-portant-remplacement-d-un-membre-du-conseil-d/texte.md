@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 17 Dhou El Kaâda 1433 correspondant au 3 octobre 2012, M. Djillani Zebda est désigné membre au conseil d’orientation de l’école régionale des beaux-arts de Tipaza, directeur de la wilaya chargé de la culture, président, en remplacement de Hocine Ambes, pour la période restante du mandat, en application des dispositions de l’article 9 du décret exécutif n° 98-242 du 8 Rabie Ethani 1419 correspondant au 1er août 1998 portant statut des écoles régionales des beaux-arts (E.R.B.A).
