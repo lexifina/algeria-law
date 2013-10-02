@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 8 Rabie El Aouel 1434 correspondant au 20 janvier 2013, M. Mehdi Dekkar est désigné membre au conseil d’orientation de l’institut supérieur des métiers des arts du spectacle et de l’audiovisuel, représentant du ministre chargé des finances, en remplacemnt de M. Mourad Cherirou, pour la période restante du mandat, en application des dispositions de l’article 10 du décret n° 85-243 du 1er octobre 1985 portant statut-type des instituts nationaux de formation supérieure et de l’article 5 du décret exécutif n° 04-98 du 11 Safar 1425 correspondant au 1er avril 2004 portant transformation de l’institut national des arts dramatiques en institut supérieur des métiers des arts du spectacle et de l’audiovisuel.
+MINISTERE DU COMMERCE
