@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 5 Chaoual 1433 correspondant au 23 août 2012, M. Yazid Yaiche est désigné membre à la commission chargée de l’acquisition des biens culturels, représentant de la direction générale des douanes du ministère des finances, en remplacement de Mlle. Habiba Naili, en application des dispositions de l’article 3 de l’arrêté interministériel du 21 Dhou El Hidja 1422 correspondant au 5 mars 2002 portant création de la commission chargée de l’acquisition des biens culturels.
