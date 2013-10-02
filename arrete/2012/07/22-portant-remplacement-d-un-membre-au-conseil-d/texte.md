@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 3 Ramadhan 1433 correspondant au 22 juillet 2012, M. Mahmoud Merah est désigné membre au conseil d’administration du théâtre régional d’Oran, représentant du ministre chargé des finances, en remplacemnt de M. Slimane Houari, pour la période restante du mandat, en application des dispositions de l’article 10 du décret exécutif n° 07-18 du 27 Dhou El Hidja 1427 correspondant au 16 janvier 2007 portant statut-type des théâtres régionaux.
