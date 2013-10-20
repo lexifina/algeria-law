@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 6 Rabie Ethani 1434 correspondant au 17 février 2013, M. Mehdi Dekkar est désigné membre à la commission chargée de l’acquisition des biens culturels, représentant de la direction générale du budget du ministère des finances, en remplacement de M. Abdelmalek Belkhir, pour la période restante du mandat, en application des dispositions de l’article 3 de l’arrêté interministériel du 21 Dhou El Hidja 1422 correspondant au 5 mars 2002, modifié, portant création de la commission chargée de l’acquisition des biens culturels.
