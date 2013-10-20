@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 6 Rabie Ethani 1434 correspondant au 17 février 2013, M. Djilani Zebda, représentant du ministre chargé de la culture, est désigné président du conseil d’orientation du musée public national de Cherchell, pour la période restante du mandat, en remplacement de M. Hocine Ambes, en application des dispositions de l’article 14 du décret exécutif n° 11-352 du 7 Dhou El Kaada 1432 correspondant au 5 octobre 2011 fixant le statut-type des musées et des centres d’interprétation à caractère muséal.
