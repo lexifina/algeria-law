@@ -1,0 +1,3 @@
+# Visas
+Par arrêté du 28 Ramadhan 1434 correspondant au 6 août 2013 la composition des commissions paritaires compétentes à l’égard des corps des fonctionnaires de la direction générale de la fonction publique est renouvelée conformément au tableau ci-après :
+CLASSIFICATION EFFECTIFS SELON LA NATURE DU CONTRAT DE TRAVAIL EMPLOIS Contrat à durée indéterminée (1) Contrat à durée déterminée (2) Effectifs (1 + 2) Catégorie Indice à temps plein à temps partiel à temps plein à temps partiel Ouvrier professionnel de niveau 3 Agent de service de niveau 3 Agent de prévention de niveau 1 Ouvrier professionnel de niveau 4 Agent de prévention de niveau 2 Total général 1 11 2 3 41 — — — — — 24 — — — — — — — — — — — — 1 — 11 2 3 65 5 6 7 288 315 348
