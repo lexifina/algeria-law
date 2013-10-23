@@ -1,0 +1,5 @@
+# Texte
+Le secrétaire général du Gouvernement, Le ministre des finances,
+Vu le décret présidentiel n° 07-308 du 17 Ramadhan 1428 correspondant au 29 septembre 2007 fixant les modalités de recrutement des agents contractuels, leurs droits et obligations, les éléments constitutifs de leur rémunération, les règles relatives à leur gestion ainsi que le régime disciplinaire qui leur est applicable, notamment son article 8 ;
+Vu le décret présidentiel n° 10-149 du 14 Joumada Ethania 1431 correspondant au 28 mai 2010 portant nomination des membres du Gouvernement ;
+CLASSIFICATION EFFECTIFS SELON LA NATURE DU CONTRAT DE TRAVAIL EMPLOIS Contrat à durée indéterminée (1) Contrat à durée déterminée (2) Effectifs (1 + 2) Catégorie Indice à temps plein à temps partiel à temps plein à temps partiel Ouvrier professionnel de niveau 1 Agent de service de niveau 1 Gardien Conducteur d’automobile de niveau 1 Ouvrier professionnel de niveau 2 Conducteur d’automobile de niveau 2 Agent de service de niveau 2 Conducteur d’automobile de niveau 3 7 — 8 3 1 4 1 24 — — — — — — — — — — — — — — — — — — — — — — — 31 — 8 3 1 4 1 1 2 3 4 200 219 240 263
