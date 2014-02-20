@@ -1,0 +1,6 @@
+# Visas
+La ministre de la culture,
+Vu la loi n° 98-04 du 20 Safar 1419 correspondant au 15 Juin 1998 relative à la protection du patrimoine culturel, notamment son article 18 ;
+Vu le décret présidentiel n° 13-312 du 5 Dhou El Kaada 1434 correspondant au 11 septembre 2013 portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 05-79 du 17 Moharram 1426 correspondant au 26 février 2005 fixant les attributions du ministre de la culture ;
+Arrête :
