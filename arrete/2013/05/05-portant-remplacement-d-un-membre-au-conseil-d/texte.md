@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 25 Joumada Ethani 1434 correspondant au 5 mai 2013, M. Mohamed Larbi Triki est désigné, en application des dispositions de l’article 10 du décret exécutif n° 07-18 du 27 Dhou El Hidja 1427 correspondant au 16 janvier 2007 portant statut des théâtres régionaux, membre au conseil d’administration du théâtre régional d’Oum El Bouaghi, représentant de l’assemblée populaire de la commune d’Oum El Bouaghi, pour la période restante du mandat, en remplacement de M. Mohamed Lamine Ayadi.
