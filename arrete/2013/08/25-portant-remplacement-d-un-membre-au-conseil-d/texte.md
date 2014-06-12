@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 18 Chaoual 1434 correspondant au 25 août 2013, M. Mehdi Dekkar est désigné membre au conseil d’administration de l’orchestre symphonique national, représentant du ministre chargé des finances, en remplacement de Mlle. Ibtihel Boutheina Makhlouf, pour la période restante du mandat, en application des dispositions de l’article 15 bis du décret exécutif n° 92-291 du 7 juillet 1992, modifié et complété, portant création de l’orchestre symphonique national.
