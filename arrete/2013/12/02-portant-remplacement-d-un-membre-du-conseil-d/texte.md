@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 28 Moharram 1435 correspondant au 2 décembre 2013, Mme. Aicha Nedjadi, représentante du président de l’assemblée populaire de la wilaya est désignée membre du conseil d’orientation de la bibliothèque principale de lecture publique de la wilaya de Saïda, en remplacement de M. Mostefa Boumediène, pour la période restante du mandat, en application des dispositions de l’article 11 du décret exécutif n° 12-234 du 3 Rajab 1433 correspondant au 24 mai 2012 fixant le statut des bibliothèques principales de lecture publique.
+MINISTERE DE LA POSTE ET DES TECHNOLOGIES DE L’INFORMATION ET DE LA COMMUNICATION
