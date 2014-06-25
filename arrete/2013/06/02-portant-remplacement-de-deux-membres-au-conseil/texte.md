@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 23 Rajab 1434 correspondant au 2 juin 2013, M. Habib Hadjla est désigné représentant du ministre chargé de l’intérieur et des collectivités locales, en remplacement de M. Bachir Fergui, et Mme Karima Kadour est désignée représentante du ministre chargé des moudjahidine en remplacement de Mme Z’Hor Djaâfar, au conseil d’orientation du musée public national du Bardo, pour la période restante du mandat, en application des dispositions de l’article 14 du décret exécutif n° 11-352 du 7 Dhou El Kaada 1432 correspondant au 5 octobre 2011 fixant le statut-type des musées et des centres d’interprétation à caractère muséal.
+MINISTERE DE LA SANTE, DE LA POPULATION ET DE LA REFORME HOSPITALIERE
