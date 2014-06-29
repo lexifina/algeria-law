@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 16 Safar 1433 correspondant au 10 janvier 2012 M. Mohamed Dahel est désigné président au conseil d’orientation de la bibliothèque de lecture publique de la wilaya de Tissemsilt, représentant du ministre chargé de la culture, en remplacement de M. Abdelhamid Morsli, pour la période restante du mandat, en application des dispositions de l’article 10 du décret exécutif n° 07-275 du 6 Ramadhan 1428 correspondant au 18 septembre 2007 fixant le statut des bibliothèques de lecture publique.
