@@ -1,0 +1,10 @@
+# Visas
+Par arrêté interministériel du 20 Chaâbane 1435 correspondant au 18 juin 2014, le détachement de M. Kamel Messbah, auprès du ministère de la défense nationale en qualité de président du tribunal militaire permanent de Blida / 1ère région militaire, est renouvelé pour une durée d’une (1) année, à compter du 1er juillet 2014. ———————— Par arrêté interministériel du 20 Chaâbane 1435 correspondant au 18 juin 2014, le détachement de M. Mabrouk Mokadem, auprès du ministère de la défense nationale en qualité de président du tribunal militaire permanent de Constantine / 5ème région militaire, est renouvelé pour une durée d’une (1) année, à compter du 1er juillet 2014.
+MINISTERE DE L’AGRICULTURE ET DU DEVELOPPEMENT RURAL Arrêté interministériel du 25 Rabie El Aouel 1435 correspondant au 27 janvier 2014 déterminant les conditions dans lesquelles est assuré l'habillement au profit des fonctionnaires appartenant aux corps des médecins vétérinaires, des inspecteurs vétérinaires et des médecins vétérinaires spécialitstes. ———— Le ministre des finances, Le ministre de l'agriculture el du développement rural,
+Vu la loi n° 88-08 du 26 janvier 1988 relative aux activités de médecine vétérinaire et à la protection de la santé animale ;
+Vu la loi n° 90-21 du 15 août 1990, modifiée et complétée, relative à la comptabilité publique ;
+Vu le décret présidentiel n° 13-312 du 5 Dhou El Kaada 1434 correspondant au 11 septembre 2013 portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 90-12 du 1er janvier 1990, modifié et complété, fixant les attributions du ministre de l'agriculture ;
+Vu le décret exécutif n° 95-54 du 15 Ramadhan 1415 correspondant au 15 février 1995 fixant les attributions du ministre des finances ;
+Vu le décret exécutif n° 10-124 du 13 Joumada El Oula 1431 correspondant au 28 avril 2010 portant statut particulier des fonctionnaires appartenant aux corps des médecins vétérinaires, des inspecteurs vétérinaires et des médecins vétérinaires spécialistes, notamment son article 8 ;
+Arrêtent :
