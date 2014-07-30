@@ -1,0 +1,9 @@
+# Arrêté du 27 Rajab 1435 correspondant au 27 mai 2014 habilitant les directeurs des services agricoles et les conservateurs des forêts de wilayas à représenter le ministre de l'agriculture et du développement rural dans les actions en justice
+
+Habilitant les directeurs des services · as enacted, Journal officiel n° 45 of 2014-07-30 · 3 articles · <https://www.joradp.dz/FTP/jo-francais/2014/F2014045.pdf>
+
+| Provision | File |
+| --- | --- |
+| Art. 1 | [art-001.md](art-001.md) |
+| Art. 2 | [art-002.md](art-002.md) |
+| Art. 3 | [art-003.md](art-003.md) |
