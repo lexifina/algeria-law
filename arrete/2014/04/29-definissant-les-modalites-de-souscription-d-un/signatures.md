@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le...............................
+L’organisme : ————— 2) Joindre au présent cahier des charges un titre de perception pour chaque taxe parafiscale, établi par le Trésor public.
