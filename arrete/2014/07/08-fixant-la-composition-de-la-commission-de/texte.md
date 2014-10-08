@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 10 Ramadhan 1435 correspondant au 8 juillet 2014 la commission de recours compétente à l’égard des corps des fonctionnaires du ministère des ressources en eau est composée, à compter du 1er juin 2014, pour une durée de trois (3) années, conformément au taleau ci-après :
+REPRESENTANTS DE L’ADMINISTRATION REPRESENTANTS DU PERSONNEL Merah Zidane Nadri Ahmed Hamdaoui Fadila Djallal Zahia Afflihaou Abderrahmane Lardjoum Abdelaziz Tadjer Farouk Mekideche Dalinda Mebrek Chahrazed Korso Mohamed Mouzaoui Abdelkader Bensaâda Noureddine Belaidi Mouloud Zelmat Fadila épouse Nekkab MINISTERE DU TRAVAIL DE L’EMPLOI ET DE LA SECURITE SOCIALE
