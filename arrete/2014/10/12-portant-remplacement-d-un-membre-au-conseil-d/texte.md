@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 18 Dhou El Hidja 1435 correspondant au 12 octobre 2014, Mme. Halima Hankour est désignée, en application des dispositions de l’article 10 du décret exécutif n° 95-47 du 5 Ramadhan 1415 correspondant au 5 février 1995 portant réaménagement des statuts de l’office Riadh El Feth, présidente au conseil d’administration de l’office « Riadh El Feth », représentante du ministre chargé de la culture, en remplacement de M. Noureddine Lardjane, pour la période restante du mandat.
