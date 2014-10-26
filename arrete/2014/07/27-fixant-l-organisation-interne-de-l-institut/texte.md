@@ -1,0 +1,8 @@
+# Texte
+Le Premier ministre, Le ministre de la santé, de la population et de la réforme hospitalière, Le ministre des finances,
+Vu le décret présidentiel n° 14-154 du 5 Rajab 1435 correspondant au 5 mai 2014 portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 93-05 du 2 janvier 1993, modifié, portant réorganisation de l'institut national de santé publique, créé par le décret n° 64-110 du 10 avril 1964, notamment son article 13 ;
+Vu le décret exécutif n° 95-54 du 15 Ramadhan 1415 correspondant au 15 février 1995 fixant les attributions du ministre des finances ;
+Vu le décret exécutif n° 11-379 du 25 Dhou El Hidja 1432 correspondant au 21 novembre 2011 fixant les attributions du ministre de la santé, de la population et de la réforme hospitalière ;
+Vu le décret exécutif n° 14-193 du 5 Ramadhan 1435 correspondant au 3 juillet 2014 fixant les attributions du directeur général de la fonction publique et de la réforme administrative ;
+MINISTERE DE LA CULTURE Arrêté du 18 Dhou El Hidja 1435 correspondant au 12 octobre 2014 portant remplacement d’un membre au conseil d’orientation du palais de la culture de Skikda.———— Par arrêté du 18 Dhou El Hidja 1435 correspondant au 12 octobre 2014, M. Ali Belabbes est nommé en application des dispositions de l’article 11 du décret exécutif n° 12-269 du 3 Chaâbane 1433 correspondant au 23 juin 2012 fixant le statut-type des palais de la culture, membre au conseil d’orientation du palais de la culture de Skikda, représentant du ministre chargé des affaires religieuses, en remplacement de M. Bachir Saâdaoui, pour la période restante du mandat.
