@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 25 Dhou El Hidja 1434 correspondant au 30 octobre 2013 la composition de la commission de recours compétente à l’égard des fonctionnaires dont la carrière est gérée par les services de l’administration centrale du ministère des finances, est renouvelée pour une durée de trois (3) ans, comme suit :
+Rabah Terdjemane Farida Bouchali née Gaouaoui Ben Miloud Nouar Toufik Landjerit Zouheir Chettah Hacen Bouchachi Ismaïl Assas Rachid Guechtouli Khaled Missiouri Madjid Houanti Abdellah Beriane Mustapha Metidji Arezki Sai Mokrane Benfadel REPRESENTANTS DES FONCTIONNAIRES REPRESENTANTS DE L’ADMINISTRATION
