@@ -1,0 +1,13 @@
+# Visas
+Par arrêté du 21 Joumada El Oula 1435 correspondant au 23 mars 2014, la composition des membres de la commission de recours compétente à l'égard des corps des fonctionnaires du ministère de l'énergie et des mines est renouvelée conformément au tableau ci-après :
+REPRESENTANTS DU PERSONNEL Mohamed Merkati Riad Aziri Meriem Hamouni Naim Chekchek Nedjma Farhi Fouzia Tabakha épouse Benaziza Samia Ghoul REPRESENTANTS DE L’ADMINISTRATION Younes Ikhelef Samia Betaher Mohamed Challal Mourad Khaldi Noura Dehnoun Nacéra Gherair Malika Aggoune MINISTERE DE LA COMMUNICATION Arrêté interministériel du 8 Dhou El Hidja 1435 correspondant au 2 octobre 2014 fixant les modalités de suivi et d'évaluation du compte d'affectation spéciale n° 302-093 intitulé « fonds de soutien aux organes de la presse écrite, audiovisuels et électroniques et aux actions de formation et de perfectionnement des journalistes et intervenants dans les métiers de la communication ». ———— Le ministre de la communication, Le ministre des finances,
+Vu la loi n° 84-17 du 7 juillet 1984, modifiée et complétée, relative aux lois de finances ;
+Vu la loi n° 90-21 du 15 août 1990 modifiée et complétée, relative à la comptabilité publique ;
+Vu la loi n° 99-11 du 23 décembre 1999 portant loi de finances pour 2000, notamment son article 89 ;
+Vu la loi n° 11-16 du 3 Safar l433 correspondant au 28 décembre 2011 portant loi de finances pour 2012, notamment son article 85 ;
+Vu le décret présidentiel n° 14-154 du 5 Rajab 1435 correspondant au 5 mai 2014 portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 95-54 du 15 Ramadhan 1415 correspondant au 15 février 1995 fixant les attributions du ministre des finances ;
+Vu le décret exécutif n° 11- 216 du 10 Rajab 1432 correspondant au 12 juin 2011 fixant les attributions du ministre de la communication ;
+Vu le décret exécutif n° 12-411 du 24 Moharram 1434 correspondant au 8 décembre 2012 fixant les modalités de fonctionnement du compte d'affectation spéciale n° 302-093 intitulé « fonds de soutien aux organes de la presse écrite, audiovisuels et électroniques et aux actions de formation et de perfectionnement des journalistes et intervenants dans les métiers de la communication » ;
+Vu l'arrêté interministériel du 19 Joumada El Oula 1434 correspondant au 31 mars 2013 fixant la nomenclature des recettes et des dépenses du compte d'affectation spéciale n° 302-093 intitulé « fonds de soutien aux organes de la presse écrite, audiovisuels et électroniques et aux actions de formation et de perfectionnement des journalistes et intervenants dans les métiers de la communication » ;
+Arrêtent :
