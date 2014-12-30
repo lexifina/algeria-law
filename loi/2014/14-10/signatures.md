@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 8 Rabie El Aouel 1436 correspondant au 30 décembre 2014.
+Abdelaziz BOUTEFLIKA. 31 décembre 2014 A N N E X E S ETAT "A" RECETTES DEFINITIVES APPLIQUEES AU BUDGET DE L'ETAT POUR L'ANNEE 2015 RECETTES DE L’ETAT MONTANTS
