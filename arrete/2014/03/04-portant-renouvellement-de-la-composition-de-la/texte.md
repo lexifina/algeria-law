@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 2 Joumada El Oula 1435 correspondant au 4 mars 2014, la composition de la commission paritaire à l’égard des ingénieurs en chef et architectes en chef du ministère de l’habitat, de l’urbanisme et de la ville, est renouvelée conformément au tableau ci-après :
+CORPS OU GRADE REPRESENTANTS DU PERSONNEL membres titulaires membres suppléants Ingénieurs en chef Architectes en chef REPRESENTANTS DE L’ADMINISTRATION membres titulaires membres suppléants Boussoufa Omar Annane Tounsi Amrane Mohamed Houari Nacera Belaidi Belkacem Zebilekh Abdelouahab Rial Mohamed Adjiri Abdelhalim Cherared Malek Boudouane Youcef Ali Bensaad Ammar Deffous Badreddine
