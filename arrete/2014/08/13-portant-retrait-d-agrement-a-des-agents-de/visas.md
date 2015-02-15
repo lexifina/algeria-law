@@ -1,0 +1,6 @@
+# Visas
+Par arrêté du 17 Chaoual 1435 correspondant au 13 août 2014, est retiré l’agrément des agents de contrôle de la sécurité sociale, cités au tableau ci-dessous :
+WILAYAS ORGANISMES EMPLOYEURS NOM ET PRENOMS Tiaret Skikda Skikda Guelma Mostaganem Tiaret Oran Oran Relizane Chlef Tizi Ouzou Relizane Caisse nationale d’assurance-chômage (CNAC) Caisse nationale d’assurance-chômage (CNAC) Caisse nationale d’assurance-chômage (CNAC) Caisse nationale d’assurance-chômage (CNAC) Caisse nationale d’assurance-chômage (CNAC) Caisse nationale d’assurance-chômage (CNAC) Caisse nationale d’assurance-chômage (CNAC) Caisse nationale d’assurance-chômage (CNAC) Caisse nationale d’assurance-chômage (CNAC) Caisse nationale de securité sociale des non-salariés (CASNOS) Caisse nationale des assurances sociales des travailleurs salariés (CNAS) Caisse nationale des assurances sociales des travailleurs salariés (CNAS) Abdelli Houria Bici Imed Benmerabet Mohamed Kouache Ghayet Merbah Ahmed Meftah Kada Grid Hanane Kaim Moahamed Zine Tadj Elkoumite El Houari Ammour Youcef Ouali Karim Filali M’hamed Il est assisté par :
+— le chef de service « acquisition et traitement » ;
+— le chef de service « recherches bibliographiques » ;
+— le chef de service de l'accueil et de l'orientation.
