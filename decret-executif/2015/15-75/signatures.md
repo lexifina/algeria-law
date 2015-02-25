@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 26 Rabie Ethani 1436 correspondant au 16 février 2015.
+Abdelmalek SELLAL. ———————— ANNEXE CAHIER DES CHARGES RELATIF AUX SUJETIONS DE SERVICE PUBLIC ASSUREES PAR L'OFFICE DU COMPLEXE OLYMPIQUE
