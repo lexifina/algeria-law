@@ -1,0 +1,7 @@
+# Art. 4 ter
+Tout armateur ayant été retenu pour participer à la campagne de pêche au thon rouge, doit déposer auprès de l’administration chargée des pêches, la quittance justifiant le paiement de la redevance, au plus tard le 15 mai de chaque année ».
+Art. 3. — Les dispositions de l’article 23 bis de l’arrêté du 4 Joumada El Oula 1431 correspondant au 19 avril 2010, modifié et complété, susvisé, sont modifiées, complétées et rédigées comme suit :
+« Art. 23 bis. — La répartition des quotas par navire est effectuée dans le respect du quota alloué à l’Algérie par la commission internationale pour la conservation des thonidés de l’Atlantique (CICTA), et sur la base de ses recommandations scientifiques ».
+Art. 4. — Les dispositions de l’arrêté du 4 Joumada El Oula 1431 correspondant au 19 avril 2010, modifié et complété, susvisé, sont complétées par les articles 23 ter et 23 quater rédigés comme suit :
+« Art. 23 ter. — Le quota alloué pour chaque navire retenu pour participer à la campagne de pêche est calculé selon la formule fixée à l’annexe 8 du présent arrêté ».
+« Art. 23 quater. — A chaque opération de pêche, une prise accidentelle de 5 % maximale de thon rouge pesant entre 8 et 30 kg ou ayant une longueur, mesurée de l’extrémité de la mâchoire supérieure jusqu’à l’extrémité du rayon caudal le plus court, de 75 à 115 cm, est tolérée pour le navire autorisé à la pêche au thon rouge ».
