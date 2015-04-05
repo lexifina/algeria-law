@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 26 Rabie Ethani 1436 correspondant au 16 février 2015 le tableau prévu par l’arrêté du 2 Chaâbane 1435 correspondant au 1er juin 2014 portant renouvellement de la composition de la commission paritaire compétente à l’égard des corps des fonctionnaires du ministère des relations avec le Parlement, est modifié comme suit :
+REPRESENTANTS DE L’ADMINISTRATION REPRESENTANTS DU PERSONNEL CORPS membres titulaires membres suppléants membres titulaires membres suppléants (Sans changement) Mahmoud Safir (Sans changement) (Sans changement) Farouk Khelif (Sans changement) (Sans changement) (Sans changement) (Sans changement)
