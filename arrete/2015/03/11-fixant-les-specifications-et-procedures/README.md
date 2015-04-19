@@ -1,0 +1,9 @@
+# Arrêté du 20 Joumada El Oula 1436 correspondant au 11 mars 2015 fixant les spécifications et procédures techniques de conception et de réalisation des ouvrages de distribution du gaz
+
+Spécifications et procédures techniques · as enacted, Journal officiel n° 19 of 2015-04-19 · 3 articles · <https://www.joradp.dz/FTP/jo-francais/2015/F2015019.pdf>
+
+| Provision | File |
+| --- | --- |
+| Art. 2 | [art-002.md](art-002.md) |
+| Art. 3 | [art-003.md](art-003.md) |
+| Art. 4 | [art-004.md](art-004.md) |
