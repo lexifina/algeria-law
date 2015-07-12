@@ -1,0 +1,6 @@
+# Texte
+Par arrêté interministériel du 5 Ramadhan 1436 correspondant au 22 juin 2015, le détachement de M. Kamel Messbah, auprès du ministère de la défense nationale en qualité de président du tribunal militaire permanent de Blida / 1ère région militaire, est renouvelé pour une durée d’une (1) année, à compter du 1er juillet 2015. ———————— Par arrêté interministériel du 5 Ramadhan 1436 correspondant au 22 juin 2015, le détachement de M. Mabrouk Mokadem, auprès du ministère de la défense nationale en qualité de président du tribunal militaire permanent de Constantine / 5ème région militaire, est renouvelé pour une durée d’une (1) année, à compter du 1er juillet 2015.
+MINISTERE DU COMMERCE Arrêté interministériel du 24 Rajab 1436 correspondant au 13 mai 2015 modifiant l’arrêté interministériel du 21 Ramadhan 1432 correspondant au 21 août 2011 portant création d’inspections territoriales du commerce. ———— Le Premier ministre, Le ministre des finances, Le ministre du commerce,
+Vu le décret présidentiel n° 14-154 du 5 Rajab 1435 correspondant au 5 mai 2014 portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 95-54 du 15 Ramadhan 1415 correspondant au 15 février 1995 fixant les attributions du ministre des finances ;
+MINISTERE DU TRAVAIL, DE L’EMPLOI ET DE LA SECURITE SOCIALE
