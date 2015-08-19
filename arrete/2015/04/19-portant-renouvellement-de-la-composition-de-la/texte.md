@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 29 Joumada Ethania 1436 correspondant au 19 avril 2015, la composition de la commission de recours compétente à l’égard des corps des fonctionnaires du ministère de la pêche et des ressources halieutiques est renouvelée conformément au tableau ci-après :
+Représentants de l’administration Représentants du personnel Amari Karim Oussaid Ramdane Kadri Larbi Maghraoui Mohamed Mohamed Boukritaoui Samia Hadadou Wahid Ferganu Nourdine Abdellaoui Nadia Khebaz Karima Fassouli Amel Kheir Eddine Karima Boughela Rachida Kebbache Hocine Mekerlouf Sayah MINISTERE DE LA SANTE, DE LA POPULATION ET DE LA REFORME HOSPITALIERE
