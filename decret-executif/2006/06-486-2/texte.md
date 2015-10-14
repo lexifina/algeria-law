@@ -1,0 +1,3 @@
+# Texte
+JO n° 84 du 4 Dhou El Hidja 1427 correspondant au 24 décembre 2006 Page 32 — 1ère colonne — lignes 16 et 22 Au lieu de : « — Bouaïchoune », lire : « — Bou Aïche ».
+Au lieu de : « — Meftah », lire : « — Meftaha ».......................... (Le reste sans changement)........................
