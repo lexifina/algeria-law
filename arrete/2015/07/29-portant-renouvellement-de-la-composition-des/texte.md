@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 13 Chaoual 1436 correspondant au 29 juillet 2015, la composition des commissions paritaires compétentes à l’égard des corps des fonctionnaires de l'école nationale des greffes, est renouvelée conformément au tableau ci-après :
+COMMISSIONS REPRESENTANTS DE L'ADMINISTRATION REPRESENTANTS DES PERSONNELS Membres permanents Membres suppléants Membres permanents Membres suppléants Commission n° 1 Commission n° 2 Hermez Halima Yousfi Abdelhalim Salamani Mohamed Hermez Halima Yousfi Abdelhalim Osmani Fateh Belkacem Hakim Kasdi Mohamed Said Osmani Fateh Salmani Mohamed Bousaad Riad Sahnoun Ismail Hedjab Mohamed Ahmed Ali Zohir Azaz Hakim Hamdene Hakima Ben Sedira Imene Mouayssi Hiba Ben Hamed Mohamed Boulelou Mouloud MINISTERE DES FINANCES
