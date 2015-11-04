@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 4 Moharram 1437 correspondant au 18 octobre 2015.
+Bakhti BELAÏB. ———————— ANNEXE METHODE DE PREPARATION DE L'ECHANTILLON POUR ESSAI EN VUE DE L'ANALYSE PHYSIQUE ET CHIMIQUE DU LAIT
