@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 22 Ramadhan 1436 correspondant au 9 juillet 2015.
+Abdelmalek BOUDIAF ———————— ANNEXE LISTE DES PRODUITS PHARMACEUTIQUES ET DISPOSITIFS MEDICAUX INTERDITS A L’IMPORTATION CODE
