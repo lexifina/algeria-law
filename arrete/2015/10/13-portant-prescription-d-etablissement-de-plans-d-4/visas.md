@@ -1,0 +1,7 @@
+# Visas
+Le ministre de l’aménagement du territoire, du tourisme et de l'artisanat,
+Vu le décret présidentiel n° 15-125 du 25 Rajab 1436 correspondant au 14 mai 2015, modifié, portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 07-86 du 21 Safar 1428 correspondant au 11 mars 2007, modifié, fixant les modalités d'établissement du plan d'aménagement touristique des zones d'expansion et sites touristiques, notamment ses articles 5 et 6 ;
+Vu le décret exécutif n° 10-131 du 14 Joumada El Oula 1431 correspondant au 29 avril 2010 portant délimitation, déclaration et classement des zones d’expansion et sites touristiques ;
+Considérant les résultats d'études d'aménagement touristique réalisées lors de la délimitation et de la déclaration de zones d'expansion et sites touristiques ;
+Arrête :
