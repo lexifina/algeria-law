@@ -1,0 +1,12 @@
+# Décret exécutif n° 15-320 du Aouel Rabie El Aouel 1437 correspondant au 13 décembre 2015 fixant le régime d’exploitation applicable à chaque type de réseaux, y compris radioélectriques et aux différents services de télécommunications
+
+Régime d’exploitation applicable · as enacted, Journal officiel n° 68 of 2015-12-27 · 6 articles · <https://www.joradp.dz/FTP/jo-francais/2015/F2015068.pdf>
+
+| Provision | File |
+| --- | --- |
+| Art. 1 | [art-001.md](art-001.md) |
+| Art. 2 | [art-002.md](art-002.md) |
+| Art. 3 | [art-003.md](art-003.md) |
+| Art. 4 | [art-004.md](art-004.md) |
+| Art. 6 | [art-006.md](art-006.md) |
+| Art. 7 | [art-007.md](art-007.md) |
