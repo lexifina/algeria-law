@@ -1,0 +1,2 @@
+# Visas
+Le Premier ministre, Le ministre des finances, Le ministre de l'agriculture, du développement rural et de la pêche, 288 200 200 219 Indice CLASSIFICATION EFFECTIFS SELON LA NATURE DU CONTRAT DE TRAVAIL EMPLOIS Contrat à durée déterminée (2) EFFECTIFS (1+2) Catégorie à temps plein à temps partiel Agent de prévention de niveau 1 ouvrier professionnel de niveau 1 Gardien Conducteur d’automobile de niveau 1 Total général — — — — — 5 14 13 5 37 5 1 1 2 Contrat à durée indéterminée (1) à temps plein à temps partiel 5 2 13 5 25 — 12 — — 12 — — — — —
