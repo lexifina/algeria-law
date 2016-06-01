@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 22 Joumada Ethania 1437 correspondant au 31 mars 2016, est agréé l’organisme privé de placement des travailleurs dénommé « Agence El Bibane », sis au 36 rue Ben Abd El Moumène - Bordj Bou Arréridj, conformément aux dispositions de l’article 14 du décret exécutif n° 07-123 du 6 Rabie Ethani 1428 correspondant au 24 avril 2007 déterminant les conditions et les modalités d’octroi et de retrait d’agrément aux organismes privés de placement des travailleurs et fixant le cahier des charges-type relatif à l’exercice du service public de placement des travailleurs.
+Imprimerie Officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE
