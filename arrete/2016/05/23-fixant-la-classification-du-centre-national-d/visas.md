@@ -1,0 +1,22 @@
+# Visas
+Le Premier ministre, Le ministre des finances, Le ministre de l'habitat, de l'urbanisme et de la ville, Le ministre de l'enseignement supérieur et de la recherche scientifique,
+Vu le décret n° 82-319 du 23 octobre 1982, modifié et complété, portant transformation de l'institut national d'études et de recherches du bâtiment (INERBA) en centre national d'études et de recherches intégrées du bâtiment (CNERIB) ;
+Vu le décret présidentiel n° 07-307 du 17 Ramadhan 1428 correspondant au 29 septembre 2007 fixant les modalités d'attribution de la bonification indiciaire aux titulaires de postes supérieurs dans les institutions et administrations publiques ;
+Le ministre des ressources en eau et de l’environnement Abdelouahab NOURI Le ministre de l’habitat, de l’urbanisme et de la ville Abdelmadjid TEBBOUNE 1 1 1 Centre national d’études et de recherches intégrées du bâtiment Etablissement public Catégorie Classification Section Niveau hiérarchique Bonification indiciaire Mode de nomination Conditions d’accès aux postes — Maître de recherche classe « B » au moins, titulaire, justifiant de trois (3) années d'ancienneté en qualité de fonctionnaire.
+Maître de conférence classe « B » au moins, titulaire, justifiant de trois (3) années d'an-cienneté en qualité de fonctionnaire.
+Administrateur principal de la recherche, au moins, ou grade équivalent, justifiant de cinq (5) années de service effectif en cette qualité.
+Administrateur de la recherche de niveau 2 ou 1 ou grade équivalent, justifiant de dix (10) années de service effectif en cette qualité.
+Maître de recherche classe « B », au moins, titulaire.
+Maître de conférences classe « B », au moins, titulaire.
+Attaché de recherche, au moins, justifiant de deux (2) années de service effectif en cette qualité.
+Ingénieur de recherche, au moins, justifiant de deux (2) années de service effectif en cette qualité.
+Ingénieur principal de soutien à la recherche ou chargé principal de l'information scientifique et technologique, au moins, justifiant de deux (2) années de service effectif en cette qualité.
+A A A A A N N’ N’ N-1 N-1 1200 720 720 432 432 Décret Arrêté du ministre Arrêté du ministre Arrêté du ministre Directeur Directeur adjoint Secrétaire général Directeur de division de recherche Chef de département technique Postes supérieurs 1 Centre national d’études et de recherches intégrées du bâtiment Etablissement public Catégorie Classification Section Niveau hiérarchique Bonification indiciaire Mode de nomination Conditions d’accès aux postes Ingénieur d'Etat de soutien à la recherche ou attaché d'ingénierie ou chargé de l'information scientifique et technologique de niveau 2 ou 1, justifiant de sept (7) années de service effectif en cette qualité.
+Administrateur principal de la recherche, au moins, ou grade équivalent, justifiant de deux (2) années de service effectif en cette qualité.
+Administrateur de la recherche de niveau 2 ou 1 ou grade équivalent, justifiant de sept (7) années de service effectif en cette qualité.
+Attaché de recherche, au moins, titulaire, justifiant de trois (3) années d'ancienneté en qualité de fonctionnaire.
+Ingénieur de recherche, au moins, titulaire, justifiant de trois (3) années d'ancienneté en qualité de fonctionnaire.
+Ingénieur principal de soutien à la recherche ou chargé principal de l'information scientifique et technologique ou administrateur principal de la recherche, au moins, titulaire ou grade équivalent, justifiant de trois (3) années d'ancienneté en qualité de fonctionnaire.
+A A A N-1 N-1 N-2 432 432 259 Arrêté du ministre Décision du directeur du centre Chef de département technique (suite) Chef de service administratif du centre Chef de service de département technique Postes supérieurs Centre national d’études et de recherches intégrées du bâtiment Etablissement public Catégorie Classification Section Niveau hiérarchique Bonification indiciaire Mode de nomination Conditions d’accès aux postes Ingénieur d'Etat de soutien à la recherche ou attaché d'ingénierie ou chargé de l'information scientifique et technologique de niveau 2 ou 1 ou administrateur de la recherche de niveau 2 ou 1 ou grade équivalent, justifiant de quatre (4) années de service effectif en cette qualité.
+Attaché de recherche, au moins, titulaire, justifiant de trois (3) années d'ancienneté en qualité de fonctionnaire.
+A A N-2 N-2 259 259 Décision du directeur du centre Décision du directeur du centre Chef de service de département technique (suite) Responsable d’équipe de recherche Postes supérieurs
