@@ -1,0 +1,9 @@
+# Visas
+Le Premier ministre, Le ministre des finances, Le ministre de la culture, 1 1 Ecole supérieure des beaux-arts Etablissement public Catégorie Classification Section Niveau hiérarchique Bonification indiciaire Mode de nomination Conditions d’accès aux postes — Maître assistant classe « B » ou maître assistant classe « A », au moins, titulaire, justifiant de trois (3) années d’ancienneté en qualité de fonctionnaire.
+Professeur d’enseignement artistique spécialisé, justifiant de quatre (4) ans de service effectif en cette qualité.
+Administrateur principal, au moins, titulaire, justifiant de trois (3) ans d’ancienneté en qualité de fonctionnaire.
+Administrateur, justifiant de quatre (4) ans de service effectif en cette qualité.
+Maître assistant classe « B » ou maître assistant classe « A », au moins, titulaire.
+Professeur d’enseignement artistique spécialisé, justifiant de trois (3) ans de service effectif en cette qualité.
+B B B B N N-1 N-1 N-2 597 215 215 129 Décret Arrêté du ministre chargé de la culture Arrêté du ministre chargé de la culture Décision du directeur Directeur Sous-directeur des affaires pédagogiques Sous-directeur de l’administration et des finances Chef de département Postes supérieurs TABLEAU Ecole supérieure des beaux-arts Etablissement public Catégorie Classification Bonification indiciaire Mode de nomination Conditions d’accès aux postes Attaché d’administration principal ou comptable administratif principal justifiant de trois (3) années de service effectif en cette qualité.
+Attaché d’administration justifiant de six (6) ans de service effectif en cette qualité. 4 55 Décision du directeur Chef de service Postes supérieurs Pour le Premier ministre et par délégation Le directeur général de la fonction publique et de la réforme administrative Belkacem BOUCHEMAL
