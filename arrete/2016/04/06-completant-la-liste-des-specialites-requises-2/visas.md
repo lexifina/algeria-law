@@ -1,0 +1,8 @@
+# Visas
+Le Premier ministre, Le ministre de l’aménagement du territoire, du tourisme et de l’artisanat,
+Vu le décret présidentiel n° 15-125 du 25 Rajab 1436 correspondant au 14 mai 2015, modifié, portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 08-302 du 24 Ramadhan 1429 correspondant au 24 septembre 2008 fixant le statut particulier des fonctionnaires appartenant au corps des inspecteurs du tourisme ;
+Vu le décret exécutif n° 12-194 du 3 Joumada Ethania 1433 correspondant au 25 avril 2012 fixant les modalités d’organisation et de déroulement des concours, examens et tests professionnels au sein des institutions et administrations publiques ;
+Vu le décret exécutif n° 14-193 du 5 Ramadhan 1435 correspondant au 3 juillet 2014 fixant les attributions du directeur général de la fonction publique et de la réforme administrative ;
+Vu le décret exécutif n° 16-05 du 29 Rabie El Aouel 1437 correspondant au 10 janvier 2016 fixant les attributions du ministre de l’aménagement du territoire, du tourisme et de l’artisanat ;
+Arrêtent :
