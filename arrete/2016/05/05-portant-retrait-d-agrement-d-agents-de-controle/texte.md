@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 27 Rajab 1437 correspondant au 5 mai 2016, sont retirés les agréments des agents de contrôle de la sécurité sociale, cités au tableau ci-dessous :
+NOMS ET PRENOMS ORGANISME EMPLOYEUR WILAYAS Merad Belkacem Belkhiri Abdelmadjid Mokrani Mohamed Amine Adda Rachid Bensouak Fatima Khechba Hamida Hamidi Mohamed Kahla Mohamed Djabali Youcef Baghdouche Tahar Akermi Djilali Ferrah Ahmed Cheddad Baizid Khalfallah Sofiane Caisse nationale des assurances sociales des travailleurs salariés (CNAS) " " " " " " " " " " " Caisse nationale de sécurité sociale des non-salariés (CASNOS) " Laghouat Sétif Sidi Bel Abbès Mostaganem Mascara Ouargla Boumerdès Souk-Ahras Souk-Ahras Souk-Ahras Tipaza Tipaza Blida Constantine
