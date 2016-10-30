@@ -1,0 +1,6 @@
+# Texte
+Le Premier ministre, Le ministre des finances, Le ministre de la santé, de la population et de la réforme hospitalière, ETABLISSEMENTS PUBLICS HOSPITALIERS WILAYAS......................... (Sans changement).........................
+Tipaza........... (Sans changement)........
+— Tipaza « ANNEXE 2 A - Classement des établissements publics hospitaliers. 1- Liste des établissements publics hospitaliers classés à la catégorie « A ».
+—......................... (Sans changement)......................... 2- Liste des établissements publics hospitaliers classés à la catégorie « B ».
+JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 63 28 28 Moharram 1438 30 octobre 2016
