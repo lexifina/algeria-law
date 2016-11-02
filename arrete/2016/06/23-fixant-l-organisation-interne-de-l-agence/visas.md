@@ -1,0 +1,7 @@
+# Visas
+Le Premier ministre, Le ministre de la santé, de la population et de la réforme hospitalière, Le ministre des finances,
+Vu le décret présidentiel n° 15-125 du 25 Rajab 1436 correspondant au 14 mai 2015, modifié, portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 95-54 du 15 Ramadhan 1415 correspondant au 15 février 1995 fixant les attributions du ministre des finances ;
+Vu le décret exécutif n° 11-379 du 25 Dhou El Hidja 1432 correspondant au 21 novembre 2011 fixant les attributions du ministre de la santé, de la population et de la réforme hospitalière ;
+Vu le décret exécutif n° 12-167 du 13 Joumada El Oula 1433 correspondant au 5 avril 2012 portant création, organisation et fonctionnement de l'agence nationale des greffes, notamment son article 9 ;
+Vu le décret exécutif n° 14-193 du 5 Ramadhan 1435 correspondant au 3 juillet 2014 fixant les attributions du directeur général de la fonction publique et de la réforme administrative ;
