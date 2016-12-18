@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 14 Rabie El Aouel 1438 correspondant au 14 décembre 2016.
+Abdelmalek SELLAL.
+ARRETES, DECISIONS ET AVIS MINISTERE DE LA SOLIDARITE NATIONALE, DE LA FAMILLE ET DE LA CONDITION DE LA FEMME
