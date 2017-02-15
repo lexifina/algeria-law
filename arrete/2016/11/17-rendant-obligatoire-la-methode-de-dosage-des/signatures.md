@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 17 Safar 1438 correspondant au 17 novembre 2016.
+Bekhti BELAIB. ———————— ANNEXE METHODE DE DOSAGE DES NITRITES DANS L'EAU PAR LA TECHNIQUE DE SPECTROMETRIE D'ABSORPTION
