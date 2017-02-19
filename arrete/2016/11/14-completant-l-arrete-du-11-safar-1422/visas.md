@@ -1,0 +1,7 @@
+# Visas
+Le ministre de la communication,
+Vu le décret présidentiel n° 15- 125 du 25 Rajab 1436 correspondant au 14 mai 2015, modifié, portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 11-216 du 10 Rajab 1432 correspondant au 12 juin 2011 fixant les attributions du ministre de la communication ;
+Vu le décret exécutif n° 12-212 du 17 Joumada Ethania 1433 correspondant au 9 mai 2012, modifié, fixant le statut de l'établissement public de télédiffusion d'Algérie ;
+Vu l'arrêté du 11 Safar 1422 correspondant au 5 mai 2001 portant organisation interne de l'établissement public de télédiffusion d' Algérie ;
+Arrête :
