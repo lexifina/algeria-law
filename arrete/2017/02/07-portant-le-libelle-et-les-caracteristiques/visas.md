@@ -1,0 +1,7 @@
+# Visas
+Le ministre de l'intérieur et des collectivités locales,
+Vu la loi organique n° 16-10 du 22 Dhou El Kaâda 1437 correspondant au 25 août 2016 relative au régime électoral ;
+Vu la loi organique n° 16-11 du 22 Dhou El Kaâda 1437 correspondant au 25 août 2016 relative à la Haute Instance Indépendante de Surveillance des Elections ;
+Vu le décret présidentiel n° 15-125 du 25 Rajab 1436 correspondant au 14 mai 2015, modifié, portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 16-337 du 19 Rabie El Aouel 1438 correspondant au 19 décembre 2016 fixant les canditions et formes d'établissement de la procuration pour le vote à l'élection ;
+Arrête :
