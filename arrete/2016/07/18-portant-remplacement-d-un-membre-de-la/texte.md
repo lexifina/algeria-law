@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 13 Chaoual 1437 correspondant au 18 juillet 2016, Mme. Nacéra Boudaoud, représentante du ministre chargé des finances (direction générale du budget), est désignée membre permanent à la commission sectorielle des marchés du ministère de la culture, en remplacement de M. Mokadem Benyoucef, pour la période restante du mandat, en application des dispositions de l’article 187 du décret présidentiel n° 15-247 du 2 Dhou El Hidja 1436 correspondant au 16 septembre 2015 portant réglementation des marchés publics et des délégations de service public.
+MINISTERE DE LA JEUNESSE ET DES SPORTS
