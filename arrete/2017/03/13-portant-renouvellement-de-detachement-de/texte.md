@@ -1,0 +1,3 @@
+# Texte
+Par arrêté interministériel du 14 Joumada Ethania 1438 correspondant au 13 mars 2017, le détachement auprès du ministère de la défense nationale de M. Mohamed Aggouni, est renouvelé pour une durée d’une (1) année, à compter du 1er juin 2017, en qualité de président du tribunal militaire permanent de Béchar / 3ème région militaire. ———————— Par arrêté interministériel du 14 Joumada Ethania 1438 correspondant au 13 mars 2017, le détachement auprès du ministère de la défense nationale de M. El-Hachemi Djeblahi, est renouvelé pour une durée d’une (1) année, à compter du 1er mai 2017, en qualité de président du tribunal militaire permanent de Ouargla / 4ème région militaire.
+MINISTERE DE L’INTERIEUR ET DES COLLECTIVITES LOCALES
