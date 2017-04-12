@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 27 Rabie El Aouel 1438 correspondant au 27 décembre 2016.
+Bekhti BELAIB. ————— ANNEXE METHODE DE CONTROLE DE LA STABILITE DES PRODUITS APPERTISES ET DES PRODUITS ASSIMILES
