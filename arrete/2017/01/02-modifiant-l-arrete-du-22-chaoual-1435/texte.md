@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 3 Rabie Ethani 1438 correspondant au 2 janvier 2017, l’arrêté du 22 Chaoual 1435 correspondant au 18 août 2014, modifié, portant renouvellement de la composition de la commission de recours compétente à l’égard des corps des fonctionnaires du ministère des relations avec le Parlement, est modifié comme suit :
+REPRESENTANTS DE L’ADMINISTRATION REPRESENTANTS DU PERSONNEL Abdeslam Souadda Abdelhafid Zeroual Fatma Bellagoun (sans changement) Imprimerie Officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE 34 9 Ramadhan 1438 4 juin 2017 JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 33
