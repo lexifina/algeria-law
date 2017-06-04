@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 3 Rabie Ethani 1438 correspondant au 2 janvier 2017, l’arrêté du 2 Chaâbane 1435 correspondant au 1er juin 2014, modifié, portant renouvellement de la composition de la commission paritaire compétente à l’égard des corps des fonctionnaires du ministère des relations avec le Parlement, est modifié comme suit :
+CORPS (sans changement) membres titulaires membres suppléants membres titulaires membres suppléants Rachid Bennacer (sans changement) (sans changement) Mahmoud Safir Said Belkacemi (sans changement) (sans changement) (sans changement) REPRESENTANTS DE L’ADMINISTRATION REPRESENTANTS DU PERSONNEL
