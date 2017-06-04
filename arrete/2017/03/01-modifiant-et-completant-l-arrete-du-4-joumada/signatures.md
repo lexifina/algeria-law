@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 2 Joumada Ethania 1438 correspondant au 1er mars 2017.
+Abdesselam CHELGHOUM.
+Photo REPUBLIQUE ALGERIENNE DEMOCRATIQUE ET POPULAIRE MINISTERE DE L’AGRICULTURE, DU DEVELOPPEMENT RURAL ET DE LA PECHE CARNET DE PECHE AU THON ROUGE Compagne de pêche au thon rouge
