@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 12 Chaoual 1438 correspondant au 6 juillet 2017, M. Djamel Benhouria est désigné membre de l’observatoire national du service public, représentant du ministère de l’énergie, en remplacement de M. Abderrahmane Moudjahed, pour la période restante du mandat, en application des dispositions de l’article 9 (alinéa 2) du décret présidentiel n° 16-03 du 26 Rabie El Aouel 1437 correspondant au 7 janvier 2016 portant création de l’observatoire national du service public.
