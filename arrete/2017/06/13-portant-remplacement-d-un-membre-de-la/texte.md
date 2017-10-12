@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 18 Ramadhan 1438 correspondant au 13 juin 2017, Mme. Samira Hamoudi, représentante du ministre chargé des finances (direction générale de la comptabilité), est désignée, en application des dispositions de l’article 187 du décret présidentiel n° 15-247 du 2 Dhou El Hidja 1436 correspondant au 16 septembre 2015 portant réglementation des marchés publics et des délégations de service public, membre permanent à la commision sectorielle des marchés du ministère de la culture, en remplacement de Mme. Malika Lebkiri, pour la période restante du mandat.
