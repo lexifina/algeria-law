@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 20 Joumada Ethania 1438 correspondant au 19 mars 2017.
+Abdelmadjid TEBBOUNE. ———————— ANNEXE METHODE HORIZONTALE POUR LA RECHERCHE ET LE DENOMBREMENT DES COLIFORMES PAR LA TECHNIQUE
