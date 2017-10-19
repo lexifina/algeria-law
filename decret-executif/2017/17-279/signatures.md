@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 18 Moharram 1439 correspondant au 9 octobre 2017.
+Ahmed OUYAHIA.
+MINISTERE DE L'INTERIEUR, DES COLLECTIVITES LOCALES ET DE L'AMENAGEMENT DU TERRITOIRE
