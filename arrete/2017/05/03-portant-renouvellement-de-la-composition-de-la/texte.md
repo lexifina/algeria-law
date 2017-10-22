@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 6 Chaâbane 1438 correspondant au 3 mai 2017, la composition de la commission de recours compétente à l’égard des corps des fonctionnaires du ministère de la solidarité nationale, de la famille et de la condition de la femme, est renouvelée conformément au tableau ci-après :
+Idrici Samir, président Bourbon Mohammed Tahar Ben Amzal Mourad Hamza Anissa Djeddi Nacima Ben Rahma Abdelaziz Charmat Mohamed Touati Yakoub Soualmi Abderrahmane Barazane Djamila Rekheila Feyçal Guendouz Mohamed Boutrig Rabah Foughali Mahieddine REPRESENTANTS DES PERSONNELS REPRESENTANTS DE L’ADMINISTRATION MINISTERE DE L’AGRICULTURE, DU DEVELOPPEMENT RURAL ET DE LA PECHE
