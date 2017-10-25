@@ -1,0 +1,8 @@
+# Arrêté du 17 Dhou El Kaâda 1438 correspondant au 9 août 2017 déterminant la forêt récréative Mekimen, section de la forêt Touta, dépendant du domaine forestier national dans la commune de Saïda, wilaya de Saïda
+
+Forêt récréative Mekimen, section de · as enacted, Journal officiel n° 62 of 2017-10-25 · 2 articles · <https://www.joradp.dz/FTP/jo-francais/2017/F2017062.pdf>
+
+| Provision | File |
+| --- | --- |
+| Art. 1 | [art-001.md](art-001.md) |
+| Art. 3 | [art-003.md](art-003.md) |
