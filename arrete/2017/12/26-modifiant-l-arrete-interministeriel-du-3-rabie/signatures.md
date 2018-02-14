@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 7 Rabie Ethani 1439 correspondant au 26 décembre 2017.
+JOURNAL OFFICIEL DE LA REPUBLIQUE ALGERIENNE N° 10 27 Joumada El Oula 1439 14 février 2018 13 MINISTERE DE L'INTERIEUR, DES COLLECTIVITES LOCALES
