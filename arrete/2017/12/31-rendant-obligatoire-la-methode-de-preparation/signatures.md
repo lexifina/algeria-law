@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 12 Rabie Ethani 1439 correspondant au 31 décembre 2017.
+Mohamed BENMERADI. ———————— ANNEXE METHODE DE PREPARATION DES ECHANTILLONS, DE LA SUSPENSION MERE ET DES DILUTIONS DECIMALES EN VUE
