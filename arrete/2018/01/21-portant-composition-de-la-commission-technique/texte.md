@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 3 Joumada El Oula 1439 correspondant au 21 janvier 2018, la commission technique intersectorielle d’examen et d’adoption des plans d’aménagement anti-érosifs, présidée par M. Tahar Aïchaoui, directeur des études et des aménagements hydrauliques, est composée, en application des dispositions de l’article 7 du décret exécutif n° 11-136 du 23 Rabie Ethani 1432 correspondant au 28 mars 2011 relatif aux périmètres de lutte contre l’érosion hydrique, comme suit :
+— M. Brahim Segheiri, représentant du ministre chargé de l’intérieur, des collectivités locales et de l’aménagement du territoire ;
