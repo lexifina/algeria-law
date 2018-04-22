@@ -1,0 +1,16 @@
+# Visas
+Le ministre des finances, Le ministre de l’habitat, de l’urbanisme et de la ville,
+Vu la loi n° 11-04 du 14 Rabie El Aouel 1432 correspondant au 17 février 2011 fixant les règles régissant l’activité de promotion immobilière ;
+Vu le décret présidentiel n° 17-243 du 25 Dhou El Kaâda 1438 correspondant au 17 août 2017 portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 94-308 du 28 Rabie Ethani 1415 correspondant au 4 octobre 1994 définissant les règles d’intervention de la caisse nationale du logement en matière de soutien financier des ménages ;
+Vu le décret exécutif n° 95-54 du 15 Ramadhan 1415 correspondant au 15 février 1995 fixant les attributions du ministre des finances ;
+Vu le décret exécutif n° 08-189 du 27 Joumada Ethania 1429 correspondant au 1er juillet 2008, modifié et complété, fixant les attributions du ministre de l’habitat, de l’urbanisme et de la ville ;
+Vu le décret exécutif n° 10-235 du 26 Chaoual 1431 correspondant au 5 octobre 2010, modifié et complété, fixant les niveaux de l’aide frontale octroyée par l’Etat pour l’accession à la propriété d’un logement collectif ou pour la construction d’un logement rural, les niveaux de revenu des postulants à ces logements ainsi que les modalités d’octroi de cette aide, notamment son article 2 ;
+Vu le décret exécutif n° 12-84 du 27 Rabie El Aouel 1433 correspondant au 20 février 2012, modifié, fixant les modalités d’octroi de l’agrément pour l’exercice de la profession de promoteur immobilier ainsi que les modalités de la tenue du tableau national des promoteurs immobiliers ;
+Vu le décret exécutif n° 13-389 du 20 Moharram 1435 correspondant au 24 novembre 2013 fixant les niveaux et les modalités d’octroi de la bonification du taux d’intérêt des prêts accordés par les banques et les établissements financiers, pour l’acquisition d’un logement collectif, la construction d’un logement rural, ainsi que d’un logement individuel réalisé sous la forme groupée dans des zones définies des wilayas du Sud et des Hauts-Plateaux ;
+Vu le décret exécutif n° 13-431 du 15 Safar 1435 correspondant au 18 décembre 2013 définissant les modèles types des contrats de réservation et de vente sur plans des biens immobiliers ainsi que les limites du paiement du prix du bien objet du contrat de vente sur plans et le montant et l'échéance de la pénalité de retard ainsi que les modalités de son paiement ;
+Vu le décret exécutif n°16-238 du 6 Dhou El Hidja 1437 correspondant au 8 septembre 2016 fixant les modalités de fonctionnement du compte d’affectation spécial n° 302-050 intitulé « Fonds national du logement » ;
+Vu l’arrêté interministériel du 11 Joumada Ethania 1432 correspondant au 14 mai 2011, modifié et complété, fixant les conditions et les modalités de cession de terrains relevant du domaine privé de l'Etat et destinés à l’implantation de programmes de logements aidés par l’Etat ;
+Vu l’arrêté interministériel du 11 Joumada Ethania 1432 correspondant au 14 mai 2011 définissant les spécifications techniques et les conditions financières applicables à la réalisation du logement promotionnel aidé ;
+Vu l’arrêté du 12 Joumada El Oula 1439 correspondant au 30 janvier 2018 définissant les spécificités techniques applicables à la réalisation du logement promotionnel aidé ;
+Arrêtent :
