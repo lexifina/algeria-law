@@ -1,0 +1,6 @@
+# Signatures
+Fait à Alger, le 24 Joumada Ethania 1439 correspondant au 12 mars 2018.
+«.........................................................................................
+Les membres permanents :
+— Mohamed Bersali, représentant du ministre chargé de la formation et de l’enseignement professionnels, président ;
+—........................... (sans changement).............................
