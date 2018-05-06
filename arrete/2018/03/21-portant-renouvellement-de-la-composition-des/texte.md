@@ -1,0 +1,36 @@
+# Texte
+Par arrêté du 3 Rajab 1439 correspondant au 21 mars 2018, la composition des commissions administratives paritaires compétentes à l’égard des fonctionnaires de l’administration centrale du ministère des moudjahidine, est renouvelée conformément au tableau ci-après :
+CORPS ET GRADES COMMISSIONS Commission 1 REPRESENTANTS DE L’ADMINISTRATION - Administrateur conseiller, administrateur principal, administrateur analyste, administrateur.
+- Assistant administrateur.
+- Traducteur-interprète en chef, traducteur-interprète principal, traducteur-interprète spécialisé, traducteur.
+- Ingénieur en chef en informatique, ingénieur principal en informatique, ingénieur d'Etat en informatique, assistant ingénieur en informatique de niveau 2, ingénieur d'application en informatique, assistant ingénieur en informatique de niveau 1.
+- Ingénieur en chef de laboratoire et de maintenance, ingénieur principal de laboratoire et de maintenance, ingénieur d'Etat de laboratoire et de maintenance, assistant ingénieur de niveau 2 en laboratoire et maintenance, ingénieur d'application de laboratoire et de maintenance, assistant ingénieur de niveau 1 en laboratoire et maintenance.
+- Ingénieur en chef en statistiques, ingénieur principal en statistiques, ingénieur d'Etat en statistiques, ingénieur d'application en statistiques.
+- Assistant ingénieur en statistiques de niveau 1.
+- Assistant ingénieur en statistiques de niveau 2. - Documentaliste-archiviste en chef, documentaliste-archiviste principal, documentaliste-archiviste analyste, documentaliste-archiviste, assistant documentaliste-archiviste principal.
+- Médecin généraliste en chef, médecin généraliste principal, médecin généraliste.
+- Psychologue clinicien major de santé publique, psychologue clinicien principal de santé publique, psychologue clinicien de santé publique.
+- Conservateur en chef du patrimoine culturel, conservateur du patrimoine culturel, attaché de conservation.
+- Architecte en chef des biens culturels immobiliers, architecte des biens culturels immobiliers, architecte d'Etat.
+- Assistant social principal. membres titulaires Dehane Khaled Yekken Wafa Allalou Abdelhamid membres suppléants REPRESENTANTS DU PERSONNEL membres titulaires membres suppléants Fallek Mimia Khellaf Abdelhafid Messaid Abdelamalek Benelhadj Kamel Bouguena Salah Chichoune Abdesslam Kadri Azeddine Bouhaddid Lamia Sebaa Mohamed CORPS ET GRADES COMMISSIONS Commission 2 Commission 3 Commission 4 REPRESENTANTS DE L’ADMINISTRATION - Attaché principal d'administration, attaché d’administration.
+- Agent principal d'administration.
+- Secrétaire principal de direction.
+- Comptable administratif principal.
+- Technicien supérieur en informatique, technicien en informatique.
+- Technicien supérieur de laboratoire et de maintenance, technicien de laboratoire et de maintenance.
+- Technicien supérieur en statistique, technicien en statistique.
+- Assistant documentaliste-archiviste.
+- Assistant social.
+- Agent d'administration, agent de bureau.
+- Secrétaire de direction, secrétaire, agent de saisie.
+- Comptable administratif, aide-comptable administratif.
+- Adjoint technique en informatique.
+- Adjoint technique de laboratoire et de maintenance.
+- Adjoint technique en statistique.
+- Agent technique en informatique.
+- Agent technique de laboratoire et de maintenance.
+- Agent technique en statistique.
+- Agent technique en documentation et archive.
+- Ouvrier professionnel hors catégorie, ouvrier professionnel de 1ère catégorie, ouvrier professionnel de 2ème catégorie, ouvrier professionnel de 3ème catégorie.
+- Conducteur d'automobile de 1ère catégorie, conducteur d'automobile de 2ème catégorie.
+- Appariteur principal, appariteur. membres titulaires Ben Slimane Fouad Ramdan Khaled Yekken Wafa Fallek Mimia Djouaher Farid Messaid Abdelamalek Fadel Abassi Ayad Fatima Zohra Khalfi Saliha membres suppléants REPRESENTANTS DU PERSONNEL TABLEAU (suite) membres titulaires membres suppléants Fallek Mimia Hadjiedj Mahfoud Fadel Abassi Khellaf Abdelhafid Arbid Rachida Allalou Abdelhamid Ait Ouardja Tassadit Souad Bounanaa Kaddour Messaid Abdelmalek Bouhadjoun Samir Benelhadj Abdellah Ghenadra Sofiane Ghimouz Hamza Slimani Hamza Boulerbah Affaf Nouar Djamel Rahal Nacim Benzid Rabah Tkouti Hafid Khoukhi Dalila Ben Hacene Malika Djaballah Sadjia Dahmani Hamida Boukezzata Nawel Cheraf Hamid Boumnikhra Mohamed Guelimi Brahim
