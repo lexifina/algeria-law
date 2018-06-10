@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 24 Chaâbane 1439 correspondant au 10 mai 2018, la commission de recours compétente à l’égard des corps des fonctionnaires du ministère de l’environnement et des énergies renouvelables, est composée, à compter du 12 février 2018, pour une durée de trois (3) années, conformément au tableau ci-après :
+REPRESENTANTS DE L’ADMINISTRATION REPRESENTANTS DES PERSONNELS Kamel Eddine Belatreche Farouk Tadjer Nadia Chenouf Alkama Derradji Belloum Sihem Medani Hafida Lameche Mohamed Hafis Zohra Si Lakhal Iméne Benhefied Yasmina Rahmani Souad Boustila Khedra Ghiat Hamid Menguellati Salem Nassah Imprimerie Officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE
