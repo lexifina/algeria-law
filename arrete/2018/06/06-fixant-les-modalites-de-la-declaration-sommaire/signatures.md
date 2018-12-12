@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 21 Ramadhan 1439 correspondant au 6 juin 2018.
+Abdelkader BOUAZGHI.
+ANNEXE MODELE-TYPE DE LA DECLARATION SOMMAIRE DE LA PECHE AU CORAIL REPUBLIQUE ALGERIENNE DEMOCRATIQUE ET POPULAIRE MINISTERE DE L'AGRICULTURE, DU DEVELOPPEMENT RURAL ET DE LA PECHE Agence Nationale du Développement Durable de la Pêche et de l'Aquaculture
