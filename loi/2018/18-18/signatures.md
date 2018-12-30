@@ -1,0 +1,5 @@
+# Signatures
+Fait à Alger, le 19 Rabie Ethani 1440 correspondant au 27 décembre 2018.
+Abdelaziz BOUTEFLIKA.
+ANNEXES ETAT « A »
+RECETTES DEFINITIVES APPLIQUEES AU BUDGET DE L’ETAT POUR L’ANNEE 2019 RECETTES DE L’ETAT MONTANTS (en milliers de DA)
