@@ -1,0 +1,5 @@
+# Visas
+Par arrêté du 18 Dhou El Hidja 1439 correspondant au 29 août 2018, la composition de la commission de recours compétente à l’égard des corps des fonctionnaires de l’administration centrale du ministère de la poste, des télécommunications, des technologies et du numérique, est renouvelée conformément au tableau ci-après :
+REPRESENTANTS DE L’ADMINISTRATION REPRESENTANTS DU PERSONNEL Boubakeur Dahlal Baya Ladj Mohamed Lamine Rimouche Ali Nabi Abdelmalek Boulkhiout Wassila Chamekh Ibtissem Sahra Mahloul Fatima Ould Ahmed Asma Bendekoum Shahrazed Benallal Abdelhamid Lamari Nadjet Boudoucha Ouahiba Derradji Nour El Houda Berrehail Kattel Vu l'arrêté interministériel du 17 Rabie Ethani 1438 correspondant au 16 janvier 2017 définissant les conditions ainsi que les modalités de mise en place du dispositif de traçabilité du corail brut et semi-fini ;
+Vu l'arrêté interministériel du 24 Joumada El Oula 1439 correspondant au 11 février 2018 portant création, organisation et fonctionnement de la commission locale d'identification du corail ;
+Arrêtent :
