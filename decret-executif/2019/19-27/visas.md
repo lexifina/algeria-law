@@ -1,0 +1,8 @@
+# Visas
+Le Premier ministre,
+Sur le rapport du ministre des finances,
+Vu la Constitution, notamment ses articles 99-4° et 143 (alinéa 2) ;
+Vu la loi n° 84-17 du 7 juillet 1984, modifiée et complétée, relative aux lois de finances ;
+Vu la loi n° 18-18 du 19 Rabie Ethani 1440 correspondant au 27 décembre 2018 portant loi de finances pour 2019 ;
+Vu le décret présidentiel n° 17-242 du 23 Dhou El Kaâda 1438 correspondant au 15 août 2017 portant nomination du Premier ministre ;
+Décrète :
