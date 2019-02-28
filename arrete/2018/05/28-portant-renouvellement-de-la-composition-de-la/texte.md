@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 12 Ramadhan 1439 correspondant au 28 mai 2018, la composition de la commission de recours compétente à l’égard des corps des fonctionnaires de l’administration centrale du ministère de la culture est renouvelée conformément au tableau ci-dessous :
+MEMBRES REPRESENTANTS DE L'ADMINISTRATION MEMBRES REPRESENTANTS DU PERSONNEL BOUZEGHAYA Abdelaziz (président) KADDOURI Mebarka (éps. KASDI) CHITER El Aid MANJOUR Hassen BOUMAAZOUZA Nassreddine BABA NEJAR Younes KHELASSI Toufik BOUHLASSA Wassila DJABALLAH Hamza AMOKRANE Nabil TABTI Aziz MAHDID Amar YOUNSI Khira BEROUANE Abdelmadjid Imprimerie Officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE
