@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le........... correspondant au...............
+Le représentant légal du titulaire Le président de la commission multisectorielle chargée de la gestion du fonds d’appui du service universel de la poste et du service universel des communications
