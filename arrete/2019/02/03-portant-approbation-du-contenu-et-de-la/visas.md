@@ -1,0 +1,11 @@
+# Visas
+La ministre de la poste, des télécommunications, des technologies et du numérique,
+Vu le décret présidentiel n° 17-243 du 25 Dhou El Kaâda 1438 correspondant au 17 août 2017, modifié, portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 02-366 du 29 Chaâbane 1423 correspondant au 5 novembre 2002 définissant les servitudes relatives à l'installation et/ou l'exploitation d'équipements de télécommunications ;
+Vu le décret exécutif n° 15-320 du Aouel Rabie El Aouel 1437 correspondant au 13 décembre 2015 fixant le régime d'exploitation applicable à chaque type de réseau, y compris radioélectrique et aux différents services de télécommunications ;
+Vu le décret exécutif n° 17-271 du 16 Moharram 1439 correspondant au 7 octobre 2017 fixant les attributions du ministre de la poste, des télécommunications, des technologies et du numérique ;
+Vu le décret exécutif n° 18-246 du 29 Moharram 1440 correspondant au 9 octobre 2018 déterminant le contenu et la qualité du service universel de la poste et du service universel des communications électroniques, les tarifs qui leur sont appliqués et leur mode de financement ;
+— réalisation de la liaison à fibre optique d'une capacité de 200 Gb/s reliant Tindouf à Adrar sur une distance de 1120 km par Algérie télécom S.P.A, pour un montant de un milliard sept cent quatre-vingt-douze millions sept cent quatre-vingt-dix mille neuf cent deux dinars et cinquante centimes (1 792 790 902,50 DA) TTC ;
+— réalisation de la mise à niveau du backbone national dans sa partie Nord-Sud et Sud-Est par Algérie Télécom S.P.A, pour un montant de deux milliards cinq cent millions de dinars (2 500 000 000,00 DA) TTC ;
+— couverture par un réseau de communications électroniques mobiles pour des zones enclavées de la wilaya de Tindouf (acquisition, installation et mise en service de 7 BTS) par Algérie télécom mobile S.P.A, pour un montant de cent quatre-vingt-seize millions quatre cent trente-six mille cinq cent trente-trois dinars et soixante-seize centimes (196 436 533,76 DA) TTC ;
+— mise en place d'un Hub satellitaire par Algérie Télécom Satellite S.P.A, pour un montant de un milliard vingt-et-un millions cinq cent cinq mille cent quatre-vingt-quinze dinars et treize centimes (1 021 505 195,13 DA) TTC.
