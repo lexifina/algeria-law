@@ -1,0 +1,5 @@
+# Texte
+Par arrêté du 29 Chaâbane 1440 correspondant au 5 mai 2019, la composition de la commission sectorielle des marchés publics du ministère de la poste, des télécommunications, des technologies et du numérique, est renouvelée, en application des dispositions de l’article 187 du décret présidentiel n° 15-247 du 2 Dhou El Hidja 1436 correspondant au 16 septembre 2015 portant réglementation des marchés publics et des délégations de service public pour une durée de trois (3) ans, comme suit :
+— M. Ichira Hakim, représentant de la ministre de la poste, des télécommunications, des technologies et du numérique, président ;
+— M. Berrabah Smail, représentant de la ministre de la poste, des télécommunications, des technologies et du numérique, vice-président ;
+Le ministre de l'énergie Mohamed ARKAB Pour le Premier ministre et par délégation Le directeur général de la fonction publique et de la réforme administrative Belkacem BOUCHEMAL Le ministre de l'intérieur, des collectivités locales et de l’aménagement du territoire Salah-Eddine DAHMOUNE Le ministre des finances Mohamed LOUKAL ————H————
