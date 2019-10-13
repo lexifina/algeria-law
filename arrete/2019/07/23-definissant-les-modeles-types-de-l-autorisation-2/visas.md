@@ -1,0 +1,3 @@
+# Visas
+J.O. n° 58 du 22 Moharram 1441 correspondant au 22 septembre 2019 Page 27 - 15ème ligne, supprimer l’expression suivante :
+Chambre del’artisanat et des métiers Nombre d’inscrits Nombre de sièges par chambre 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 5259 7561 9672 2221 4171 7638 4535 5678 1915 1988 5383 11024 3992 7304 11607 6341 2045 3704 7385 8925 386188 23 25 27 20 22 25 22 23 20 20 23 29 21 25 29 24 20 21 25 26 1230 Mascara Ouargla Oran El Bayadh Illizi Bordj Bou Arréridj Boumerdès El Tarf Tindouf Tissemsilt El Oued Khenchela Souk Ahras Tipaza Mila Aïn Defla Naâma Aïn Témouchent Ghardaïa Relizane TOTAL Arrêtent :
