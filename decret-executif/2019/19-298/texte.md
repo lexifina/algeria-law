@@ -1,0 +1,8 @@
+# Texte
+Le Premier ministre,
+Sur le rapport du ministre des finances,
+Vu la Constitution, notamment ses articles 99-4° et 143 (alinéa 2) ;
+Vu la loi n° 84-17 du 7 juillet 1984, modifiée et complétée, relative aux lois de finances ;
+Vu loi n° 18-18 du 19 Rabie Ethani 1440 correspondant au 27 décembre 2018 portant loi de finances pour 2019 ;
+Vu le décret présidentiel n° 19-97 du 4 Rajab 1440 correspondant au 11 mars 2019 portant nomination du Premier ministre ;
+DECISIONS INDIVIDUELLES
