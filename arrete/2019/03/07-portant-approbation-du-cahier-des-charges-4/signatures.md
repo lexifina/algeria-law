@@ -1,0 +1,6 @@
+# Signatures
+Fait à Alger, le 30 Jouamada Ethania 1440 correspondant au 7 mars 2019.
+Houda Imane FARAOUN.
+ANNEXE Cahier des charges relatif à la fourniture du service universel des communications électroniques pour la couverture, par un réseau de télécommunications fixes, de 508 localités enclavées.
+SOMMAIRE Art. 1er. Terminologie............................................................................................................................................
+Art. 2. Objet du cahier des charges.............................................................................................................................
