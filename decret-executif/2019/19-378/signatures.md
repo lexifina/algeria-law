@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 4 Joumada El Oula 1441 correspondant au 31 décembre 2019.
+Abdelaziz DJERAD. ———————— ANNEXE CAHIER DES CHARGES RELATIF AUX SUJETIONS DE SERVICE PUBLIC ASSUREES PAR L’AGENCE NATIONALE DES LOISIRS
