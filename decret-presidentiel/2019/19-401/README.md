@@ -1,0 +1,9 @@
+# Décret présidentiel n° 19-401 du 4 Joumada El Oula 1441 correspondant au 31 décembre 2019 portant transfert de crédits au budget des charges communes
+
+Transfert de crédits au budget · as enacted, Journal officiel n° 6 of 2020-02-02 · 3 articles · <https://www.joradp.dz/FTP/jo-francais/2020/F2020006.pdf>
+
+| Provision | File |
+| --- | --- |
+| Art. 1 | [art-001.md](art-001.md) |
+| Art. 2 | [art-002.md](art-002.md) |
+| Art. 3 | [art-003.md](art-003.md) |
