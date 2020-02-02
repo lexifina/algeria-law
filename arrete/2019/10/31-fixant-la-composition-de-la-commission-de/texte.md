@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 3 Rabie El Aouel 1441 correspondant au 31 octobre 2019, la composition de la commission de recours compétente à l’égard des corps des fonctionnaires du ministère des relations avec le Parlement, est fixée conformément au tableau ci-dessous :
+Représentants de l'administration Représentants des fonctionnaires Lazhar Tarache Kahina Louanes Rabéa Nouassa Wissam Krine Sabiha Souttou (éps Kessouri) Djaouida Kherraf (éps Tamchichet) Houari Sadek Razika Sebihi Lotfi Khadraoui Fairouz Benzaid Hana Bendiff Mohammed Slimani Sabiha Chekmam Amel Houfani (éps Nadji) Imprimerie Officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE
