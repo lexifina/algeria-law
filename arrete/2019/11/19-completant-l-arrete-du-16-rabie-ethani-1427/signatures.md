@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 22 Rabie El Aouel 1441 correspondant au 19 novembre 2019.
+Saïd DJELLAB. ———————————————— ANNEXE 9 REPUBLIQUE ALGERIENNE DEMOCRATIQUE ET POPULAIRE MINISTERE DU COMMERCE DIRECTION DU COMMERCE
