@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 6 Rabie Ethani 1441 correspondant au 3 décembre 2019.
+« ANNEXE II SPECIALITE ETABLISSEMENT HOSPITALlER SPECIALISE (EHS) WILAYAS CLASSEMENT......................................... (sans changement)...................................
