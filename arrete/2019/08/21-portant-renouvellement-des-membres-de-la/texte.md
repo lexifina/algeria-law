@@ -1,0 +1,6 @@
+# Texte
+Par arrêté du 20 Dhou El Hidja 1440 correspondant au 21 août 2019, la composition de la commission administrative compétente à l’égard des corps des fonctionnaires de l’administration de l’organe national de prévention et de lutte contre la corruption, est fixée comme suit :
+CORPS / GRADES REPRESENTANTS DE L’ADMINISTRATION REPRESENTANTS DU PERSONNEL Membres titulaires Membres titulaires Membres suppléants Membres suppléants Administrateur principal Administrateur Traducteur-interprète Archiviste documentaliste Ingénieur d’Etat en statistique Ingénieur d’Etat en informatique Technicien supérieur en informatique Attaché principal d’administration Secrétaire principale de direction Attaché d’administration Secrétaire de direction Comptable administratif Agent d’administration SEBGAG Abderrezak BOUDERRA Ouassim HAROUN Nouredine MAROUNI Hamid GAOUA Azzedine RAMINI Djamel GUEDDAH Amel MESSAOUDI Fatiha HANAFI Nassima HAMZAOUI Fatima Zohra MEHANNI Fatma Zohra AITHEDJAM Daoud La présidence de la commission administrative paritaire est assurée par :
+M. Sebgag Abderrezak, secrétaire général de l’organe national de prévention et de lutte contre la corruption.
+En cas d’empêchement, M. Bouderra Ouassim, sous-directeur des personnels et des moyens est désigné pour le remplacer.
+CONSEIL NATIONAL DES DROITS DE L’HOMME
