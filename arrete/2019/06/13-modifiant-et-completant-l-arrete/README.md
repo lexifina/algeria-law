@@ -1,0 +1,8 @@
+# Arrêté interministériel du 10 Chaoual 1440 correspondant au 13 juin 2019 modifiant et complétant l’arrêté interministériel du 30 Joumada Ethania 1432 correspondant au 2 juin 2011 fixant les effectifs par emploi, leur classification et la durée du contrat des agents exerçant des activités d'entretien, de maintenance ou de service au titre des universités
+
+Arrêté interministériel du 30 Joumada · as enacted, Journal officiel n° 14 of 2020-03-08 · 2 articles · <https://www.joradp.dz/FTP/jo-francais/2020/F2020014.pdf>
+
+| Provision | File |
+| --- | --- |
+| Art. 1 | [art-001.md](art-001.md) |
+| Art. 2 | [art-002.md](art-002.md) |
