@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 19 Joumada El Oula 1441 correspondant au 15 janvier 2020, sont retirés les agréments des agents de contrôle de la sécurité sociale cités au tableau ci-dessous :
+Tahar Souira Omar Dieb Abdelbaki Boubekeur Ahmed Tayeb Abdi Mohammed Harma Sami Meridja Amar Msaid Toufik Ouhiba Ahmed El Ghoul Moussa Benzekri Merouane Ghim Abdelhak Chikhi Abdelnour Gaham NOM ET PRENOM(S) ORGANISME EMPLOYEUR WILAYAS Caisse nationale des assurances sociales des travailleurs salariés (CNAS) Caisse nationale d’assurance chômage (CNAC) « « « « « « « « « « « Blida Tissemsilt Mostaganem Tindouf Adrar Biskra Guelma El Tarf Blida Ouargla Illizi Boumerdès Médéa Imprimerie Officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE
