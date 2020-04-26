@@ -1,0 +1,13 @@
+# Visas
+Le Premier ministre,
+Sur le rapport conjoint du ministre de l'intérieur, des collectivités locales et de l'aménagement du territoire et du ministre de l'agriculture et du développement rural,
+Vu la Constitution, notamment ses articles 99-4° et 143 (alinéa 2) ;
+Vu la loi n° 84-09 du 4 février 1984, modifiée et complétée, relative à l'organisation territoriale du pays ;
+Vu la loi n° 90-25 du 18 novembre 1990, modifiée et complétée, portant orientation foncière, notamment son article 36 ;
+Vu la loi n° 08-16 du Aouel Chaâbane 1429 correspondant au 3 août 2008 portant orientation agricole, notamment son article 15 ;
+Vu la loi n° 11-10 du 20 Rajab 1432 correspondant au 22 juin 2011 relative à la commune ;
+DECRETS ANNEXE Liste des wilayas, communes et superficies de parcelles de terres agricoles concernées par l’opération de déclassement Wilaya Blida Alger Médéa Boumerdès Aïn Témouchent Commune Projet Superficie Exploitation agricole concernée Bouarfa Beni Tamou Bouinan Saoula Staouéli Aïn Taya Birtouta Mahelma Zéralda Médéa Boudouaou Chabet El Ameur Ouled Heddadj Aïn Témouchent 4000 logements location-vente (AADL) 1000 logements location-vente (AADL) Station d'épuration des eaux usées Nouveau siège du commandement des forces de la défense aérienne du territoire Extension du centre de repos familial au profit du ministère de la défense nationale Ecole coranique et mosquée Programme de logements location-vente (AADL) Lycée Programme de logements location-vente (AADL) Programme de logements location-vente (AADL) 1027 +500 logements location-vente (AADL) Collège Lycée Groupe scolaire 1600 logements location-vente (AADL) 20ha 4ha, 63a et 16ca 6ha 13ha, 75a et 30ca 8ha, 86a et 20ca 16a 10ha 1ha 50ha, 15a et 53ca 1ha 25ha 80a 1ha et 50a 40a 12ha 93a et 2ca EAC 01 ex.DAS Si Khaled EAC 14 ex.DAS Si Fettal EAC 06 ex.DAS Menaa - EAC 04 et 05 ex.DAS Benayou EAI Mansouri Mustapha ex.DAS Seghier EAC 29 -105 -107 ex.DAS Akkouche Larbi EAC 1 ex.DAS Chamouni Amrane EAC 5 ex.DAS Ali Bouhedja EAC 7 ex.DAS Ali Bouhedja EAC 60 et 61 ex.DAS Reguieg Kaddour EAC 91 ex.DAS Boussalem Boualem EAC 2 et 6 Si Sahnoun EAC 10 ex.DAS Khaled El Kébir Ex.DAS Bouzerzour EAC 2 ex.DAS Boumediene Omar EAC 1 A Belhadef EAC 1 B Belhadef Vu la loi n° 12-07 du 28 Rabie El Aouel 1433 correspondant au 21 février 2012 relative à la wilaya ;
+Vu le décret présidentiel n° 19-370 du Aouel Joumada El Oula 1441 correspondant au 28 décembre 2019 portant nomination du Premier ministre ;
+Vu le décret présidentiel n° 20-01 du 6 Joumada El Oula 1441 correspondant au 2 janvier 2020 portant nomination des membres du Gouvernement ;
+Le Conseil des ministres entendu ;
+Décrète :
