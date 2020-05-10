@@ -1,0 +1,13 @@
+# Visas
+Le ministre de l'intérieur, des collectivités locales et de l'aménagement du territoire,
+Vu le décret présidentiel n° 20-01 du 6 Joumada El Oula 1441 correspondant au 2 janvier 2020 portant nomination des membres du Gouvernement ;
+Pour le Premier ministre et par délégation, le directeur général de la fonction publique et de la réforme administrative BELKACEM BOUCHEMAL Le ministre de l’intérieur, des collectivités locales et de l'aménagement du territoire Kamel BELDJOUD Le ministre de la santé, de la population et de la réforme hospitalière Abderrahmane BENBOUZID ————H———— Arrêté interministériel du 27 Chaâbane 1441 correspondant au 21 avril 2020 modifiant l’arrêté interministériel du 13 Chaoual 1440 correspondant au 16 juin 2019 portant désignation des membres de la commission ad hoc chargée de l’établissement de l’inventaire quantitatif, qualitatif et estimatif des biens, droits, obligations et personnels de l’office d’aménagement et de restructuration de la zone Hamma - Hussein Dey d’Alger (O.F.A.R.E.S). ———— Par arrêté interministériel du 27 Chaâbane 1441 correspondant au 21 avril 2020, le présent arrêté a pour objet de modifier les dispositions de l’arrêté interministériel du 13 Chaoual 1440 correspondant au 16 juin 2019 portant désignation des membres de la commission ad hoc chargée de l’établissement de l’inventaire quantitatif, qualitatif et estimatif des biens, droits, obligations et personnels de l’office d’aménagement et de restructuration de la zone Hamma Hussein Dey d’Alger (O.F.A.R.E.S), comme suit :
+« Au titre du ministère de l’intérieur, des collectivités locales et de l’aménagement du territoire :
+— Mme. Kenza Boukhdimi, sous-directrice du patrimoine local et de sa valorisation ;
+— M. Belkacem Bouzidi, sous-directeur de l’organisation et du fonctionnement de l’administration décentralisée ;
+— M. Yacine Kellab Debbih, sous-directeur du patrimoine ;
+— M. Mustapha Bouraine, chef d’études à la direction de l’administration, du contrôle de gestion et de l’informatique à la wilaya d’Alger................................. (le reste sans changement).......... ».
+Vu le décret exécutif n° 98-412 du 18 Chaâbane 1419 correspondant au 7 décembre 1998 fixant les modalités d'affectation des revenus provenant des travaux et prestations effectués par les établissements publics, en sus de leur mission principale ;
+Vu le décret exécutif n° 18-164 du 29 Ramadhan 1439 correspondant au 14 juin 2018 portant création, organisation et fonctionnement de l'école nationale des ingénieurs de la ville ;
+Vu le décret exécutif n° 18-331 du 14 Rabie Ethani 1440 correspondant au 22 décembre 2018 fixant les attributions du ministre de l'intérieur, des collectivités locales et de l'aménagement du territoire ;
+Arrête :
