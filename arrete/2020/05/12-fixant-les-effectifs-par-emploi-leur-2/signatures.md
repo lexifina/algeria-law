@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 19 Ramadhan 1441 correspondant au 12 mai 2020.
+MINISTERE DE LA SOLIDARITE NATIONALE, DE LA FAMILLE ET DE LA CONDITION DE LA FEMME
