@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 24 Ramadhan 1441 correspondant au 17 mai 2020, la composition de la commission de recours compétente à l’égard des fonctionnaires du ministère de l'intérieur, des collectivités locales et de l’aménagement du territoire, est fixée comme suit :
+REPRESENTANTS DE L’ADMINISTRATION QUALITE REPRESENTANTS DES FONCTIONNAIRES QUALITE Hamdi Slimane Haddar Rachid Belamri Ouafia Dahar Tayeb Toufik Djoudi Tawfik El Hakim Meddah Ali Abderrahmani Soufiane Abdellatif président membre membre membre membre membre membre Saib Mohamed Zoukh Hinda Chekkai Mouloud Rouabeh Brahim Mahi Ilias Bestami Amani Naseri Nadir membre membre membre membre membre membre membre MINISTERE DE LA JEUNESSE ET DES SPORTS
