@@ -1,0 +1,12 @@
+# Visas
+Le Premier ministre, Le ministre des finances, La ministre de la formation et de l’enseignement professionnels,
+Vu le décret présidentiel n° 07-307 du 17 Ramadhan 1428 correspondant au 29 septembre 2007 fixant les modalités d’attribution de la bonification indiciaire aux titulaires de postes supérieurs dans les institutions et administrations publiques, notamment son article 13 ;
+Vu le décret présidentiel n° 19-370 du Aouel Joumada El Oula 1441 correspondant au 28 décembre 2019 portant nomination du Premier ministre ;
+Vu le décret présidentiel n° 20-01 du 6 Joumada El Oula 1441 correspondant au 2 janvier 2020 portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 95-54 du 15 Ramadhan 1415 correspondant au 15 février 1995 fixant les attributions du ministre des finances ;
+Vu le décret exécutif n° 03-87 du 30 Dhou El Hidja 1423 correspondant au 3 mars 2003 fixant les attributions du ministre de la formation et de l’enseignement professionnels ;
+Vu le décret exécutif n° 08-04 du 11 Moharram 1429 correspondant au 19 janvier 2008, modifié et complété, portant statut particulier des fonctionnaires appartenant aux corps communs aux institutions et administrations publiques ;
+Vu le décret exécutif n° 09-93 du 26 Safar 1430 correspondant au 22 février 2009 portant statut particulier des fonctionnaires appartenant aux corps spécifiques de la formation et de l’enseignement professionnels ;
+Vu le décret exécutif n° 12-125 du 26 Rabie Ethani 1433 correspondant au 19 mars 2012 fixant le statut-type des instituts nationaux spécialisés de formation professionnelle (I.N.S.F.P) ;
+Vu l’arrêté interministériel du 12 Rajab 1434 correspondant au 22 mai 2013 fixant la classification de l’institut national spécialisé de formation professionnelle et les conditions d’accès aux postes supérieurs en relevant ;
+Arrêtent :
