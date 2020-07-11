@@ -1,0 +1,12 @@
+# Visas
+Le Premier ministre,
+Vu la Constitution, notamment ses articles 99-4° et 143 (alinéa 2) ;
+Vu l'ordonnance n° 66-156 du 8 juin 1966, modifiée et complétée, portant code pénal ;
+Vu la loi n° 88-07 du 26 janvier 1988 relative à l'hygiène, à la sécurité et à la médecine du travail ;
+Vu la loi n° 98-06 du 3 Rabie El Aouel 1419 correspondant au 27 juin 1998, modifiée et complétée, fixant les règles générales relatives à l'aviation civile ;
+Vu la loi n° 01-13 du 17 Joumada El Oula 1422 correspondant au 7 août 2001, modifiée et complétée, portant orientation et organisation des transports terrestres ;
+Vu la loi n° 04-08 du 27 Joumada Ethania 1425 correspondant au 14 août 2004, modifiée et complétée, relative aux conditions d'exercice des activités. commerciales ;
+Vu l'ordonnance n° 06-03 du 19 Joumada Ethania 1427 correspondant au 15 juillet 2006 portant statut général de la fonction publique ;
+Vu la loi n° 11-10 du 20 Rajab 1432 correspondant au 22 juin 2011 relative à la commune ;
+Vu la loi n° 12-07 du 28 Rabie El Aouel 1433 correspondant au 21 février 2012 relative à la wilaya ;
+ANNEXE CAHIER DES CHARGES RELATIF AUX SUJETIONS DE SERVICE PUBLIC ASSUREES PAR L'ETABLISSEMENT DE GESTION DU COMPLEXE SPORTIF D'ORAN
