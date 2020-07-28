@@ -1,0 +1,3 @@
+# Visas
+Le Premier ministre, Chlef, Laghouat, Oum El Bouaghi, Batna, Béjaïa, Biskra, Béchar, Blida, Bouira, Alger, Djelfa, Sétif, Sidi Bel Abbès, Annaba, Constantine, Médéa, M’Sila, Mascara, Ouargla, Oran, Bordj Bou Arréridj, Boumerdès, Tissemsilt, El Oued, Khenchela, Souk Ahras, Tipaza et Relizane.
+Toutefois, les walis peuvent, après accord des autorités compétentes, prendre toutes mesures qu’exige la situation sanitaire de chaque wilaya, notamment l’instauration, la modification ou la modulation des horaires, de la mesure de confinement à domicile partiel ou total ciblé d’une ou de plusieurs communes, localités ou quartiers connaissant des foyers de contamination.
