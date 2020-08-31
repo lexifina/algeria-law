@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 19 Dhou El Hidja 1441 correspondant au 9 août 2020, le colonel Mohammed Rozale, magistrat militaire à la chambre d’accusation près la Cour d’appel militaire de Ouargla / 4ème région militaire, est chargé en application des dispositions de l’article 10 bis (alinéa 3) de l’ordonnance n° 71-28 du 22 avril 1971, modifiée et complétée, portant code de justice militaire d’assurer, à titre temporaire, la suppléance du colonel Djamel Boussaidi, magistrat militaire à la chambre d’accusation près la Cour d’appel militaire de Blida / 1ère région militaire.
+MINISTERE DE L’HABITAT, DE L’URBANISME ET DE LA VILLE
