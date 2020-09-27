@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 4 Safar 1442 correspondant au 22 septembre 2020.
+Abdelaziz DJERAD.
+ANNEXE TAILLES MINIMALES MARCHANDES DES RESSOURCES BIOLOGIQUES CLASSE SOUS CLASSE
