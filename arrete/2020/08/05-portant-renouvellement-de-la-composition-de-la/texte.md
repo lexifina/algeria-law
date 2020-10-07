@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 15 Dhou El Hidja 1441 correspondant au 5 août 2020, la composition de la commission de recours compétente à l’égard des fonctionnaires dont la carrière est gérée par les services de l’administration centrale du ministère des finances et des directions en dépendant, est renouvelée, pour une durée de trois (3) ans, comme suit :
+REPRESENTANTS DES FONCTIONNAIRES REPRESENTANTS DE L’ADMINISTRATION Haskoura Riad Khedimi Mohamed Lamine Abderrahmane Nacim Azzoune Samir Touakni Saïd Djilali Kamel Bouzidi Mohamed Bellache Salim Mouici Soumeya Yahiatene Kamel Landjerit Toufik Oulabsir Louiza Berrekci Mohamed Elamine Moualid Moussa N°s 2 3 4 MINISTERE DES MOUDJAHIDINE ET DES AYANTS DROIT
