@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du Aouel Rabie El Aouel 1442 correspondant au 18 octobre 2020, en application des dispositions de l’article 5 bis 1 de l’ordonnance n° 71-28 du 22 avril 1971 portant code de justice militaire, modifiée et complétée, M. Abdenour Amrani, président de la Cour d’appel militaire de Blida / 1ère région militaire, est chargé d’assurer, à titre temporaire, la suppléance de la présidence de la Cour d’appel militaire de Ouargla / 4ème région militaire, à compter du 22 octobre 2020. ————H————
