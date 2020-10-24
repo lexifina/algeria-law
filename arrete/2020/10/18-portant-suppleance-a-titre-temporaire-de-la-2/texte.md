@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du Aouel Rabie El Aouel 1442 correspondant au 18 octobre 2020, en application des dispositions de l’article 10 bis de l’ordonnance n° 71-28 du 22 avril 1971 portant code de justice militaire, modifiée et complétée, M. Belaïd Oulahcene, président de la chambre d’accusation près de la Cour d’appel militaire de Blida / 1ère région militaire, est chargé d’assurer, à titre temporaire, la suppléance de la présidence de la chambre d’accusation près de la Cour d’appel militaire de Ouargla / 4ème région militaire, à compter du 22 octobre 2020.
+MINISTERE DE L'INTERIEUR, DES COLLECTIVITES LOCALES ET DE L'AMENAGEMENT DU TERRITOIRE
