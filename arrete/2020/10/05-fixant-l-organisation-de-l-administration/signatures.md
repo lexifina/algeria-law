@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 17 Safar 1442 correspondant au 5 octobre 2020.
+MINISTERE DE L’INTERIEUR, DES COLLECTIVITES LOCALES ET DE L’AMENAGEMENT DU TERRITOIRE
