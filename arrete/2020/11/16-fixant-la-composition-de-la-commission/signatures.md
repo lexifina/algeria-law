@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 26 Rabie El Aouel 1442 correspondant au 12 novembre 2020.
+« ANNEXE II SPECIALITE ETABLISSEMENT HOSPITALlER SPECIALISE (EHS) WILAYAS CLASSEMENT......................................... (sans changement)...................................
