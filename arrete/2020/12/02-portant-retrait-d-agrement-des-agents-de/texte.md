@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 16 Rabie Ethani 1442 correspondant au 2 décembre 2020, sont retirés les agréments des agents de contrôle de la sécurité sociale, cités au tableau ci-après :
+WILAYAS Organismes Employeurs Nom et Prénom (s) El Bayadh Ouargla Tébessa Médéa Ain Defla Ain Defla Ain Defla Alger Tiaret Mila Béchar Caisse nationale des assurances sociales des travailleurs salariés (CNAS) // Caisse nationale d'assurance chômage (CNAC) // // // // // // // // Talbi Mohamed Abdesmad Elhalli Mohamed Yacine Ferhati Imed Talbi Abdelkader Bensmaili Moussa Hachemi Toufik Mahmoudi Abdelkader Aouadi Merouane Ouabed Mourad Yekhlef Abdelhak Belmedaghri El Habib
