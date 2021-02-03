@@ -1,0 +1,3 @@
+# Texte
+J.O n° 67 du 29 Rabie El Aouel 1442 correspondant au 15 novembre 2020 Page 5 — articles 12 (9ème ligne) et 17 (2ème ligne) Au lieu de : «..... par décision du ministre...... »
+Lire : «..... par arrêté du ministre..... »............ (le reste sans changement)............
