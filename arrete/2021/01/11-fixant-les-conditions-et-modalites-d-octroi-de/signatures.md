@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le.................... correspondant au.................
+Pour le ministre des finances Le directeur général du budget Pour le ministre du travail, de l’emploi et de la sécurité sociale
