@@ -1,0 +1,9 @@
+# Arrêté interministériel du 7 Chaâbane 1442 correspondant au 21 mars 2021 fixant le taux de participation des wilayas au fonds de garantie des collectivités locales
+
+Taux de participation des wilayas · as enacted, Journal officiel n° 31 of 2021-04-27 · 3 articles · <https://www.joradp.dz/FTP/jo-francais/2021/F2021031.pdf>
+
+| Provision | File |
+| --- | --- |
+| Art. 1 | [art-001.md](art-001.md) |
+| Art. 2 | [art-002.md](art-002.md) |
+| Art. 3 | [art-003.md](art-003.md) |
