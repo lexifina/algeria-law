@@ -1,0 +1,2 @@
+# Art. 30 bis
+Sans préjudice des dispositions législatives relatives au régime électoral et celles régissant la réserve, le militaire de carrière admis à cesser définitivement de servir dans les rangs de l’Armée Nationale Populaire, ne peut, avant l’écoulement d’une période de cinq (5) années depuis la date de la cessation, exercer une activité politique partisane ou se porter candidat à toute autre fonction politique élective.
