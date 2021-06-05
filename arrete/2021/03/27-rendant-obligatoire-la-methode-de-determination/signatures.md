@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 13 Chaâbane 1442 correspondant au 27 mars 2021.
+Kamel REZIG. ———————— ANNEXE METHODE DE DETERMINATION DE LA MATIERE SECHE DANS LE LAIT GELIFIE ET LE LAIT EMPRESURE
