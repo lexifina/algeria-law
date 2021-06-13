@@ -1,0 +1,8 @@
+# Visas
+Le ministre des finances, Le ministre de l'énergie et des mines,
+Vu la loi n° 19-13 du 14 Rabie Ethani 1441 correspondant au 11 décembre 2019 régissant les activités d'hydrocarbures, notamment son article 184 ;
+Vu le décret présidentiel n° 21-78 du 9 Rajab 1442 correspondant au 21 février 2021, modifié, portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 95-54 du 15 Ramadhan 1415 correspondant au 15 février 1995 fixant les attributions du ministre des finances ;
+Vu le décret exécutif n° 15-302 du 20 Safar 1437 correspondant au 2 décembre 2015, modifié et complété, fixant les attributions du ministre de l'énergie ;
+Vu le décret exécutif n° 21-99 du 27 Rajab 1442 correspondant au 11 mars 2021 fixant les modalités de calcul des montants des règlements mensuels provisoires valant acomptes sur l'impôt sur le revenu des hydrocarbures (I.R.H) ;
+Arrêtent :
