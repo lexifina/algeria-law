@@ -1,0 +1,4 @@
+# Texte
+Par arrêté du 8 Ramadhan 1442 correspondant au 20 avril 2021, sont agréés les agents de contrôle de la caisse nationale des congés payés et du chômage-intempéries des secteurs du bâtiment, des travaux publics et de l’hydraulique, cités au tableau ci-dessous :
+PRENOM ET NOM AGENCES Fateh Beldjebel Mohamed Benhachad Amina Tahar Mehadjia Khaled Ibn El Walid Boubakar Aïssa Saïdi Agence de wilaya de Biskra Agence de wilaya de M’Sila Agence de wilaya de Mostaganem Agence de wilaya de Mascara Agence de wilaya de Saïda Les agents de contrôle, cités ci-dessus, ne peuvent accomplir leur mission qu’après avoir prêté le serment prévu aux dispositions de l’article 12 du décret exécutif n° 05-130 du 15 Rabie El Aouel 1426 correspondant au 24 avril 2005 fixant les conditions d’exercice et les modalités d’agrément des agents de contrôle de la sécurité sociale.
+MINISTERE DE L’ENVIRONNEMENT
