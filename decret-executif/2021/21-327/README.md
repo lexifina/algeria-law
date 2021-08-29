@@ -1,0 +1,8 @@
+# Décret exécutif n° 21-327 du 15 Moharram 1443 correspondant au 24 août 2021 modifiant le décret exécutif n° 20-239 du 12 Moharram 1442 correspondant au 31 août 2020 fixant les modalités de maintien, à titre exceptionnel, par le Trésor public, de la bonification du taux d’intérêt des crédits accordés par les banques et établissements financiers en faveur des entreprises et particuliers en difficultés à cause de la pandémie du Coronavirus (COVID-19)
+
+Modifiant le décret exécutif n° 20-239 · as enacted, Journal officiel n° 66 of 2021-08-29 · 2 articles · <https://www.joradp.dz/FTP/jo-francais/2021/F2021066.pdf>
+
+| Provision | File |
+| --- | --- |
+| Art. 1 | [art-001.md](art-001.md) |
+| Art. 2 | [art-002.md](art-002.md) |
