@@ -1,0 +1,9 @@
+# Visas
+Le Gouverneur de la Banque d’Algérie,
+Vu l'ordonnance n° 03-11 du 27 Joumada Ethania 1424 correspondant au 26 août 2003, modifiée et complétée, relative à la monnaie et au crédit, notamment ses articles 38, 62 (alinéa a), 63 et 64 ;
+Vu le décret présidentiel du 5 Safar 1437 correspondant au 17 novembre 2015 portant nomination des membres du Conseil d’administration de la Banque d’Algérie ;
+Vu le décret présidentiel du 27 Moharram 1442 correspondant au 15 septembre 2020 portant nomination du Gouverneur de la Banque d’Algérie ;
+Vu le décret présidentiel du 17 Safar 1438 correspondant au 17 novembre 2016 portant nomination de vice-Gouverneurs de la Banque d’Algérie ;
+Vu le décret présidentiel du 18 Rabie Ethani 1441 correspondant au 15 décembre 2019 portant nomination de vice-Gouverneurs de la Banque d’Algérie ;
+Après délibération du conseil de la monnaie et du crédit en date du 11 août 2021 ;
+Promulgue le règlement dont la teneur suit :
