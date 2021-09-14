@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 9 Dhou El Hidja 1442 correspondant au 19 juillet 2021.
+Kamal BELDJOUD.
+MINISTERE DE LA SOLIDARITE NATIONALE, DE LA FAMILLE ET DE LA CONDITION DE LA FEMME
