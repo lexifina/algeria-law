@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 23 Moharram 1443 correspondant au 1er septembre 2021.
+MINISTERE DE L’INTERIEUR, DES COLLECTIVITES LOCALES ET DE L’AMENAGEMENT DU TERRITOIRE
