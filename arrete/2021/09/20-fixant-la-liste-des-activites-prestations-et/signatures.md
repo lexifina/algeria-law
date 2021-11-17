@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 13 Safar 1443 correspondant au 20 septembre 2021.
+Ramtane LAMAMRA.
+MINISTERE DE L'INTERIEUR, DES COLLECTIVITES LOCALES ET DE L'AMENAGEMENT DU TERRITOIRE
