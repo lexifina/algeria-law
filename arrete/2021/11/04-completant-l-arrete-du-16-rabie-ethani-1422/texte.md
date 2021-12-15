@@ -1,0 +1,4 @@
+# Texte
+Par arrêté du 28 Rabie El Aouel 1443 correspondant au 4 novembre 2021, l'arrêté du 16 Rabie Ethani 1422 correspondant au 8 juillet 2001, modifié, portant agrément de la « Société générale assurance méditerranéenne (G.A.M) », est complété comme suit :
+«.................................................................................. ; 6- corps de véhicules maritimes et lacustres ; 7- marchandises transportées ; 8- incendies, explosions et éléments naturels ; 9- autres dommages aux biens ; 10- responsabilité civile des véhicules terrestres automoteurs ; l1- responsabilité civile des véhicules aériens ; 12- responsabilité civile des véhicules maritimes et lacustres ; 13- responsabilité civile générale ; 14- crédits ; 15- caution ; 16- pertes pécuniaires diverses ; 17- protection juridique ; 27- réassurance (Retakaful) ».
+MINISTERE DE L'INTERIEUR, DES COLLECTIVITES LOCALES ET DE L’AMENAGEMENT DU TERRITOIRE
