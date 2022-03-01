@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 12 Joumada Ethania 1443 correspondant au 15 janvier 2022, sont retirés les agréments des agents de contrôle de la sécurité sociale, cités au tableau ci-dessous :
+Wilayas Organismes employeurs Nom et prénom(s) Blida Tlemcen Tizi Ouzou Mila Médéa Sétif Caisse nationale des assurances sociales des travailleurs salariés (CNAS) // // // Caisse nationale de retraite (CNR) Caisse nationale d'assurance-chômage (CNAC) Arfi Djamel Boutayeb Zine Elabidine Redjem Khodja Fatiha Abadi Mezhoura Benmeziane Nawel Maiza Samira Imprimerie Officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE
