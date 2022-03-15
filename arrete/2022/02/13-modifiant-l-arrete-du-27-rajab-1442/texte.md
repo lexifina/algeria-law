@@ -1,0 +1,7 @@
+# Texte
+Par arrêté du 12 Rajab 1443 correspondant au 13 février 2022, l’arrêté du 27 Rajab 1442 correspondant au 11 mars 2021 fixant la composition de la commission sectorielle des marchés publics du ministère de la transition énergétique et des énergies renouvelables, est modifié comme suit :
+« Au titre des membres permanents :.......................... (sans changement)............................ ;
+— Chikhi Mourad, représentant du ministre de la transition énergétique et des énergies renouvelables, vice-président ;..................... (le reste sans changement)..................... ».
+Arrêté du 12 Rajab 1443 correspondant au 13 février 2022 modifiant l'arrêté du 26 Chaoual 1442 correspondant au 7 juin 2021 portant désignation des membres du conseil d'administration de l'agence nationale pour la promotion et la rationalisation de l'utilisation de l'énergie « APRUE ». ———— Par arrêté du 12 Rajab 1443 correspondant au 13 février 2022, l'arrêté du 26 Chaoual 1442 correspondant au 7 juin 2021 portant désignation des membres du conseil d'administration de l'agence nationale pour la promotion et la rationalisation de l'utilisation de l'énergie « APRUE », est modifié comme suit :
+« — Rezk-Kallah Baghdad, représentant du ministre de la transition énergétique et des énergies renouvelables, président ;.................... (le reste sans changement)................... ».
+MINISTERE DES MOUDJAHIDINE ET DES AYANTS DROIT
