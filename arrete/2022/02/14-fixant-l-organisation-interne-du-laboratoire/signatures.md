@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 13 Rajab 1443 correspondant au 14 février 2022.
+MINISTERE DE LA SOLIDARITE NATIONALE, DE LA FAMILLE ET DE LA CONDITION DE LA FEMME
