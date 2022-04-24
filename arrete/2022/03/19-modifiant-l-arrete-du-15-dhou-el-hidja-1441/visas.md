@@ -1,0 +1,11 @@
+# Visas
+Par arrêté du 16 Chaâbane 1443 correspondant au 19 mars 2022, l’arrêté du 15 Dhou El Hidja 1441 correspondant au 5 août 2020 portant renouvellement de la composition des commissions administratives paritaires de la direction des ressources humaines du ministère des finances, est modifié comme suit :
+Corps Représentants de l’administration Représentants du personnel membres titulaires membres suppléants (sans changement) (sans changement) (sans changement) (sans changement) (sans changement) (sans changement) (sans changement) (sans changement) (sans changement) (sans changement) (sans changement) (sans changement) Les commissions administratives paritaires sont présidées par Mme. Roudj Amal, sous-directrice de la gestion des personnels de l’administration centrale (DRH), en cas d’empêchement, elle peut se faire remplacer par le représentant de l’administration le plus ancien dans l’emploi et le plus élevé dans la hiérarchie.
+MINISTERE DE LA TRANSITION ENERGETIQUE ET DES ENERGIES RENOUVELABLES Arrêté interministériel du 20 Chaâbane 1443 correspondant au 23 mars 2022 fixant l’organisation de l’administration centrale du ministère de la transition énergétique et des énergies renouvelables en bureaux. ———— Le Premier ministre, Le ministre des finances, et Le ministre de la transition énergétique et des énergies renouvelables,
+Vu le décret présidentiel n° 21-275 du 19 Dhou El Kaâda 1442 correspondant au 30 juin 2021 portant nomination du Premier ministre ;
+Vu le décret présidentiel n° 21-281 du 26 Dhou El Kaâda 1442 correspondant au 7 juillet 2021, modifié, portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 95-54 du 15 Ramadhan 1415 correspondant au 15 février 1995 fixant les attributions du ministre des finances ;
+Vu le décret exécutif n° 14-193 du 5 Ramadhan 1435 correspondant au 3 juillet 2014 fixant les attributions du directeur général de la fonction publique et de la réforme administrative ;
+Vu le décret exécutif n° 20-322 du 6 Rabie Ethani 1442 correspondant au 22 novembre 2020 fixant les attributions du ministre de la transition énergétique et des énergies renouvelables ;
+Vu le décret exécutif n° 20-323 du 6 Rabie Ethani 1442 correspondant au 22 novembre 2020 portant organisation de l'administration centrale du ministère de la transition énergétique et des énergies renouvelables ;
+Arrêtent :
