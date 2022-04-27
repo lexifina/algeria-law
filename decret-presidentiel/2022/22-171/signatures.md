@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 24 Ramadhan 1443 correspondant au 25 avril 2022.
+Abdelmadjid TEBBOUNE. ———————— ETAT ANNEXE MINISTERE DE L’INTERIEUR, DES COLLECTIVITES LOCALES ET DE L’AMENAGEMENT DU TERRITOIRE
