@@ -1,0 +1,4 @@
+# Texte
+Par arrêté du 20 Chaâbane 1443 correspondant au 23 mars 2022, l’arrêté du 4 Rabie Ethani 1432 correspondant au 9 mars 2011 portant agrément de la société d’assurance « CAARAMA Assurance » SPA, est complété comme suit :
+« Le présent agrément est octroyé à cette société pour pratiquer les opérations d’assurance traditionnelle ainsi que les opérations d’assurance Takaful familial sous forme d’une « fenêtre », ci-après : l- Accidents ; 2- Maladie ; l8- Assistance (assistance aux personnes en difficulté, notamment au cours de déplacement) ; 20- Vie-décès ; 2l- Nuptialité-natalité ; 22- Assurances liées à des fonds d'investissement ; 24- Capitalisation ; 25- Gestion de fonds collectifs ; 26- Prévoyance collective ; 27- Réassurance (Retakaful) ».
+MINISTERE DE L’ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE SCIENTIFIQUE
