@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 18 Dhou El Hidja 1443 correspondant au 17 juillet 2022.
+Abdelmadjid TEBBOUNE. ———————— ANNEXE LISTE DES COMMUNES RELEVANT DES WILAYAS DE BEJAIA ET DE TIZI OUZOU CONCERNEES PAR LES ELECTIONS
