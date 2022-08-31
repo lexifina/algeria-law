@@ -1,0 +1,7 @@
+# Arrêté interministériel du 7 Dhou El Hidja 1443 correspondant au 6 juillet 2022 fixant les effectifs par emploi, leur classification et la durée du contrat des agents exerçant des activités d'entretien, de maintenance ou de service au titre de l’Académie algérienne des sciences et des technologies
+
+Effectifs par emploi, leur · as enacted, Journal officiel n° 56 of 2022-08-31 · 1 articles · <https://www.joradp.dz/FTP/jo-francais/2022/F2022056.pdf>
+
+| Provision | File |
+| --- | --- |
+| Art. 1 | [art-001.md](art-001.md) |
