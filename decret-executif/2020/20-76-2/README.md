@@ -1,0 +1,4 @@
+# Décret exécutif n° 20-76 du 3 Chaâbane 1441 correspondant au 28 mars 2020 complétant la liste des établissements publics hospitaliers annexée au décret exécutif n° 07-140 du 2 Joumada El Oula 1428 correspondant au 19 mai 2007 portant création, organisation et fonctionnement des établissements publics hospitaliers et des établissements publics de santé de proximité. (Rectificatif)
+
+Liste des établissements publics · as enacted, Journal officiel n° 56 of 2022-08-31 · 0 articles · <https://www.joradp.dz/FTP/jo-francais/2022/F2022056.pdf>
+
