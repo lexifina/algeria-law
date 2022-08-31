@@ -1,0 +1,5 @@
+# Visas
+Le ministre de la santé,
+Vu la loi n° 18-11 du 18 Chaoual 1439 correspondant au 2 juillet 2018, modifiée et complétée, relative à la santé ;
+Vu le décret n° 69-88 du 17 juin 1969, modifié, rendant obligatoire certaines vaccinations, notamment ses articles 1er et 16 ;
+« AGES DE LA VACCINATION VACCINS 2 mois 4 mois Anti-diphtérique, anti-tétanique, anti-coquelucheux acellulaire Anti-haemophilus influenzæ b Anti-poliomyélitique (voie injectable) Anti-hépatite virale B Anti-pneumococcique Anti-diphtérique, anti-tétanique, anti-coquelucheux acellulaire Anti-haemophilus influenzæ b Anti-poliomyélitique (voie injectable) Anti-hépatite virale B Anti-pneumococcique...................... (le reste sans changement).................... »..................... (sans changement)..................................... (sans changement)................. 12 mois Anti-diphtérique, anti-tétanique, anti-coquelucheux acellulaire Anti-haemophilus influenzæ b Anti-poliomyélitique (voie injectable) Anti-hépatite virale B Anti-pneumococcique
