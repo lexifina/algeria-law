@@ -1,0 +1,4 @@
+# Texte
+Par arrêté du 2 Dhou El Kaâda 1443 correspondant au 2 juin 2022, la composition du comité technique compétent à l’égard des fonctionnaires de l’administration centrale du ministère de la poste et des télécommunications, est fixée conformément au tableau ci-après :
+Représentants de l'administration Représentants des fonctionnaires Membres titulaires Membres suppléants 3 3 Membres titulaires Membres suppléants 3 3 Le comité technique sera présidé par Mme. LADJ Baya, sous-directrice de la gestion des ressources humaines.
+Représentants de l’administration Représentants des fonctionnaires Membres titulaires Membres suppléants Ladj Baya Chott Ammar Boulkhiout Abdelmalek Membres titulaires Membres suppléants Alali Sid Ahmed Debbar Mohamed El Hadi Abbaci Assia Hettak Abdelaziz Lazri Aimad Zarif Sid Ali Berrehail El Kattel Nour El Houda Ould Ahmed Fatima Bouzidi Radia 14 Rabie El Aouel 10 octobre 2022
