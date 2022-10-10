@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 24 Moharram 1444 correspondant au 22 août 2022.
+EFFECTIFS SELON LA NATURE DU CONTRAT DE TRAVAIL CLASSIFICATION EMPLOIS 250 250
