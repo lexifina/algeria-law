@@ -1,0 +1,4 @@
+# Texte
+Par arrêté du 28 Dhou El Hidja 1443 correspondant au 27 juillet 2022, la composition de la commission de recours compétente à l'égard des fonctionnaires de l'administration centrale du ministère de la poste et des télécommunications, est fixée comme suit :
+REPRESENTANTS DES FONCTIONNAIRES REPRESENTANTS DE L’ADMINISTRATION Membres titulaires Membres suppléants Membres titulaires Membres suppléants Rimouche Mohamed Lamine Ladj Baya Lazri Aimad Benbouchaib Khadidja Chott Ammar Nabi Ali Zarif Sid Ali Zahouani Souad Chettabi Kenza Debbar Mohamed El Hadi Ouazine Saber Abbaci Assia Berrehail El Kattel Nour El Houda Ould Ahmed Fatima Alali Sid Ahmed Regaia Hayet Dehiri Karima Bouzidi Radia La commission de recours est présidée par M. Rimouche Mohamed Lamine, directeur de la réglementation et des affaires juridiques.
+MINISTERE DE LA SOLIDARITE NATIONALE, DE LA FAMILLE ET DE LA CONDITION DE LA FEMME
