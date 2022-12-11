@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 3 Rabie El Aouel 1444 correspondant au 29 septembre 2022, l’agrément de l’organisme privé de placement des travailleurs dénommé « Prospect plus placement », sis à la cité Aïn Allah, villa n° 266 B, commune de Dely Ibrahim, wilaya d’Alger, est renouvelé conformément aux dispositions de l’article 14 du décret exécutif n° 07-123 du 6 Rabie Ethani 1428 correspondant au 24 avril 2007, modifié et complété, déterminant les conditions et les modalités d’octroi et de retrait d’agrément aux organismes privés de placement des travailleurs et fixant le cahier des charges-type relatif à l’exercice du service public de placement des travailleurs.
+MINISTERE DE L’ENVIRONNEMENT ET DES ENERGIES RENOUVELABLES
