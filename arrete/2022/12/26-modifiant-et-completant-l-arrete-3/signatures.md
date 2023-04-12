@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 2 Joumada Ethania 1444 correspondant au 26 décembre 2022.
+Le ministre des finances Brahim Djamel KASSALI POSTES SUPERIEURS CENTRES UNIVERSITAIRES...... (sans changement)............ (sans changement)......
