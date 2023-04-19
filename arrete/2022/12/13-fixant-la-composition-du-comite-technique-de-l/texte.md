@@ -1,0 +1,4 @@
+# Texte
+Par arrêté du 19 Joumada El Oula 1444 correspondant au 13 décembre 2022, la composition du comité technique de l’administration centrale du ministère de l’agriculture et du développement rural est fixée conformément au tableau ci-après :
+REPRESENTANTS DE L’ADMINISTRATION REPRESENTANTS DES FONCTIONNAIRES Boulezazen Abd El Moumen Benlaiter Ameur Hemani Abdelhamid Mohamed Bourhane Eddine Djekboub Benakmoum Layachi Bendahmane Fairouz Toumi Leila Baouche Fatiha Hemai Youcef Chalal Kamel Aounallah Abderrahmane Abikchi Faouzi Haderbache Saïd Brahimi Abdelkayoum Belamri Zineb Belmessous Ali Le comité technique constitué auprès de l’administration centrale du ministère de l’agriculture et du développement rural est présidé par M. Boulezazen Abd El Moumen, directeur de l’administration et des moyens.
+Membres titulaires Membres suppléants Membres titulaires Membres suppléants
