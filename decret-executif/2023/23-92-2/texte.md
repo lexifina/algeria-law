@@ -1,0 +1,3 @@
+# Texte
+JO n° 23 du 15 Ramadhan 1444 correspondant au 6 avril 2023 Page 5 : 2ème colonne - point 22 Au lieu de : « 22. La restauration, le catering et l’hébergement du personnel dans les bases de vie, les sites d’exploitation et les sites industriels et de production ; »
+Lire : « 22. L’hébergement du personnel dans les bases de vie, les sites d’exploitation et les sites industriels et de production ; »... (le reste sans changement)...
