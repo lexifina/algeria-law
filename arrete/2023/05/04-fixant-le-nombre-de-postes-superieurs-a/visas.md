@@ -1,0 +1,6 @@
+# Visas
+Le Premier ministre, Le ministre des finances, et Le président du Conseil National des Droits de l'Homme,
+Vu la loi n° 16-13 du 3 Safar 1438 correspondant au 3 novembre 2016 fixant la composition et les modalités de désignation des membres du Conseil National des Droits de l'Homme ainsi que les règles relatives à son organisation et à son fonctionnement ;
+Vu le décret présidentiel n° 07-307 du 17 Ramadhan 1428 correspondant au 29 septembre 2007, modifié, fixant les modalités d'attribution de la bonification indiciaire aux titulaires de postes supérieurs dans les institutions et administrations publiques ;
+Vu le décret présidentiel n° 21-275 du 19 Dhou El Kaâda 1442 correspondant au 30 juin 2021 portant nomination du Premier ministre ;
+Administration générale Traduction-interprétariat Informatique Statistiques Documentation et archives FILIERES POSTES SUPERIEURS NOMBRE Chargé d'études et de projet de l'administration centrale Chargé de l'accueil et de l'orientation Chargé de programmes de traduction-interprétariat Responsable de bases de données Responsable de réseaux Responsable de systèmes informatiques Chargé de programmes statistiques Chargé de programmes documentaires 5 1 1 1 1 1 1 1
