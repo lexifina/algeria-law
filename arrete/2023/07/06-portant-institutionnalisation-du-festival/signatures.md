@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 18 Dhou El Hidja 1444 correspondant au 6 juillet 2023.
+Soraya MOULOUDJI.
+MINISTERE DE LA SOLIDARITE NATIONALE, DE LA FAMILLE ET DE LA CONDITION DE LA FEMME
