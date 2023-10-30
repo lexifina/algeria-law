@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 23 Dhou El Kaâda 1444 correspondant au 12 juin 2023, Mme. Imene Hadj Djilani, représentante du ministre chargé des collectivités locales et de l'aménagement du territoire, est désignée membre à la commission nationale des biens culturels, en remplacement de Mme. Lynda Hamraoui, pour la période restante du mandat, en application des dispositions de l'article 4 du décret exécutif n° 01-104 du 29 Moharram 1422 correspondant au 23 avril 2001, modifié et complété, portant composition, organisation et fonctionnement de la commission nationale et de la commission de wilaya des biens culturels.
+MINISTERE DE L’AGRICULTURE ET DU DEVELOPPEMENT RURAL
