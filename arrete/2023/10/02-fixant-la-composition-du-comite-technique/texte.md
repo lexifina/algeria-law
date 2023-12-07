@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 16 Rabie El Aouel 1445 correspondant au 2 octobre 2023, la composition du comité technique auprès du ministère des relations avec le Parlement, est fixée conformément au tableau ci-après :
+REPRESENTANTS DES FONCTIONNAIRES REPRESENTANTS DE L’ADMINISTRATION Membres titulaires Membres suppléants Membres titulaires Membres suppléants Amel Houfani (épse. Nadji) Fairouz Benzaid Salima Cherid Mohammed Slimani Nabila Abdesselam (épse. Berkat) Hana Bendiff Bachir Mekki Faiza Serir Abdallah Lazhar Tarache Abdelhamid Zekkour Rabéa Nouassa Sabiha Souttou (épse. Kessouri) Tarek Laifa Fayçal Ghenam Abdeslam Souadda Rabah Maamri
