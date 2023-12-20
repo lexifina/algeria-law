@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 17 Safar 1445 correspondant au 3 septembre 2023, Mme. Amel Loubari, représentante du ministre chargé du tourisme, est désignée membre de la commission nationale des biens culturels, en remplacement de Mme. Souhila Boutefenouchet, pour la période restante du mandat, en application des dispositions de l'article 4 du décret exécutif n° 01-104 du 29 Moharram 1422 correspondant au 23 avril 2001, modifié et complété, portant composition, organisation et fonctionnement de la commission nationale et de la commission de wilaya des biens culturels.
+MINISTERE DE L’INDUSTRIE ET DE LA PRODUCTION PHARMACEUTIQUE
