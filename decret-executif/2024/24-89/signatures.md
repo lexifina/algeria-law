@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 10 Chaâbane 1445 correspondant au 20 février 2024.
+Mohamed Ennadir LARBAOUI.
+MINISTERE DE L’INTERIEUR, DES COLLECTIVITES LOCALES ET DE L’AMENAGEMENT DU TERRITOIRE
