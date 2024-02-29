@@ -1,0 +1,10 @@
+# Visas
+Le Premier ministre,
+Sur le rapport du ministre des finances,
+Vu la Constitution, notamment ses articles 112-5° et 141 (alinéa 2) ;
+Vu la loi organique n° 18-15 du 22 Dhou El Hidja 1439 correspondant au 2 septembre 2018, modifiée et complétée, relative aux lois de finances ;
+Vu la loi n° 23-07 du 3 Dhou El Hidja 1444 correspondant au 21 juin 2023 relative aux règles de comptabilité publique et de gestion financière, notamment son article 60 ;
+Vu le décret présidentiel n° 23-404 du 27 Rabie Ethani 1445 correspondant au 11 novembre 2023 portant nomination du Premier ministre ;
+Vu le décret présidentiel n° 23-119 du 23 Chaâbane 1444 correspondant au 16 mars 2023, modifié, portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 92-19 du 9 janvier 1992, modifié et complété, fixant la procédure de paiement par accréditif des dépenses de l’Etat, des collectivités locales et des établissements publics à caractère administratif ;
+Décrète :
