@@ -1,0 +1,8 @@
+# Visas
+Le Président de la République,
+Sur le rapport conjoint du ministre des finances, du ministre de l’intérieur, des collectivités locales et de l'aménagement du territoire, du ministre de la jeunesse et des sports, du ministre de l’habitat, de l’urbanisme et de la ville, du ministre de l’hydraulique, du ministre de la santé et de la ministre de l’environnement et des énergies renouvelables,
+Vu la Constitution, notamment ses articles 91-7° et 141 (alinéa 1er) ;
+Vu la loi organique n° 18-15 du 22 Dhou El Hidja 1439 correspondant au 2 septembre 2018, modifiée et complétée, relative aux lois de finances ;
+Vu la loi n° 23-22 du 11 Joumada Ethania 1445 correspondant au 24 décembre 2023 portant loi de finances pour 2024 ;
+Vu le décret exécutif n° 24-10 du 24 Joumada Ethania 1445 correspondant au 6 janvier 2024 portant répartition des autorisations d'engagement et des crédits de paiement ouverts, au titre du budget de l'Etat, par la loi de finances pour 2024, mis à la disposition du ministre des finances ;
+Décrète :
