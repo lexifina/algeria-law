@@ -1,0 +1,4 @@
+# Visas
+Par arrêté du 12 Chaâbane 1445 correspondant au 22 février 2024, la composition de la commission de recours compétente à l’égard des personnels du ministère de la justice, est fixée selon le tableau ci-après :
+Représentants de l’administration Membres titulaires Représentants des personnels Membres suppléants Membres titulaires Membres suppléants Toubache Omar Samsar Djemai Larbi Bouamrane Sarah Chirane Abdenacer Hebri Saïd Mahfoud Hicham Benammar Samia Ben Medioni Mohamed Ben Kerri Zakaria Zeraoulia Mourad Draoui Si Houcine Bekkouche Hicham Youcef Brahim Hachmaoui Ghazi Smaoun Fouad Remidi Salem Bakria Naim Benhammou Djamal Choayb Bendjamaa Sebti Hamidi Nasrine Boukheche Mohammed Boumedine Houari Toumi Abdelkader Ben Hamed Yousef Hamadouche Hamza Nouri Abdenour Ben Kihal Mostefa Oudahmane Samir Vu le décret exécutif n° 24-77 du 27 Rajab 1445 correspondant au 8 février 2024 fixant la compétence territoriale des Cours et des tribunaux en relevant ;
+Arrête :
