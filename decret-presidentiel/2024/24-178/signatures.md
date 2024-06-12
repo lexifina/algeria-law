@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 28 Dhou El Kaâda 1445 correspondant au 5 juin 2024.
+Abdelmadjid TEBBOUNE.
+MINISTERE DE L'INTERIEUR, DES COLLECTIVITES LOCALES ET DE L'AMENAGEMENT DU TERRITOIRE
