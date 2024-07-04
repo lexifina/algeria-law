@@ -1,0 +1,15 @@
+# Visas
+Le ministre de la poste et des télécommunications,
+Vu le décret présidentiel n° 23-119 du 23 Chaâbane 1444 correspondant au 16 mars 2023, modifié, portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 13-406 du 28 Moharram 1435 correspondant au 2 décembre 2013, modifié, portant approbation de licence d'établissement et d'exploitation d'un réseau public de télécommunications de troisième génération (3G) et de fourniture de services de télécommunications au public, attribuée à la société « Wataniya Télécom Algérie » ;
+Vu le décret exécutif n° 16-236 du 2 Dhou El Hidja 1437 correspondant au 4 septembre 2016, modifié, portant approbation de licence d'établissement et d'exploitation d'un réseau public de télécommunications mobiles de quatrième génération (4G) et de fourniture de services de télécommunications au public, attribuée à la société « Wataniya Télécom Algérie S.P.A » ;
+Vu le décret exécutif n° 18-246 du 29 Moharram 1440 correspondant au 9 octobre 2018 déterminant le contenu et la qualité du service universel de la poste et du service universel des communications électroniques, les tarifs qui leur sont appliqués et leur mode de financement ;
+Vu le décret exécutif n° 18-247 du 29 Moharram 1440 correspondant au 9 octobre 2018 fixant les modalités de gestion du fonds d'appui du service universel de la poste et du service universel des communications électroniques ;
+Vu le décret exécutif n° 20-178 du 14 Dhou El Kaâda 1441 correspondant au 6 juillet 2020 fixant les attributions du ministre de la poste et des télécommunications ;
+Vu le décret exécutif n° 24-136 du 30 Ramadhan 1445 correspondant au 9 avril 2024 portant approbation du renouvellement de la licence d'établissement et d'exploitation d'un réseau de communications électroniques ouvert au public, cellulaires de norme GSM et de fourniture de services de communications électroniques au public, attribuée à la société « Wataniya Télécom Algérie Spa » ;
+Vu l'arrêté du 8 Rajab 1443 correspondant au 9 février 2022 portant désignation des membres de la commission multisectorielle chargée de la gestion du fonds d'appui du service universel de la poste et du service universel des communications électroniques ;
+Vu l'arrêté du 19 Chaoual 1444 correspondant au 9 mai 2023 portant approbation du cahier des charges relatif à la fourniture du service universel des communications électroniques pour la couverture, par un réseau public de télécommunications mobiles, des localités à faible densité de population ;
+Vu l'arrêté du 26 Dhou El Kaâda 1444 correspondant au 15 juin 2023 fixant le calendrier d'exécution de la procédure d'adjudication par appel à la concurrence relatif à la fourniture du service universel des communications électroniques pour la couverture, par un réseau public de télécommunications mobiles, des localités à faible densité de population ;
+Vu les résultats définitifs de la procédure d'adjudication par appel à la concurrence ;
+L'Autorité de régulation de la poste et des communications électroniques consultée ;
+Arrête :
