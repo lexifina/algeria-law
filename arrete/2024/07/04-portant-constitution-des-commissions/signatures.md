@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 28 Dhou El Hidja 1445 correspondant au 4 juillet 2024.
+Laziz FAID.
+ARRETES, DECISIONS ET AVIS REPRESENTANTS DE L’ADMINISTRATION REPRESENTANTS DU PERSONNEL
