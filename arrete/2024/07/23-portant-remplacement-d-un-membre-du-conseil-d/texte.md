@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 17 Moharram 1446 correspondant au 23 juillet 2024, M. Djalal Menad, représentant du ministre chargé du commerce, est désigné membre au conseil d'administration du centre national de l'industrie cinématographique, en remplacement de M. Sami Koli, pour la période restante du mandat, en application des dispositions des articles 12 et 13 du décret présidentiel n° 21-412 du 17 Rabie El Aouel 1443 correspondant au 24 octobre 2021, modifié, portant création du centre national de l'industrie cinématographique.
