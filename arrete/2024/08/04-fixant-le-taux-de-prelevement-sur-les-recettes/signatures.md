@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 29 Moharram 1446 correspondant au 4 août 2024.
+Brahim MERAD.
+MINISTERE DE LA SOLIDARITE NATIONALE, DE LA FAMILLE ET DE LA CONDITION DE LA FEMME
