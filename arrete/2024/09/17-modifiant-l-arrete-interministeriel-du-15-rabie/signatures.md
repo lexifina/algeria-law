@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 7 Rabie El Aouel 1446 correspondant au 11 septembre 2024.
+MINISTERE DE L’INTERIEUR, DES COLLECTIVITES LOCALES ET DE L’AMENAGEMENT DU TERRITOIRE
