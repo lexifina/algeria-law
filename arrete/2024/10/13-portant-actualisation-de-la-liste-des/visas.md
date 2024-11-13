@@ -1,0 +1,7 @@
+# Visas
+Le ministre de la défense nationale, Le ministre de l'intérieur, des collectivités locales et de l'aménagement du territoire, Le ministre de la poste et des télécommunications, et Le ministre des transports,
+Vu le décret présidentiel n° 20-95 du 14 Chaâbane 1441 correspondant au 8 avril 2020, modifié et complété, fixant les missions et attributions du secrétaire général du ministère de la défense nationale ;
+« Art. 13 bis 2. — Le prix du logement promotionnel public, vendu dans le cadre des dispositions de l'article 13 bis ci-dessus, est calculé sur la base du coût administré et l'intégralité du montant des charges financières, conformément à la note de payement établie par les services du promoteur immobilier concerné, après accord du conseil d'administration. ».
+« Art. 13 bis 3. — Le logement promotionnel public mis en vente libre est soumis, conformément aux dispostitions du présent chapitre, aux dispositions de la loi n° 11-04 du 14 Rabie El Aouel 1432 correspondant au 17 février 2011, susvisée, notamment son article 26. ».
+« Art. 13 bis 4. — Le logement promotionnel public commercialisé en vente libre, est soumis aux règles de cessibilité édictées par la législation en vigueur. ».
+« Art. 13 bis 5. — Les dispositions du présent chapitre s'appliquent, exclusivement, au programme de logement promotionnel public réalisé avant la publication du présent décret au Journal officiel. ».
