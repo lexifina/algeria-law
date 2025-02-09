@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 20 Rajab 1446 correspondant au 20 janvier 2025.
+Laziz FAID.
+MINISTERE DE LA SOLIDARITE NATIONALE, DE LA FAMILLE ET DE LA CONDITION DE LA FEMME
