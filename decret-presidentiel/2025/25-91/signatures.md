@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 4 Ramadhan 1446 correspondant au 4 mars 2025.
+Abdelmadjid TEBBOUNE. ———————— « ANNEXE Liste des circonscriptions administratives dirigées par des walis délégués et les daïras et communes qui y sont rattachées..................... (sans changement)....................
