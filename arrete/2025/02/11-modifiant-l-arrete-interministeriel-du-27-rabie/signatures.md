@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 12 Chaâbane 1446 correspondant au 11 février 2025.
+EFFECTIFS SELON LA NATURE DU CONTRAT DE TRAVAIL CLASSIFICATION EMPLOIS 1 2 5
