@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 17 Ramadhan 1446 correspondant au 17 mars 2025.
+Lotfi BOUDJEMAA.
+MINISTERE DU COMMERCE INTERIEUR ET DE LA REGULATION DU MARCHE NATIONAL
