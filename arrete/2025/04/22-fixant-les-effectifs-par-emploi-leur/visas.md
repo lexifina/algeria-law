@@ -1,0 +1,17 @@
+# Visas
+Le Premier ministre, Le ministre des finances, et Le ministre des affaires religieuses et des wakfs,
+Vu le décret présidentiel n° 07-308 du 17 Ramadhan 1428 correspondant au 29 septembre 2007, modifié et complété, fixant les modalités de recrutement des agents contractuels, leurs droits et obligations, les éléments constitutifs de leur rémunération, les règles relatives à leur gestion ainsi que le régime disciplinaire qui leur est applicable, notamment son article 8 ;
+Vu le décret présidentiel n° 23-404 du 27 Rabie Ethani 1445 correspondant au 11 novembre 2023 portant nomination du premier ministre ;
+Vu le décret présidentiel n° 24-374 du 16 Joumada El Oula 1446 correspondant au 18 novembre 2024, modifié, portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 95-54 du 15 Ramadhan 1415 correspondant au 15 février 1995 fixant les attributions du ministre des finances ;
+Vu le décret exécutif n° 10-208 du 30 Ramadhan 1431 correspondant au 9 septembre 2010 portant organisation et fonctionnement de l'école nationale de formation et de perfectionnement des cadres de l'administration des affaires religieuses et des wakfs ;
+Vu le décret exécutif n° 10-234 du 26 Chaoual 1431 correspondant au 5 octobre 2010 portant statut-type des instituts nationaux de formation spécialisée des corps spécifiques de l'administration des affaires religieuses et des wakfs ;
+Vu le décret exécutif n° 14-193 du 5 Ramadhan 1435 correspondant au 3 juillet 2014 fixant les attributions du directeur général de la fonction publique et de la réforme administrative ;
+Vu le décret exécutif n° 21-360 du 14 Safar 1443 correspondant au 21 septembre 2021 portant attributions du ministre des affaires religieuses et des wakfs ;
+Vu le décret exécutif n° 21-361 du 14 Safar 1443 correspondant au 21 septembre 2021 fixant l'organisation de l'administration centrale du ministère des affaires religieuses et des wakfs ;
+Vu le décret exécutif n° 22-175 du 27 Ramadhan 1443 correspondant au 28 avril 2022, modifié, modifiant le statut du centre culturel islamique ;
+Vu le décret exécutif n° 23-214 du 18 Dhou El Kaâda 1444 correspondant au 7 juin 2023 fixant l'organisation et le fonctionnement de la direction des affaires religieuses et des wakfs dans la wilaya ;
+Vu l'arrêté interministériel du 22 Chaoual 1430 correspondant au 11 octobre 2009, modifié, fixant les effectifs par emploi, leur classification et la durée du contrat des agents exerçant des activités d'entretien, de maintenance ou de service au titre de l'administration centrale du ministère des affaires religieuses et des wakfs ;
+Vu l'arrêté interministériel du 7 Rabie Ethani 1431 correspondant au 23 mars 2010, modifié, fixant les effectifs par emploi, leur classification et la durée du contrat des agents exerçant des activités d'entretien, de maintenance ou de service au titre du centre culturel islamique ;
+Vu l'arrêté interministériel du 14 Joumada El Oula 1432 correspondant au 18 avril 2011, modifié, fixant les effectifs par emploi, leur classification et la durée du contrat des agents exerçant des activités d'entretien, de maintenance ou de service au niveau des directions de wilayas des affaires religieuses et des wakfs, de l'école nationale de formation et de perfectionnement des cadres de l'administration des affaires religieuses et des wakfs, des instituts nationaux de formation spécialisée des corps spécifiques de l'administration des affaires religieuses et des wakfs ;
+Arrêtent :
