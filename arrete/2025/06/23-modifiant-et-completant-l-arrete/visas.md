@@ -1,0 +1,7 @@
+# Visas
+Le ministre du commerce intérieur et de la régulation du marché national, Le ministre délégué auprès du ministre de la défense nationale, chef d'Etat-major de l'Armée Nationale Populaire, Le ministre d'Etat, ministre de l'énergie, des mines et des énergies renouvelables, Le ministre de l'intérieur, des collectivités locales et de l'aménagement du territoire, Le ministre de l'industrie, Le ministre de la santé,
+Vu le décret présidentiel n° 02-195 du 19 Rabie El Aouel 1423 correspondant au 1er juin 2002, modifié et complété, portant statuts de la Société algérienne de l'électricité et du gaz dénommée « SONELGAZ.SPA » ;
+Vu le décret présidentiel n° 24-374 du 16 Joumada El Oula 1446 correspondant au 18 novembre 2024, modifié, portant nomination des membres du Gouvernement ;
+Vu le décret présidentiel n° 24-389 du 10 Joumada Ethania 1446 correspondant au 12 décembre 2024 fixant les attributions du ministre délégué auprès du ministre de la défense nationale, chef d'Etat-major de l'Armée Nationale Populaire ;
+Vu le décret exécutif n° 11-379 du 25 Dhou El Hidja 1432 correspondant au 21 novembre 2011 fixant les attributions du ministre de la santé, de la population et de la réforme hospitalière ;
+Vu le décret exécutif n° 18-331 du 14 Rabie Ethani 1440 correspondant au 22 décembre 2018 fixant les attributions du ministre de l'intérieur, des collectivités locales et de l'aménagement du territoire ;
