@@ -1,0 +1,7 @@
+# Arrêté interministériel du 14 Moharram 1447 correspondant au 10 juillet 2025 modifiant l'arrêté interministériel du 17 Dhou El Kaâda 1434 correspondant au 23 septembre 2013 fixant les effectifs par emploi, leur classification et la durée du contrat des agents exerçant des activités d'entretien, de maintenance ou de service au titre des instituts de formation et d'enseignement professionnels
+
+Arrêté interministériel du 17 Dhou El · as enacted, Journal officiel n° 58 of 2025-08-31 · 1 articles · <https://www.joradp.dz/FTP/jo-francais/2025/F2025058.pdf>
+
+| Provision | File |
+| --- | --- |
+| Art. 3 | [art-003.md](art-003.md) |
