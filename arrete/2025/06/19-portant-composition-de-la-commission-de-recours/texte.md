@@ -1,0 +1,5 @@
+# Texte
+Par arrêté du 23 Dhou El Hidja 1446 correspondant au 19 juin 2025, la composition de la commission de recours auprès de l'administration centrale du ministère de la communication est composée, conformément au tableau ci-après :
+La commission de recours auprès de l'administration centrale du ministère de la communication est présidée par M. Abdelkader Alane, directeur du développement au ministère de la communication.
+Les dispositions de l'arrêté du 22 Joumada Ethania 1443 correspondant au 25 janvier 2022, modifié, portant composition de la commission de recours auprès de l'administration centrale du ministère de la communication, sont abrogées.
+Représentants des fonctionnaires Représentants de l'administration Membres titulaires Membres suppléants Membres titulaires Membres suppléants Abdelkader Alane Omar Mokraoui Yacine Bahamid Ahmed Dali Amar Slimane Gada Zahira Dabel Amina Bouteldji Kamel Haine Larbi Mounine Anissa Bedda Zekri Mohamed Khobizi Djamel Menghour Farida Mansour Wided Belkhelfa Abdelhakim Souane Hassiba Gherbi Ouardia Amal Hedjem Zohra Taleb MINISTERE DU TRAVAIL, DE L'EMPLOI ET DE LA SECURITE SOCIALE
