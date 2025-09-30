@@ -1,0 +1,3 @@
+# Visas
+Par arrêté du 28 Rabie El Aouel 1447 correspondant au 21 septembre 2025, M. Sofiane Boudiaf, président de la Cour d'appel militaire de Béchar / 3ème région militaire, est chargé d'assurer, à titre temporaire, la suppléance de la présidence de la Cour d'appel militaire de Blida / 1ère région militaire, à compter du 16 septembre 2025, conformément aux dispositions de l'article 5 bis 1 de l'ordonnance n° 71-28 du 22 avril 1971, modifiée et complétée, portant code de justice militaire.
+Pour le ministre de la défense nationale, le ministre délégué auprès du ministre de la défense nationale, Chef d’Etat-major de l’Armée Nationale Populaire Le Général d’Armée Said CHANEGRIHA — le chef du service INMARSAT, membre suppléant.
