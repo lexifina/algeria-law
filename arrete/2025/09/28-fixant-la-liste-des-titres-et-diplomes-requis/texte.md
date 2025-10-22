@@ -1,0 +1,170 @@
+# Texte
+Le Premier ministre, et Le ministre de l’éducation nationale,
+Vu le décret présidentiel n° 25-240 du 21 Rabie El Aouel 1447 correspondant au 14 septembre 2025 portant nomination du Premier ministre ;
+Vu le décret présidentiel n° 25-241 du 21 Rabie El Aouel 1447 correspondant au 14 septembre 2025 portant nomination des membres du Gouvernement ;
+Vu le décret exécutif n° 94-265 du 29 Rabie El Aouel 1415 correspondant au 6 septembre 1994 fixant les attributions du ministre de l’éducation nationale ;
+Vu le décret exécutif n° 12-194 du 3 Joumada Ethania 1433 correspondant au 25 avril 2012 fixant les modalités d'organisation et de déroulement des concours, examens et tests professionnels au sein des institutions et administrations publiques ;
+Vu le décret exécutif n° 14-193 du 5 Ramadhan 1435 correspondant au 3 juillet 2014 fixant les attributions du directeur général de la fonction publique et de la réforme administrative ;
+DOMAINES ET/OU FILIERES ET/OU BRANCHES SPECIALITES MATIERES TITRES ET DIPLOMES ANNEXE A- Liste des titres et diplômes requis pour le recrutement et la promotion dans les grades des corps des personnels enseignants CORPS ET GRADES - Langue et littérature arabes - Philosophie - Sciences islamiques - Sciences de l’éducation - Sociologie - Psychologie - Mathématiques - Mathématiques-informatique - Physique - Chimie - Sciences naturelles ;
+- Sciences de la nature et de la vie.
+- Biologie - Sciences commerciales - Sciences économiques - Sciences financières - Sciences de gestion - Histoire - Géographie - Informatique - Droit - Sciences juridiques et administratives - Sciences de l'information et de la communication - Sciences politiques et relations internationales - Sciences politiques - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Sciences juridiques et administratives - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités Langue arabe - Licence ;
+- Master ;
+- Doctorat.
+- Licence ou diplôme des études supérieures ;
+- Master ;
+- Doctorat.
+- Licence ;
+- Master ou ingénieur d’Etat ;
+- Doctorat.
+- Licence ou diplôme des études supérieures ;
+- Master ou ingénieur d’Etat ;
+- Doctorat.
+- Licence ;
+- Master ou ingénieur d’Etat ;
+- Doctorat.
+- Professeur de l’enseignement primaire ;
+- Professeur de l’enseignement primaire classe 1 ;
+- Professeur de l’enseignement primaire classe 2 ;
+- Professeur émérite de l’enseignement primaire.
+DOMAINES ET/OU FILIERES ET/OU BRANCHES SPECIALITES MATIERES TITRES ET DIPLOMES ANNEXE (suite) CORPS ET GRADES - Langue et culture amazighe - Langue française - Traduction (de et vers la langue française) - Langue anglaise - Traduction (de et vers la langue anglaise) - Education physique ;
+- Sciences et techniques des activités physiques et sportives ;
+- Education physique et sportive ;
+- Sciences et technologie des activités physiques et sportives.
+- Langue et littérature arabe - Sciences islamiques - Langue et littérature amazighe - Histoire ;
+- Géographie.
+- Langue française - Traduction (de et vers la langue française) - Langue anglaise - Traduction (de et vers la langue anglaise) - Mathématiques - Mathématiques-informatique - Génie civil - Génie mécanique - Génie électrique - Electronique - Electrotechnique - Toutes les spécialités - Toutes les spécialités - Traduction (de et vers la langue française) - Toutes les spécialités - Traduction (de et vers la langue anglaise) - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Traduction (de et vers la langue française) - Toutes les spécialités - Traduction (de et vers la langue anglaise) - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités Langue amazighe Langue française Langue anglaise Education physique et sportive Langue arabe Education islamique Langue amazighe Histoire et géographie Langue française Langue anglaise Mathématiques - Licence ;
+- Master ;
+- Doctorat.
+- Licence ;
+- Master ou ingénieur d’Etat ;
+- Doctorat.
+- Licence ou diplôme des études supérieures ; -Master ; -Doctorat.
+- Licence ;
+- Master ou ingénieur d’Etat ;
+- Doctorat.
+Professeur de l’enseignement primaire ;
+- Professeur de l’enseignement primaire classe 1 ;
+- Professeur de l’enseignement primaire classe 2 ;
+- Professeur émérite de l’enseignement primaire.
+(suite) - Professeur de l’enseignement moyen classe 1 ;
+- Professeur de l’enseignement moyen classe 2 ;
+- Professeur émérite de l’enseignement moyen.
+DOMAINES ET/OU FILIERES ET/OU BRANCHES SPECIALITES MATIERES TITRES ET DIPLOMES ANNEXE (suite) CORPS ET GRADES - Physique - Chimie - Electronique - Electrotechnique - Mécanique - Electricité - Sciences de la matière - Génie des procédés - Sciences naturelles ;
+- Sciences de la nature et de la vie ;
+- Biologie.
+- Informatique - Musique - Arts graphiques ;
+- Arts visuels.
+- Education physique ;
+- Sciences et techniques des activités physiques et sportives ;
+- Education physique et sportive ;
+- Sciences et technologie des activités physiques et sportives.
+- Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Arts graphiques ;
+- Arts plastiques, - Critique arts graphiques ;
+- Critique plastiques ;
+- Design graphique ;
+- Design environnemental.
+- Toutes les spécialités Sciences physiques et technologie Sciences naturelles Informatique Musique Dessin Education physique et sportive - Licence ou diplôme des études supérieures ;
+- Master ;
+- Doctorat.
+- Licence ;
+- Master ou ingénieur d’Etat ;
+- Doctorat.
+- Licence ou diplôme des études supérieures ;
+- Master ou ingénieur d’Etat ;
+- Doctorat.
+- Licence ;
+- Master ou ingénieur d’Etat ;
+- Doctorat.
+- Licence ou diplôme des études supérieures musicales délivré par l’institut national supérieur de musique ;
+- Master ;
+- Doctorat.
+- Licence ou diplôme des études supérieures artistiques ;
+- Master ;
+- Doctorat.
+- Licence ;
+- Master ;
+- Doctorat.
+- Professeur de l’enseignement moyen classe 1 ; -Professeur de l’enseignement moyen classe 2 ; -Professeur émérite de l’enseignement moyen.
+(suite) DOMAINES ET/OU FILIERES ET/OU BRANCHES SPECIALITES MATIERES TITRES ET DIPLOMES ANNEXE (suite) CORPS ET GRADES - Mathématiques - Mathématiques-informatique - Recherche opérationnelles - Probabilités et statistiques - Physique - Chimie - Génie des procédés - Sciences naturelles ;
+- Sciences de la nature et de la vie ;
+- Biologie ;
+- Sciences agricoles ;
+- Nutrition.
+- Informatique - Sciences économiques - Sciences commerciales - Sciences financières - Sciences de gestion - Management industrielle - Langue et littérature arabes - Sciences islamiques - Langue et culture amazighes - Histoire - Géographie - Philosophie - Langue française - Traduction (de et vers la langue française) - Langue anglaise - Traduction (de et vers la langue anglaise) - Langue allemande - Traduction (de et vers la langue allemande) - Toutes les spécialités - Toutes les spécialités - Recherche opérationnelles - Probabilités et statistiques -Toutes les spécialités -Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Management industrielle - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Traduction (de et vers la langue française) - Toutes les spécialités - Traduction (de et vers la langue anglaise) - Toutes les spécialités - Traduction (de et vers la langue allemande) Mathématiques Sciences physiques Sciences de la nature et de la vie Informatique Sciences économiques Littérature arabe Sciences islamiques Langue amazighe Histoire et géographie Philosophie Langue française Langue anglaise Langue allemande - Master ou ingénieur d’Etat ;
+- Magister ;
+- Doctorat.
+- Professeur de l’enseignement secondaire classe 1 ;
+- Professeur de l’enseignement secondaire classe 2 ;
+- Professeur émérite de l’enseignement secondaire.
+DOMAINES ET/OU FILIERES ET/OU BRANCHES SPECIALITES MATIERES TITRES ET DIPLOMES ANNEXE (suite) CORPS ET GRADES - Langue espagnole - Traduction (de et vers la langue espagnole) - Langue italienne - Traduction (de et vers la langue italienne) - Langue russe - Traduction (de et vers la langue russe) - Langue chinoise - Traduction (de et vers la langue chinoise) - Langue turque - Traduction (de et vers la langue turque) - Musique - Arts graphiques ;
+- Arts visuels.
+- Education physique ;
+- Sciences et techniques des activités physiques et sportives ;
+- Education physique et sportive ;
+- Sciences et technologie des activités physiques et sportives.
+- Toutes les spécialités - Traduction (de et vers la langue espagnole) - Toutes les spécialités - Traduction (de et vers la langue italienne) - Toutes les spécialités - Traduction (de et vers la langue russe) - Toutes les spécialités - Traduction (de et vers la langue chinoise) - Toutes les spécialités - Traduction (de et vers la langue turque) - Toutes les spécialités - Arts graphiques ;
+- Arts plastiques ;
+- Critique arts graphiques ;
+- Critique plastiques ;
+- Design graphique ;
+- Design environnemental.
+- Toutes les spécialités Langue espagnole Langue italienne Langue russe Langue chinoise Langue turque Musique Dessin Education physique et sportive - Master ou ingénieur d’Etat ;
+- Magister ;
+- Doctorat.
+- Master ;
+- Magister ;
+- Doctorat.
+- Master ;
+- Magister ;
+- Doctorat.
+- Professeur de l’enseignement secondaire classe 1 ;
+- Professeur de l’enseignement secondaire classe 2 ;
+- Professeur émérite de l’enseignement secondaire.
+(suite) DOMAINES ET/OU FILIERES ET/OU BRANCHES SPECIALITES MATIERES TITRES ET DIPLOMES ANNEXE (suite) CORPS ET GRADES - Chimie - Génie des procédés - Génie électrique ;
+- Electricité ;
+- Electronique ;
+- Electrotechnique.
+- Génie civil - Génie mécanique ;
+- Mécanique.
+- Arts du spectacle - Arts du spectacle - Arts visuels - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Toutes les spécialités - Etudes théâtrales ;
+- Arts dramatiques ;
+- Critique du spectacle théâtral ;
+- Dramaturgie du spectacle théâtral ;
+- Interprétation et arts du spectacle ;
+- Théâtre maghrébin ;
+- Critique théâtrale ;
+- Mise en scène.
+- Arts du spectacle ;
+- Critique cinématographique et audiovisuelle ;
+- Cinéma documentaire ;
+- Critique cinématographique ;
+- études cinématographiques.
+- Direction de la photographie Génie des procédés Génie électrique Génie civil Génie mécanique Théâtre Cinéma audiovisuel - Master ou ingénieur d’Etat ;
+- Magister ;
+- Doctorat.
+- Master ;
+- Magister ;
+- Doctorat.
+- Professeur de l’enseignement secondaire classe 1 ;
+- Professeur de l’enseignement secondaire classe 2 ;
+- Professeur émérite de l’enseignement secondaire (suite) DOMAINES ET/OU FILIERES ET/OU BRANCHES SPECIALITES TITRES ET DIPLOMES B- Liste des titres et diplômes requis pour le recrutement et la promotion dans les grades des corps des personnels de l’éducation et personnels de l’orientation et de la guidance scolaire et professionnelle et personnels de laboratoire et personnels de l’alimentation scolaire et personnels d’intendance CORPS ET GRADES - Sciences de l’éducation ;
+- Psychologie ;
+- Sociologie.
+- Biologie ;
+- Biochimie ;
+- Chimie ;
+- Electronique ;
+- Electrotechnique ;
+- Electricité ;
+- Mécanique ;
+- Electromécanique.
+- Contrôle de qualité - Sciences alimentaires - Comptabilité ;
+- Sciences économiques ;
+- Sciences commerciales ;
+- Sciences financières ;
+- Sciences de gestion ;
+- Sciences juridiques et administratives ;
+- Droit.
+- Toutes les spécialités - Toutes les spécialités - Industrie agroalimentaire - Toutes les spécialités - Toutes les spécialités - Baccalauréat plus deux (2) ans d’enseignement supérieur - Licence - Master - Baccalauréat plus deux (2) ans d’enseignement supérieur - Licence - Master - Licence ;
+- Master.
+- Magister - Doctorat - Technicien - Technicien supérieur - Licence - Licence - Quatre (4) semestres complets d’enseignement supérieur - Licence Superviseur de l’éducation Superviseur en chef de l’éducation Superviseur général de l’éducation Educateur spécialisé en soutien éducatif Educateur spécialisé en chef en soutien éducatif Educateur général spécialisé en soutien éducatif Conseiller analyste de l’orientation et de la guidance scolaire et professionnelle Conseiller principal de l’orientation et de la guidance scolaire et professionnelle Conseiller en chef de l’orientation et de la guidance scolaire et professionnelle Attaché de laboratoire Attaché principal de laboratoire Attaché superviseur de laboratoire Conseiller en alimentation scolaire Sous-intendant Intendant MINISTERE DE L'INDUSTRIE
