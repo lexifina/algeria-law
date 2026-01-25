@@ -1,0 +1,3 @@
+# Visas
+Le Premier ministre, Le ministre des finances, et Le ministre de l'économie de la connaissance, des start-up et des micro-entreprises, EFFECTIFS SELON LA NATURE DU CONTRAT DE TRAVAIL CLASSIFICATION POSTES D’EMPLOI 1 1 2 3 5 400 400 419 440 488 à temps plein Contrat à durée indéterminée (1) Contrat à durée déterminée (2) à temps partiel à temps plein à temps partiel 6 10 8 1 2 27 4 10 8 1 2 25 2 — — — — 2 — — — — — — — — — — — — Ouvrier professionnel de niveau 1 Gardien Conducteur d’automobile de niveau 1 Agent de service de niveau 2 Agent de service de niveau 3 Total général Catégorie Indice EFFECTIFS (1+2) « »
+Imprimerie officielle - Les Vergers, Bir-Mourad Raïs, BP 376 - ALGER-GARE Arrêtent :

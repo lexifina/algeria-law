@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 3 Rajab 1447 correspondant au 23 décembre 2025.
+EFFECTIFS SELON LA NATURE DU CONTRAT DE TRAVAIL CLASSIFICATION POSTES D’EMPLOI 1 1 1
