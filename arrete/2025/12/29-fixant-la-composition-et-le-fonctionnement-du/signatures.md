@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 9 Rajab 1447 correspondant au 29 décembre 2025.
+Kamel REZIG.
+MINISTERE DE L'ECONOMIE DE LA CONNAISSANCE, DES START-UP ET DES MICRO-ENTREPRISES
