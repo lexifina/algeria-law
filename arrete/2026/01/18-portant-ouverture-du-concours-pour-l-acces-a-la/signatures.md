@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 29 Rajab 1447 correspondant au 18 janvier 2026.
+Lotfi BOUDJEMAA.
+MINISTERE DE L'INTERIEUR, DES COLLECTIVITES LOCALES ET DES TRANSPORTS
