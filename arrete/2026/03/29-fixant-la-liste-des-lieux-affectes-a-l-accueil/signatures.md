@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 10 Chaoual 1447 correspondant au 29 mars 2026.
+Said SAYOUD.
+MINISTERE DE LA SOLIDARITE NATIONALE, DE LA FAMILLE ET DE LA CONDITION DE LA FEMME
