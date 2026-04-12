@@ -1,0 +1,2 @@
+# Texte
+Par arrêté du 27 Ramadhan 1447 correspondant au 17 mars 2026, M. Abderrahmane Laaz, président de la Cour d'appel militaire d'Oran/2ème région militaire, est chargé d'assurer, à titre temporaire, la suppléance de la présidence de la Cour d'appel militaire de Béchar/3ème région militaire, à compter du 29 mars 2026, conformément aux dispositions de l'article 5 bis 1 de l'ordonnance n° 71-28 du 22 avril 1971, modifiée et complétée, portant code de justice militaire. ————H————
