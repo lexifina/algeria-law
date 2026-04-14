@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 6 Ramadhan 1447 correspondant au 24 février 2026.
+Malika BENDOUDA.
+MINISTERE DE L’ECONOMIE DE LA CONNAISSANCE, DES START-UP ET DES MICRO-ENTREPRISES
