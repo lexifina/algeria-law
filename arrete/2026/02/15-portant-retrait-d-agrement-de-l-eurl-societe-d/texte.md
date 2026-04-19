@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 27 Chaâbane 1447 correspondant au 15 février 2026, est retiré à l'EURL « Société d'intermédiation et de conseils en assurance (SICA) » en qualité de société de courtage d'assurance, l’agrément accordé par arrêté du 3 Joumada Ethania 1442 correspondant au 17 janvier 2021 conformément aux dispositions de l'ordonnance n° 95-07 du 23 Chaâbane 1415 correspondant au 25 janvier 1995, modifiée et complétée, relative aux assurances et du décret exécutif n° 95-340 du 6 Joumada Ethania 1416 correspondant au 30 octobre 1995, modifié et complété, fixant les conditions d’octroi et de retrait d’agrément, de capacités professionnelles, de rétributions et de contrôle des intermédiaires d’assurance.
+ARRETES, DECISIONS ET AVIS
