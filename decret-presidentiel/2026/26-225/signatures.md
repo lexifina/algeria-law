@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 22 Dhou El Hidja 1447 correspondant au 8 juin 2026.
+Abdelmadjid TEBBOUNE. ———————— ACCORD ENTRE LE GOUVERNEMENT DE LA REPUBLIQUE ALGERIENNE DEMOCRATIQUE ET POPULAIRE ET
