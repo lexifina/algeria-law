@@ -1,0 +1,4 @@
+# Signatures
+Fait à Alger, le 5 Dhou El Kaâda 1447 correspondant au 23 avril 2026.
+Houria MEDDAHI.
+MINISTERE DE LA SOLIDARITE NATIONALE, DE LA FAMILLE ET DE LA CONDITION DE LA FEMME
