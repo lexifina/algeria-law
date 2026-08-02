@@ -1,0 +1,3 @@
+# Signatures
+Fait à Alger, le 7 Safar 1448 correspondant au 22 juillet 2026.
+Abdelmadjid TEBBOUNE. ———————— ACCORD DE COOPERATION ENTRE LE GOUVERNEMENT DE LA REPUBLIQUE ALGÉRIENNE DÉMOCRATIQUE ET POPULAIRE
