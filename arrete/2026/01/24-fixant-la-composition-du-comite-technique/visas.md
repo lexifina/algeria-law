@@ -1,0 +1,5 @@
+# Visas
+Par arrêté du 5 Chaâbane 1447 correspondant au 24 janvier 2026, en application des dispositions de l’article 80 du décret exécutif n° 20-199 du 4 Dhou El Hidja 1441 correspondant au 25 juillet 2020 relatif aux commissions administratives paritaires, commissions de recours et des comités techniques dans les institutions et administrations publiques, la composition du comité technique auprès de l’administration centrale du ministère des travaux publics et des infrastructures de base est fixée, conformément au tableau ci-après :
+Le comité est présidé par M. Mohamed El Bachir Boukachabia, directeur général de la planification, des ressources et du numérique.
+Les dispositions de l'arrêté du 15 Rajab 1445 correspondant au 27 janvier 2024 fixant la composition du comité technique auprès de l’administration centrale du ministère des travaux publics et des infrastructures de base, sont abrogées.
+Représentants de l’administration Membres titulaires 3 Membres suppléants 3 Représentants élus des fonctionnaires Membres titulaires 3 Membres suppléants 3
