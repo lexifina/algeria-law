@@ -1,0 +1,3 @@
+# Texte
+Par arrêté du 24 Dhou El Hidja 1447 correspondant au 10 juin 2026, M. Ahmed Makhlouf, représentant de la ministre du commerce intérieur et de la régulation du marché national, est désigné membre suppléant à la commission sectorielle des marchés publics du ministère de la culture et des arts, en remplacement de Mme. Wassila Meheni, pour la période restante du mandat, en application des dispositions de l'article 102 de la loi n° 23-12 du 18 Moharram 1445 correspondant au 5 août 2023 fixant les règles générales relatives aux marchés publics.
+MINISTERE DE L'ECONOMIE DE LA CONNAISSANCE, DES START-UP ET DES MICRO-ENTREPRISES
