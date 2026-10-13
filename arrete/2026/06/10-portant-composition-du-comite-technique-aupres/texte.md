@@ -1,0 +1,6 @@
+# Texte
+Par arrêté du 24 Dhou El Hidja 1447 correspondant au 10 juin 2026, la composition du comité technique auprès de l’administration centrale du ministère de l’industrie, est fixée conformément au tableau ci-après :
+Le mandat des membres du comité technique est fixé à trois (3) ans. La durée du mandat peut être, exceptionnellement, réduite ou prorogée pour l’intérêt du service par arrêté ou décision, selon le cas, de l’autorité ayant pouvoir de nomination ou de l’autorité de tutelle concernée, le cas échéant, après avis des services de l’autorité chargée de la fonction publique.
+Cette réduction ou cette prorogation ne peut excéder une durée de six (6) mois.
+Le comité technique est présidé par M. Hazazi Fayçal, en cas d’empêchement du président du comité, l’autorité concernée désigne pour le remplacer un fonctionnaire parmi les représentants titulaires de l’administration au sein du comité concerné.
+Représentants de l’administration Membres permanents - Hazazi Fayçal - Brahmia Hakim - Khirat Boubaker Membres suppléants - Bourezg Zakaria - Kerouate Narimane - Bechim Said Membres permanents - Briedj Ramzi - Boumezber Samira - Ouadah Nawal Membres suppléants - Guerroumi Samra - Said Bechkour Souad - Belkalem Karima Représentants des fonctionnaires (sans changement) (sans changement) (sans changement) «
