@@ -1,0 +1,3 @@
+# Visas
+Par arrêté du 28 Safar 1448 correspondant au 12 août 2026, est renouvelé, l’agrément de l’organisme privé de placement des travailleurs dénommé « HALKORB-RH », sis à la cité Drioueche 400-145 logts, Bt 05 ilot A n° 140, commune de Draria, wilaya d’Alger, conformément aux dispositions de l’article 14 du décret exécutif n° 07-123 du 6 Rabie Ethani 1428 correspondant au 24 avril 2007, modifié et complété, déterminant les conditions et les modalités d’octroi et de retrait d’agrément aux organismes privés de placement des travailleurs et fixant le cahier des charges-type relatif à l’exercice du service public de placement des travailleurs.
+Arrête :
