@@ -11,9 +11,9 @@ The law of Algeria as a git history: one file per article, one commit per versio
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Algeria's national law, which global-law reads at `algeria/national/acts/`.
 
-**What is in it now:** the Constitution (as revised in 2020, with its revision of 26 March 2026), six codes and 148 other laws, organic laws and ordinances published from 2002 to 2026: 155 acts with 172 versions. The Code pénal has 12 versions, from the Ministry of Justice's 2005 edition through eleven amending laws and ordinances to October 2026; 148 acts are here only as enacted. [`data/laws.csv`](data/laws.csv) lists the 195 laws the record names, with their dates and sources.
+**What is in it now:** the Constitution (2020, revised 2026); the Code civil, Code de commerce, Code de la famille (consolidated editions of 2007), the Code pénal, both procedure codes and three other codes; the Loi relative aux relations de travail (to 1997); and, from the Journal officiel's issues since 2002, the laws, organic laws, ordinances, numbered presidential and executive decrees and the ministerial arrêtés as enacted. [`STRUCTURE.md`](STRUCTURE.md) gives the layout; [`corpus.json`](corpus.json) lists the acts added since 27 November 2026.
 
-Each act is a folder with one file per article: the Constitution is in `constitution/constitution/`, the six codes in `code/<name>/` (`code/code-penal/` is the Code pénal), and every other act in `<kind>/<year>/<number>/` (`loi/2023/23-08/` is Loi n° 23-08 of 21 June 2023 on collective labour disputes and the right to strike). Until 11 November 2026 each folder was named by the act's id (`code-penal/`); [`data/paths.json`](data/paths.json) maps each id to its folder, and the version tags (`code-penal/2014-02-16`) keep the ids.
+Each act is a folder with one file per article: the Constitution is in `constitution/constitution/`, the codes in `code/<name>/` (`code/code-penal/` is the Code pénal), and every other act in `<kind>/<year>/<number>/` (`loi/2023/23-08/` is Loi n° 23-08 of 21 June 2023 on collective labour disputes and the right to strike). Until 11 November 2026 each folder was named by the act's id (`code-penal/`); [`data/paths.json`](data/paths.json) maps each id to its folder, and the version tags (`code-penal/2014-02-16`) keep the ids.
 
 The text is in French, as the French edition of the Journal Officiel prints it. The Arabic original and an English translation are not part of this record.
 
@@ -67,7 +67,7 @@ Each version is credited to the law that made it (`Loi n° 24-06 <loi-24-06@jora
 
 ## What it does not show
 
-- **Most of Algerian law.** Besides the Code pénal, only laws published since 2002 are here, and of those only the ones whose gazette text could be read whole. The Code civil and the Code de commerce (1975), printed in gazettes that are scanned images, are not yet; nor are decrees, other regulations or case law.
+- **Texts published before 2002.** The Journal officiel's issues from 1962 to 2001 are scanned images without a text layer, and no OCR is done here; only the four consolidated texts above reach back before 2002, as one version each (their earlier versions are not here). Individual decisions (appointments, ends of office, naturalisations, name changes) are left out, as are corrigenda and announcements. Case law is kept in a separate private repository.
 - **Later amendments, for most acts.** Amending laws are applied to some acts only, and only when every article they name can be found; a change to part of an article (an alinéa, a phrase, a word) only where its wording matches the earlier text. A text here may not be the one in force.
 - **Repeals.** An act a later law repealed stays as enacted: Loi organique n° 16-10 on the electoral system is still here, although Ordonnance n° 21-01 (article 320) repealed it.
 - **Earlier texts:** constitutions before 2020, the Code pénal before its 2005 edition, and the Code de procédure pénale of 1966 that the code of 2025 replaced.
@@ -79,6 +79,8 @@ Each version is credited to the law that made it (`Loi n° 24-06 <loi-24-06@jora
 | --- | --- | --- | --- |
 | [Journal Officiel de la République Algérienne](https://www.joradp.dz) (Secrétariat Général du Gouvernement) | Official gazette, French edition | no consolidated texts: each law as printed; later versions apply the amending laws | The Constitution, every act as enacted and every amending law, from the text layer of each issue's PDF (no OCR) |
 | [UNODC SHERLOC](https://sherloc.unodc.org): Ministère de la Justice, Code pénal, 4th edition (ONTE, 2005) | Official edition, French and Arabic (the French column is used) | its 2005 text only | The Code pénal's first version |
+| [WIPO Lex](https://www.wipo.int/wipolex/en/members/profile/DZ) (DZ029, DZ028, DZ039): the Secrétariat Général du Gouvernement's 2007 editions of the Code civil and the Code de commerce; the Loi n° 90-11 on labour relations as amended to 1997 | Secondary copies (`Source-status: secondary copy`) | one consolidated version each | Dated by the Journal officiel issue of the last amending text they include (Loi n° 07-05, Loi n° 05-02); Loi n° 90-11 by the signature of Ordonnances n° 97-02 and 97-03 (the 1997 issues are scans) |
+| [Internet Archive](https://archive.org/details/code-de-la-famille-algerienne): the Secrétariat Général du Gouvernement's 2007 edition of the Code de la famille | Secondary copy | one consolidated version | Dated by the Journal officiel n° 15 of 27 February 2005 (Ordonnance n° 05-02) |
 
 ## Licence
 
