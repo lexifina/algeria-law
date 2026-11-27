@@ -1,0 +1,51 @@
+{
+ "corpus": "dz/national/acts",
+ "jurisdiction": "Algérie",
+ "generated_from": "runner state",
+ "acts_added_by_runner": [
+  {
+   "id": "code-code-civil",
+   "path": "code/code-civil",
+   "kind": "code",
+   "number": "75-58",
+   "title": "Ordonnance n° 75-58 du 26 septembre 1975 portant code civil, modifiée et complétée (jusqu'à la loi n° 07-05 du 13 mai 2007)",
+   "in_force": "2007-05-13",
+   "source": "https://www.wipo.int/wipolex/en/legislation/details/14774",
+   "articles": 967,
+   "source_status": "secondary copy"
+  },
+  {
+   "id": "code-code-commerce",
+   "path": "code/code-commerce",
+   "kind": "code",
+   "number": "75-59",
+   "title": "Ordonnance n° 75-59 du 26 septembre 1975 portant code de commerce, modifiée et complétée (jusqu'à la loi n° 05-02 du 6 février 2005)",
+   "in_force": "2005-02-09",
+   "source": "https://www.wipo.int/wipolex/en/legislation/details/14773",
+   "articles": 1049,
+   "source_status": "secondary copy"
+  },
+  {
+   "id": "code-code-famille",
+   "path": "code/code-famille",
+   "kind": "code",
+   "number": "84-11",
+   "title": "Loi n° 84-11 du 9 juin 1984 portant code de la famille, modifiée et complétée (jusqu'à l'ordonnance n° 05-02 du 27 février 2005)",
+   "in_force": "2005-02-27",
+   "source": "https://archive.org/download/code-de-la-famille-algerienne/Code_de_la_famille_Algerienne.pdf",
+   "articles": 227,
+   "source_status": "secondary copy"
+  },
+  {
+   "id": "loi-1990-90-11",
+   "path": "loi/1990/90-11",
+   "kind": "loi",
+   "number": "90-11",
+   "title": "Loi n° 90-11 du 21 avril 1990 relative aux relations de travail, modifiée et complétée (jusqu'aux ordonnances n° 97-02 et 97-03 du 11 janvier 1997)",
+   "in_force": "1997-01-11",
+   "source": "https://www.wipo.int/wipolex/en/legislation/details/14834",
+   "articles": 165,
+   "source_status": "secondary copy"
+  }
+ ]
+}
